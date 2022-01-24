@@ -5,7 +5,7 @@
 ## Teoría
 
 * [S0: Presentación](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/S0)  
-* [S1: Introducción a las tecnologías web](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesi%C3%B3n-1-Introduccion-a-las-tecnologias-web)  
+* [S1: Introducción a las tecnologías web](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-1-Introduccion-a-las-tecnologias-web)  
 * S2: HTML
 * S3: CSS
 * S4: Javascript
