@@ -19,7 +19,7 @@
 
 ## Práctica 0: Herramientas
 
-* [L1: VSCode y Github](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/L1:Practica-0)
+* [L1: VSCode y Github](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesi%C3%B3n-Laboratorio-1:-Pr%C3%A1ctica-0)
 
 ## Práctica 1: CV
 
