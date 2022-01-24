@@ -48,8 +48,8 @@
 * L12: Realizador de TV
 * L13: Laboratorio / Tutorías
 
-## Examenes
+## Exámenes
 
-### Curso 2021/2021
+### Curso 2022/2022
 
 
