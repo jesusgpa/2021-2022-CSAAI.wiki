@@ -8,18 +8,31 @@
 * Descripción: Estudiar el campo de los servicios multimedia a través de Internet, centrándonos en las tecnologías de Cliente: Javascript, HTML y CSS
 # Contenidos
 ## Bloque I: Introducción
-Tema 1. Introducción a las tecnologías web
-Tema 2. Protocolos: HTTP
+* Tema 1. Introducción a las tecnologías web
+* Tema 2. Protocolos: HTTP
 ## Bloque II: Web cliente
-Tema 3. HTML5
-Tema 4. CSS
-Tema 5. (Javascript)(Parte 2)
-Tema 6. Elementos de audio y vídeo
+* Tema 3. HTML5
+* Tema 4. CSS
+* Tema 5. (Javascript)(Parte 2)
+* Tema 6. Elementos de audio y vídeo
 ## Bloque III: Multimedia
-Tema 7. Codificación multimedia (Parte II)
-Tema 8. Comunicación multimedia (Parte II)
-Tema 9. Arquitecturas de red para Multimedia
+* Tema 7. Codificación multimedia (Parte II)
+* Tema 8. Comunicación multimedia (Parte II)
+* Tema 9. Arquitecturas de red para Multimedia
 # Profesores
+* [Jesús Parrado Alameda](https://github.com/jesusgpa)
+# Estudiantes
+# No presentados
 # Cursos anteriores
+* [CSAAI 2020-2021](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki)
+* [CSSAI 2019-2020](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki)
+* [CSAAI 2018-2019](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki)
 # Autor
-
+ [Jesús Parrado Alameda](https://github.com/jesusgpa) (jesusgpa)
+# Creditos
+Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
+Creado a partir del contenido generado por el profesor [Juan Gonzalez-Gomez](https://github.com/Obijuan)
+# Licencia
+# Enlaces
+Universidad Rey Juan Carlos de Madrid
+Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)
