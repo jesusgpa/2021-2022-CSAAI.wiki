@@ -14,7 +14,7 @@
 ## Bloque II: Web cliente
 * Tema 3. HTML5
 * Tema 4. CSS
-* Tema 5. (Javascript)(Parte 2)
+* Tema 5. Javascript
 * Tema 6. Elementos de audio y vídeo
 ## Bloque III: Multimedia
 * Tema 7. Codificación multimedia (Parte II)
