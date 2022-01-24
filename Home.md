@@ -24,15 +24,15 @@
 # Estudiantes
 # No presentados
 # Cursos anteriores
-* [CSAAI 2020-2021](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki)
-* [CSSAI 2019-2020](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki)
-* [CSAAI 2018-2019](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki)
+* [Página de CSAAI del curso 2020-2021](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki)
+* [Página de CSSAI del curso 2019-2020](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki)
+* [Página de CSAAI del curso 2018-2019](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki)
 # Autor
  [Jesús Parrado Alameda](https://github.com/jesusgpa) (jesusgpa)
 # Creditos
-Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
-Creado a partir del contenido generado por el profesor [Juan Gonzalez-Gomez](https://github.com/Obijuan)
+* Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
+* Creado a partir del contenido generado por el profesor [Juan Gonzalez-Gomez](https://github.com/Obijuan)
 # Licencia
 # Enlaces
-Universidad Rey Juan Carlos de Madrid
-Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
