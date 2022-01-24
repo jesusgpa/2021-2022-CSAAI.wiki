@@ -29,7 +29,9 @@
 * [Página de CSSAI del curso 2019-2020](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki)
 * [Página de CSAAI del curso 2018-2019](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki)
 # Autor
+
  [Jesús Parrado Alameda](https://github.com/jesusgpa) (jesusgpa)
+
 ![](https://github.com/jesusgpa/2021-2022-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/logos-urjc-gsyc-peloto-jderobot.png)
 # Creditos
 * Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
