@@ -107,13 +107,23 @@ Las **Fases** son:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-05.png)
 
-Se repite el proceso con la **imagen B**. Al analizar el index.html, el navigador ha detectado que se está usando otra imagen (B). Se **solicita** al servidor, se **almacena** en la máquina cliente y se muestra en **pantalla**. Por último, en el index.html hay un **enlace** a otro documento html (C), que tiene una imagen (D). Ese documento es un enlace, por lo que **NO** se solicita el documento al servidor (ni la imagen de la que depende)
+Se repite el proceso con la **imagen B**. 
+
+Al analizar el index.html, el navegador ha detectado que se está usando otra imagen (B). 
+
+Se **solicita** al servidor, se **almacena** en la máquina cliente y se muestra en **pantalla**. 
+
+Por último, en el index.html hay un **enlace** a otro documento html (C), que tiene una imagen (D). 
+
+Ese documento es un enlace, por lo que **NO** se solicita el documento al servidor (ni la imagen de la que depende)
 
 Así quedaría después de haberse **completado** el acceso a la página
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-06.png)
 
-Es importante ver que los documentos C y D **NO se han descargado** en el cliente. Se renderiza en la pantalla el enlace a C, pero no se ha descargado su contenido
+Es importante ver que los documentos C y D **NO se han descargado** en el cliente. 
+
+Se renderiza en la pantalla el enlace a C, pero no se ha descargado su contenido
 
 #### Ejercicio 1
 
@@ -159,7 +169,9 @@ Se verán en la asignatura: Laboratorio de Tecnologías WEB (LTAW)
 
 # Introducción a HTML
 
-Veremos una **mini-introducción** a **HTML** para empezar a practicar en el laboratorio. Más adelante volveremos a ello en las sesiones de teroría
+Veremos una **mini-introducción** a **HTML** para empezar a practicar en el laboratorio. 
+
+Más adelante volveremos a ello en las sesiones de teoría.
 
 El **HTML** es un **lenguaje de marcado** que nos permite generar **documentos estructurados**
 
@@ -192,9 +204,9 @@ El código html, al ser estructurado, lo procesa el navegador (o cualquier otro 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-07.png)
 
-Al ser ahora una **estructura de datos**, nuestros programas lo pueden **recorrer** para extrar la información, o para añadir elementos nuevos
+Al ser ahora una **estructura de datos**, nuestros programas lo pueden **recorrer** para extraer la información, o para añadir elementos nuevos.
 
-Otra forma de representarlo es la siguiente, en la que se muestras los diferentes **ámbitos**. Así, la cadena "Capítulo 1" está en el **ámbito H1**, que está dentro del **ámbito BODY** que a su vez está dentro del **ámbito HTML**
+Otra forma de representarlo es la siguiente, en la que se muestran los diferentes **ámbitos**. Así, la cadena "Capítulo 1" está en el **ámbito H1**, que está dentro del **ámbito BODY** que a su vez está dentro del **ámbito HTML**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-08.png)
 
@@ -212,26 +224,34 @@ Para **previsualizar** los **ficheros HTML** fácilmente instalaremos la extensi
 
 ### Escribiendo el hola_mundo desde cero
 
-Vamos a escribir el fichero **hola_mundo.html** desde el VSCode. Lo guardaremos en el **repositorio de las prácticas** (2020-2021-CSAAI-PRACTICAS), en la **carpeta P1/S1** (eL S1 es porque es un ejemplo que estamos haciendo en la sesión 1 de teoría)
+Vamos a escribir el fichero **hola_mundo.html** desde el VSCode. 
+
+Lo guardaremos en el **repositorio de las prácticas** (2020-2021-CSAAI-PRACTICAS), en la **carpeta P1/S1** (eL S1 es porque es un ejemplo que estamos haciendo en la sesión 1 de teoría)
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-02.png)
 
-Lo empezamos a escribir pero... ¡NO LO ESCRIBEREMOS CARACTER A CARÁCTERS! Vamos a usar la **ayuda** que nos da VSCode. La primera línea es la siguiente:
+Lo empezamos a escribir pero... ¡NO LO ESCRIBIREMOS CARÁCTER A CARÁCTER! Vamos a usar la **ayuda** que nos da VSCode. La primera línea es la siguiente:
 
 ```html
 <!DOCTYPE html>
 ```
-Escribimos el carácter `<`. Al hacerlo se **despliega un menú** con posibles **etiquetas**. Vemos que la nuestra (!DOCTYPE) está la primera. Pulsamos en el **TAB** (o en Enter) y nos aparece la **etiqueta completa**. Pulsamos **Enter** para pasar a la siguiente línea
+Escribimos el carácter `<`. Al hacerlo se **despliega un menú** con posibles **etiquetas**. Vemos que la nuestra (!DOCTYPE) está la primera. 
+
+Pulsamos en el **TAB** (o en Enter) y nos aparece la **etiqueta completa**. Pulsamos **Enter** para pasar a la siguiente línea
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-03.gif)
 
-La siguiente línea es un **comentario**. No hace falta ponerlo, pero lo vamos a insertar para practicar:
+La siguiente línea es un **comentario**. 
+
+No hace falta ponerlo, pero lo vamos a insertar para practicar:
 
 ```html
 <!-- Esto es un comentario -->
 ```
 
-Tecleamos los **4 primeros caracteres** de apertura del comentario: `<!--` y automáticamente nos aparece la parte final. Escribimos el comentario
+Tecleamos los **4 primeros caracteres** de apertura del comentario: `<!--` y automáticamente nos aparece la parte final. 
+
+Escribimos el comentario
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-04.gif)
 
