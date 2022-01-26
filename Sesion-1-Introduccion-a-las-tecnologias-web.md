@@ -230,12 +230,16 @@ Lo guardaremos en el **repositorio de las prácticas** (2020-2021-CSAAI-PRACTICA
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-02.png)
 
-Lo empezamos a escribir pero... ¡NO LO ESCRIBIREMOS CARÁCTER A CARÁCTER! Vamos a usar la **ayuda** que nos da VSCode. La primera línea es la siguiente:
+Lo empezamos a escribir pero... ¡NO LO ESCRIBIREMOS CARÁCTER A CARÁCTER! Vamos a usar la **ayuda** que nos da VSCode. 
+
+La primera línea es la siguiente:
 
 ```html
 <!DOCTYPE html>
 ```
-Escribimos el carácter `<`. Al hacerlo se **despliega un menú** con posibles **etiquetas**. Vemos que la nuestra (!DOCTYPE) está la primera. 
+Escribimos el carácter `<`. Al hacerlo se **despliega un menú** con posibles **etiquetas**. 
+
+Vemos que la nuestra [(!DOCTYPE)](https://www.w3schools.com/tags/tag_doctype.asp) está la primera. 
 
 Pulsamos en el **TAB** (o en Enter) y nos aparece la **etiqueta completa**. Pulsamos **Enter** para pasar a la siguiente línea
 
