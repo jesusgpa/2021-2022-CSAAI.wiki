@@ -95,7 +95,7 @@ Las **Fases** son:
 
 * **Fase 1**: El **usuario** introduce la URL en el navegador. Esta URL puede estar abreviada: www.urjc.es
 * **Fase 2**: El **navegador** convierta la URL en el formato correcto: http://www.urjc.es:80/
-* **Fase 3**: El **navegador** solicita el documento raiz (index.html) al servidor, a través de una solicitud **GET** del protocolo **HTTP**
+* **Fase 3**: El **navegador** solicita el documento raiz (index.html) al servidor, a través de una solicitud **[HTTP GET](https://developer.mozilla.org/es/docs/Web/HTTP/Methods/GET)** del protocolo **HTTP**
 * **Fase 4**: El **Servidor** devuelve el fichero **index.html**. Queda **almacenado** en la máquina del cliente
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-04.png)
