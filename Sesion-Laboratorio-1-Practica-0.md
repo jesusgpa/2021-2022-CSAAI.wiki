@@ -258,7 +258,7 @@ Este envío es **importante** para que quede **vinculado** tu usuario de **Aula 
 
 En esta asignatura, las prácticas las guardaréis en un **repositorio de Github**. Lo vamos a crear a partir de un **repositorio plantilla** que ya he configurado yo para vosotros
 
-En este repositorio es donde irás haciendo las prácticas. Lo debes crear a partir de este repositorio **plantilla**: [2020-2021-CSAAI-Practicas](https://github.com/myTeachingURJC/2020-2021-CSAAI-Practicas). Entra en su web y pincha en el botón verde que dice **Use this template**
+En este repositorio es donde irás haciendo las prácticas. Lo debes crear a partir de este repositorio **plantilla**: [2021-2022-CSAAI-Practicas](https://github.com/jesusgpa/2021-2022-CSAAI-Practicas). Entra en su web y pincha en el botón verde que dice **Use this template**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-01-repo-trabajo-1.png)
 
@@ -520,7 +520,7 @@ Pulsamos en **Discard changes**. Y volvemos al estado anterior. Ahora nos diche 
 
 ### Añadiendo ficheros al proyecto
 
-El **proyecto** que estamos haciendo se llama **2020-2021-CSAAI-Practicas**, que es el nombre que tiene el **repositorio en github**. Un proyecto es **una carpeta** almacenada en nuestro disco duro que tiene en su interior **ficheros** y **otras carpetas**
+El **proyecto** que estamos haciendo se llama **2021-2022-CSAAI-Practicas**, que es el nombre que tiene el **repositorio en github**. Un proyecto es **una carpeta** almacenada en nuestro disco duro que tiene en su interior **ficheros** y **otras carpetas**
 
 Para **añadir ficheros** a nuestro proyecto primero hay que **crearlos** desde el propio VSCode o bien **copiarlos** desde otra carpeta de nuestro ordenador. Después hay que realizar un **commit**
 
@@ -671,7 +671,7 @@ Sube estas dos imágenes al repositorio, cada una con su propio commit:
 - [ ] Instalar **VSCode**
 - [ ] Crearte **cuenta** en Github
 - [ ] Enviar por la entrega de **Aula virtual** la URL de tu **usuario de github** (Ej. https://github.com/Obijuan )
-- [ ] Crearte el repositorio **2020-2021-CSAI-Practicas** (A partir de [este repositorio plantilla](https://github.com/myTeachingURJC/2020-2021-CSAAI-Practicas) )
+- [ ] Crearte el repositorio **2020-2021-CSAI-Practicas** (A partir de [este repositorio plantilla](https://github.com/jesusgpa/2021-2022-CSAAI-Practicas) )
 - [ ] Hacer las actividades guiadas de la sesión, para aprender
 - [ ] Hacer las actividades NO guiadas (Ejercicios) para practicar
 
