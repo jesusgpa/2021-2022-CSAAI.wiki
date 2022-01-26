@@ -670,8 +670,8 @@ Sube estas dos imágenes al repositorio, cada una con su propio commit:
 - [ ] Instalar **Git**
 - [ ] Instalar **VSCode**
 - [ ] Crearte **cuenta** en Github
-- [ ] Enviar por la entrega de **Aula virtual** la URL de tu **usuario de github** (Ej. https://github.com/Obijuan )
-- [ ] Crearte el repositorio **2020-2021-CSAI-Practicas** (A partir de [este repositorio plantilla](https://github.com/jesusgpa/2021-2022-CSAAI-Practicas) )
+- [ ] Enviar por la entrega de **Aula virtual** la URL de tu **usuario de github** (Ej. https://github.com/jesusgpa)
+- [ ] Crearte el repositorio **2021-2022-CSAAI-Practicas** (A partir de [este repositorio plantilla](https://github.com/jesusgpa/2021-2022-CSAAI-Practicas) )
 - [ ] Hacer las actividades guiadas de la sesión, para aprender
 - [ ] Hacer las actividades NO guiadas (Ejercicios) para practicar
 
