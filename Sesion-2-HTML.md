@@ -32,6 +32,10 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
+# Recursos
+
+* [MDN Web Docs Mozilla HTML](https://developer.mozilla.org/es/docs/Web/HTTP)
+* [W3C HTML](https://www.w3schools.com/html/default.asp) 
 
 ## HTML: Estructurando los documentos
 
@@ -475,21 +479,17 @@ Como en cualquier lenguaje de programación, se pueden colocar **comentarios** (
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/friki-03.png)
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/friki-02.png)
+
 # Autor
 
-* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+ [Jesús Parrado Alameda](https://github.com/jesusgpa) (jesusgpa)
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
-
+![](https://github.com/jesusgpa/2021-2022-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/logos-urjc-gsyc-peloto-jderobot.png)
 # Creditos
-
 * Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
-
+* Creado a partir del contenido generado por el profesor [Juan Gonzalez-Gomez](https://github.com/Obijuan)
 # Licencia
-
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
-
+![](https://github.com/jesusgpa/2021-2022-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/attribution-share-alike-creative-commons-license.png)
 # Enlaces
-
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
