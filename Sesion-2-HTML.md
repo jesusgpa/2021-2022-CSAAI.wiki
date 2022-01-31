@@ -34,6 +34,7 @@
 
 # Recursos
 
+* [HTML Living Standard](https://html.spec.whatwg.org/#html-vs-xhtml)
 * [MDN Web Docs Mozilla HTML](https://developer.mozilla.org/es/docs/Web/HTTP)
 * [W3C HTML](https://www.w3schools.com/html/default.asp) 
 * [meta tag](https://www.w3schools.com/tags/tag_meta.asp)
