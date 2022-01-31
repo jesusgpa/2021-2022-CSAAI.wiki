@@ -297,13 +297,13 @@ Se colocan en los **mismos sitios** donde se iría cualquier **texto**. Por defe
 <body>
     <h2>Apuntes de CSAAI</h2>
     <p>
-        <a href="https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki">Página principal</a>
+        <a href="https://github.com/jesusgpa/2021-2022-CSAAI/wiki">Página principal</a>
         : en Github
     </p>
     <h3>Temas que estamos viendo</h3>
     <p>
-        <a href="http://https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S1:-Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web">[Tema 1]</a>
-        <a href="https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S2:-HTML">[Tema 2]</a>
+        <a href="https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-1-Introduccion-a-las-tecnologias-web">[Tema 1]</a>
+        <a href="https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-2-HTML">[Tema 2]</a>
     </p>
 </body>
 </html>
