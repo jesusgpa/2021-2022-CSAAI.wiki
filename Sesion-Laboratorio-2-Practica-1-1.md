@@ -152,7 +152,7 @@ Deberás guardar este fichero: **hola_mundo.html** en tu repositorio en la **car
 
 Una vez subido, ya será accesible como página web. Abre la URL de tu repositorio, y añade al final el recurso al que quieres acceder: P1/S1/hola_mundo.html. La **URL completa** de tu **hola mundo** será:
 
-> https://obijuan.github.io/2020-2021-CSAAI-Practicas/P1/S1/hola_mundo.html
+> https://github.com/jesusgpa/2021-2022-CSAAI-Practicas/blob/main/P1/S1/hola_mundo.html
 
 Desde el **navegador** del ordenador verás algo como esto:
 
@@ -164,7 +164,11 @@ Si introducimos la URL en el navegador del **teléfono móvil**, ahí también v
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello-world-03.png)
 
-Aunque lo veremos con letra muy pequeña, sobre todo si ponemos el móvil en vertical. Por defecto, si no se indica nada, las páginas web están preparadas sólo para verse bien en las pantallas de los ordenadores. Cuando subamos el **hola_mundo2.html** veremos que esto se soluciona
+Aunque lo veremos con letra muy pequeña, sobre todo si ponemos el móvil en vertical. 
+
+Por defecto, si no se indica nada, las páginas web están preparadas sólo para verse bien en las pantallas de los ordenadores. 
+
+Cuando subamos el **hola_mundo2.html** veremos que esto se soluciona
 
 ## Herramientas para desarrolladores en el navegador
 
@@ -176,7 +180,9 @@ Abrimos la página del hola mundo en el navegador y al pulsar el **botón derech
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-01.png)
 
-Al seleccionar esta opción, se abre una **pestaña nueva** donde aparece el código original HTML de la página que se está visualizando. En este caso es una paǵina que hemos hecho nosotros, y el código nos es familiar
+Al seleccionar esta opción, se abre una **pestaña nueva** donde aparece el código original HTML de la página que se está visualizando. 
+
+En este caso es una paǵina que hemos hecho nosotros, y el código nos es familiar
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-02.png)
 
