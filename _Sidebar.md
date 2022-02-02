@@ -23,7 +23,7 @@
 
 ## Práctica 1: CV
 
-* L2: Github pages 
+* [L2: Github pages](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-2-Practica-1-1)
 * L3: HTML 
 * L4: CSS
 
