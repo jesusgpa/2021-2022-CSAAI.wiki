@@ -1,7 +1,7 @@
 # Sesión Laboratorio 3: Práctica 1-2
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves, 25 de Febrero de 2021
+* **Fecha**: Jueves,  de Febrero de 2021
 * **Objetivos de la sesión**:
   * Practicar con el manejo de encabezados (h1,h2...), párrafos (p), enlaces (a), Imágenes (img), listas (ol,ul,li) y secciones genéricas (div, span)
   * Aplicar lo aprendido para la construcción de la estructura de tu cv
@@ -46,19 +46,14 @@ Ya sabemos utilizar las **etiquetas básicas** de HTML y poner **enlaces** entre
 
 # Autor
 
-* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+ [Jesús Parrado Alameda](https://github.com/jesusgpa) (jesusgpa)
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
-
+![](https://github.com/jesusgpa/2021-2022-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/logos-urjc-gsyc-peloto-jderobot.png)
 # Creditos
-
 * Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
-
+* Creado a partir del contenido generado por el profesor [Juan Gonzalez-Gomez](https://github.com/Obijuan)
 # Licencia
-
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
-
+![](https://github.com/jesusgpa/2021-2022-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/attribution-share-alike-creative-commons-license.png)
 # Enlaces
-
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
