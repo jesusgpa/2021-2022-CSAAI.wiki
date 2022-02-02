@@ -23,7 +23,6 @@
 # Profesores
 * [Jesús Parrado Alameda](https://github.com/jesusgpa)
 # Estudiantes
-# No presentados
 # Cursos anteriores
 * [Página de CSAAI del curso 2020-2021](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki)
 * [Página de CSSAI del curso 2019-2020](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki)
