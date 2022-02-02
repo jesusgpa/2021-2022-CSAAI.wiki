@@ -292,7 +292,7 @@ Nos aparecerá una **plantilla completa** con el **esqueleto** del fichero HTML 
 
 Por defecto el **cursor** se nos coloca en el campo **device-width**. 
 
-El valor que viene por defecto indica que, en dispositivos móviles, se establezca un ancho en píxeles igual al del dispositivo ([Más información](https://developer.mozilla.org/es/docs/M%C3%B3vil/Viewport_meta_tag))
+El valor que viene por defecto indica que, en dispositivos móviles, se establezca un ancho en píxeles igual al del dispositivo ([Más información](https://developer.mozilla.org/en-US/docs/Web/HTML/Viewport_meta_tag))
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-03.png)
 
