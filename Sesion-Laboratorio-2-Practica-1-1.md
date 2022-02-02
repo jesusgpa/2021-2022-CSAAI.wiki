@@ -31,7 +31,13 @@
 
 ## Introducción
 
-Para familiarizarnos con **HTML**, **CSS**, **Github** y **VSCode** crearemos una página web sencilla: **Tu Currículum**. Será una página pública y accesible a cualquiera desde Github. No incluyas datos personales. Si prefieres no hablar sobre tí, puedes hacer el currículum de un **personaje público** o de **ficción**
+Para familiarizarnos con **HTML**, **CSS**, **Github** y **VSCode** crearemos una página web sencilla: **Tu Currículum**. 
+
+Será una página pública y accesible a cualquiera desde Github. 
+
+No incluyas datos personales. 
+
+Si prefieres no hablar sobre tí, puedes hacer el currículum de un **personaje público** o de **ficción**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/Intro-cv-hermione.png)
 
@@ -39,7 +45,11 @@ En esta imagen se muestra el [CV de Hermione Granger](https://elenadr.github.io/
 
 ## Enunciado de la Práctica 1 (ESPECIFICACIONES)
 
-Crea tu currículum (o falso currículum) utilizando **HTML5** y **CSS3**. Debe ser una **página estática** alojada en tu **repositorio de Github**, configurado como **página web** (github pages). Debe estar accesible en la URL: **https://TU-USUARIO.github.io/2020-2021-CSAAI-Practicas/P1/**
+Crea tu currículum (o falso currículum) utilizando **HTML5** y **CSS3**. 
+
+Debe ser una **página estática** alojada en tu **repositorio de Github**, configurado como **página web** (github pages). 
+
+Debe estar accesible en la URL: **https://TU-USUARIO.github.io/2020-2021-CSAAI-Practicas/P1/**
 
 La página **deberá contener**, al menos, los siguientes elementos:
 
@@ -52,13 +62,17 @@ La página **deberá contener**, al menos, los siguientes elementos:
 
 ## Github pages
 
-Para que nuestras páginas sean **visibles** en internet deben estar alojadas en un **servidor web**. Github nos permite **configurar** nuestros repositorios para que los ficheros que tenemos en ellos estén **accesibles via web**
+Para que nuestras páginas sean **visibles** en internet deben estar alojadas en un **servidor web**. 
+
+Github nos permite **configurar** nuestros repositorios para que los ficheros que tenemos en ellos estén **accesibles via web**
 
 Nos metemos en nuestro repositorio de prácticas: **2020-2021-CSAAI-Practicas** y pinchamos en el botón de **Settings**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-01.png)
 
-Desplazamos la pantalla hacia abajo hasta que encontramos el apartado **GitHub Pages**. Buscamos el desplegable que hay debajo de **Source** que por defecto está a **None**
+Desplazamos la pantalla hacia abajo hasta que encontramos el apartado **GitHub Pages**. 
+
+Buscamos el desplegable que hay debajo de **Source** que por defecto está a **None**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-02.png)
 
@@ -74,7 +88,9 @@ Para **completar** la operación pinchamos en el botón de **Save**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-05.png)
 
-Nuestro repo se configura como servidor web y en la parte superior aparece la **URL** donde estará nuestra página web. En mi caso, como soy el usuario Obijuan, la URL generada es esta: <https://obijuan.github.io/2020-2021-CSAAI-Practicas/>
+Nuestro repo se configura como servidor web y en la parte superior aparece la **URL** donde estará nuestra página web. 
+
+En mi caso, como soy el usuario Obijuan, la URL generada es esta: <https://obijuan.github.io/2020-2021-CSAAI-Practicas/>
 
 En tu caso la URL será similar, pero con tu **Nombre de usuario** en vez de Obijuan
 
