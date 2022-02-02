@@ -194,17 +194,25 @@ Si miramos sus **fuentes** saldrá algo como esto:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-04.png)
 
-Sale mucho código, y no entendemos casi nada... bueno, algo sí. Hay etiquetas que son iguales que las de nuestro hola mundo, como por ejemplo la primera (DOCTYPE). En general, el **código html** de las páginas será muy **difícil de entender** porque suele estar **generado por las máquinas**. Son **páginas dinámicas** que se generan al vuelo. No están escritas por un humano
+Sale mucho código, y no entendemos casi nada... bueno, algo sí. 
+
+Hay etiquetas que son iguales que las de nuestro hola mundo, como por ejemplo la primera (DOCTYPE). 
+
+En general, el **código html** de las páginas será muy **difícil de entender** porque suele estar **generado por las máquinas**. 
+
+Son **páginas dinámicas** que se generan al vuelo. 
+
+No están escritas por un humano
 
 ### Viendo las peticiones y respuestas del protocolo HTTP
 
-El navegador nos permite **ver** y **analizar** todas las **peticiones** realizadas al **servidor web**, a través del **protocolo HTTP**, así como sus corresponidenets respuestas
+El navegador nos permite **ver** y **analizar** todas las **peticiones** realizadas al **servidor web**, a través del **protocolo HTTP**, así como sus correspondientes respuestas.
 
 Desde el **menú** de la parte superior derecha del **Firefox**, buscamos el submenú **web developer**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-05.png)
 
-Y dentro de este menú buscamo **Network**
+Y dentro de este menú buscamos **Network**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-06.png)
 
@@ -212,39 +220,67 @@ Pinchamos en **Network** y se nos abre **una ventana nueva** (o bien nos aparece
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-07.png)
 
-Desde esta nueva ventana es donde veremos las peticiones y las respuestas. Pinchamos en el botón **Disable Caché** para que cada vez que recarguemos la página se hagan las peticiones siempre.  Si no la deshabilitamos, las siguientes peticiones no se realizan, porque el archivo a solicitar ya está disponible en la caché
+Desde esta nueva ventana es donde veremos las peticiones y las respuestas. 
+
+Pinchamos en el botón **Disable Caché** para que cada vez que recarguemos la página se hagan las peticiones siempre.  
+
+Si no la deshabilitamos, las siguientes peticiones no se realizan, porque el archivo a solicitar ya está disponible en la caché
 
 Para **comenzar**, bien pinchamos en el **botón Reload** que aparece en la ventana Network, o bien le damos al **botón de recargar la página**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-08.png)
 
-Vamos a **analizar** los datos que han aparecido. En la parte inferior izquieda vemos que se han hecho **2 solicitudes**. Cada solicitud se corresponde con una **fila de tabla**. Están ordenadas: la primera fila es la primera solicitud, y luego se hace que está debajo
+Vamos a **analizar** los datos que han aparecido. En la parte inferior izquierda vemos que se han hecho **2 solicitudes**. 
 
-En la **primera solitud** vemos que el navegador le ha pedido al servidor el fichero **hola_mundo.html**. El resultado de la petición se ve en la primera columna: Un código de 200 significa que todo está OK
+Cada solicitud se corresponde con una **fila de tabla**. 
 
-En la **segunda solitud** vemos que el navegador pide le pide al servidor el fichero [favicon.ico](https://es.wikipedia.org/wiki/Favicon). Se trata de un icono opcional. Si el servidor lo tiene, el navegador lo usa para colocarlo en la pestaña. En esta foto se muestran varias pestañas de mi navegador. Los **favicons** son las imágenes que están en cada **pestaña**, en la parte de la izquierda
+Están ordenadas: la primera fila es la primera solicitud, y luego se hace que está debajo.
+
+En la **primera solitud** vemos que el navegador le ha pedido al servidor el fichero **hola_mundo.html**. 
+
+El resultado de la petición se ve en la primera columna: Un código de 200 significa que todo está OK.
+
+En la **segunda solicitud** vemos que el navegador pide le pide al servidor el fichero [favicon.ico](https://es.wikipedia.org/wiki/Favicon). 
+
+Se trata de un icono opcional. 
+
+Si el servidor lo tiene, el navegador lo usa para colocarlo en la pestaña. 
+
+En esta foto se muestran varias pestañas de mi navegador. 
+
+Los **favicons** son las imágenes que están en cada **pestaña**, en la parte de la izquierda
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-09.png)
 
-La **petición del favicon** es algo que hace **el navegador** por su cuenta. Nosotros NO lo estamos indicando en ningún lugar de nuestro HTML
+La **petición del favicon** es algo que hace **el navegador** por su cuenta. 
 
-Si pinchamos en cualquier lugar de la primera petición, se nos despligue en la derecha un panel con mucha más información
+Nosotros NO lo estamos indicando en ningún lugar de nuestro HTML.
+
+Si pinchamos en cualquier lugar de la primera petición, se nos despliega en la derecha un panel con mucha más información.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-10.png)
 
-En la primera pestaña, **Headers**, vemos todos los **detalles** de las **cabeceras de petición** y **respuesta**. En la parte superior vemos el método usado (GET) y la URL completa del recurso que se solicita
+En la primera pestaña, **Headers**, vemos todos los **detalles** de las **cabeceras de petición** y **respuesta**. 
+
+En la parte superior vemos el método usado (GET) y la URL completa del recurso que se solicita.
 
 Si examinamos la cabecera de la respuesta, vemos algunos campos de interés:
 
-* **content-encoding**: Me indica que la información que se devuelve (la página html solicitudad) está comprimida con **gzip**
+* **content-encoding**: Me indica que la información que se devuelve (la página html solicitada) está comprimida con **gzip**
 * **content-length**: Indica la cantidad de bytes que se envían en el cuerpo de la respuesta: **238 Bytes**
-* **content-type**: Me indica el tipo de información del cuerpo. En este caso se devuelve un **archivo en HTML**, condificado en **UTF-8**
+* **content-type**: Me indica el tipo de información del cuerpo. En este caso se devuelve un **archivo en HTML**, codificado en **UTF-8**
 
-El número total de **bytes transferidos** son de **900**, de los cuales **662 bytes** son de la **cabecera** y **238** de la **página web** (que recordemos que está comprimida con gzip). El **tamaño total** del archivo recibido es de **350 Bytes**
+El número total de **bytes transferidos** son de **900**, de los cuales **662 bytes** son de la **cabecera** y **238** de la **página web** (que recordemos que está comprimida con gzip). 
+
+El **tamaño total** del archivo recibido es de **350 Bytes**
 
 ## Hola Mundo 2
 
-Vamos a crear el fichero **hola_mundo2.html** desde el VSCode, pero en vez de escribirlo etiqueta por etiqueta, vamos a usar la plantilla que nos proporciona VSCode. Es la que siempre utilizaremos para comenzar desde 0. Creamos el fichero en la **carpeta P1/S1**
+Vamos a crear el fichero **hola_mundo2.html** desde el VSCode, pero en vez de escribirlo etiqueta por etiqueta, vamos a usar la plantilla que nos proporciona VSCode. 
+
+Es la que siempre utilizaremos para comenzar desde 0. 
+
+Creamos el fichero en la **carpeta P1/S1**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-01.png)
 
@@ -252,27 +288,43 @@ Pulsamos las teclas `ht` y elegimos la opción **html:5**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-02.png)
 
-Nos aparecerá una **plantilla completa** con el **esqueleto** del fichero HTML típico. Por defecto el **cursor** se nos coloca en el campo **device-width**. El valor que viene por defecto indica que, en dispositivos móviles, se establezca un ancho en píxeles igual al del dispositivo ([Más información](https://developer.mozilla.org/es/docs/M%C3%B3vil/Viewport_meta_tag))
+Nos aparecerá una **plantilla completa** con el **esqueleto** del fichero HTML típico. 
+
+Por defecto el **cursor** se nos coloca en el campo **device-width**. 
+
+El valor que viene por defecto indica que, en dispositivos móviles, se establezca un ancho en píxeles igual al del dispositivo ([Más información](https://developer.mozilla.org/es/docs/M%C3%B3vil/Viewport_meta_tag))
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-03.png)
 
-Este valor lo dejamos como está. Pulsamos **TAB** y el cursor nos pasa al siguiente parámetro (initial-scale):
+Este valor lo dejamos como está. 
+
+Pulsamos **TAB** y el cursor nos pasa al siguiente parámetro (initial-scale):
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-04.png)
 
-Este parámetro nos indica el estado inicial del zoom en los dispositivos móviles. Lo dejamos a 1.0. Pulsamos **TAB** de nuevo
+Este parámetro nos indica el estado inicial del zoom en los dispositivos móviles. 
+
+Lo dejamos a 1.0. 
+
+Pulsamos **TAB** de nuevo.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-05.png)
 
-Ahora el cursos se nos vuelve al interior de la etiqueta `<title>`. Escribimos el **título**. Por ejemplo: *Hola Mundo 2* y damos de nuevo al **TAB**
+Ahora el cursor se nos vuelve al interior de la etiqueta `<title>`. 
+
+Escribimos el **título**. Por ejemplo: *Hola Mundo 2* y damos de nuevo al **TAB**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-06.png)
 
-El cursor se nos sitúa entre las etiquetas `<body>` y `</body>`, listos para introducir el contenido. En este **gif animado** se muestra el proceso completo
+El cursor se nos sitúa entre las etiquetas `<body>` y `</body>`, listos para introducir el contenido. 
+
+En este **gif animado** se muestra el proceso completo.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-07.gif)
 
-**Completamos** el Hola Mundo 2 añadiendo una **cabecera H1** y un **párrafo**. Lo **subimos** al repositorio
+**Completamos** el Hola Mundo 2 añadiendo una **cabecera H1** y un **párrafo**. 
+
+Lo **subimos** al repositorio.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-08.png)
 
@@ -282,7 +334,7 @@ Ahora vemos la **nueva página web**, que estará situada en esta URL (con tu no
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-09.png)
 
-Si la vemos en el **teléfono móvil**, ahora las letras salen más grandes y se ven mejor que en el ejemplo del Hola mundo inicial. Esto es devido a las nuevas etiquetas `<meta>` que se han añadido
+Si la vemos en el **teléfono móvil**, ahora las letras salen más grandes y se ven mejor que en el ejemplo del Hola mundo inicial. Esto es debido a las nuevas etiquetas `<meta>` que se han añadido
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-10.png)
 
