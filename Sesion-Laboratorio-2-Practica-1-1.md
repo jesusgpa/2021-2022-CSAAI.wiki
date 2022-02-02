@@ -90,19 +90,27 @@ Para **completar** la operación pinchamos en el botón de **Save**
 
 Nuestro repo se configura como servidor web y en la parte superior aparece la **URL** donde estará nuestra página web. 
 
-En mi caso, como soy el usuario Obijuan, la URL generada es esta: <https://obijuan.github.io/2020-2021-CSAAI-Practicas/>
+En mi caso, como soy el usuario Obijuan, la URL generada es esta: <https://jesusgpa.github.io/2021-2022-CSAAI-Practicas/>
 
 En tu caso la URL será similar, pero con tu **Nombre de usuario** en vez de Obijuan
 
-Inicialmente, como todavía no hemos añadido ninguna página web, github crea una partir del contenido de tu README. Si entras en la nueva URL verás algo como esto:
+Inicialmente, como todavía no hemos añadido ninguna página web, github crea una partir del contenido de tu README. 
+
+Si entras en la nueva URL verás algo como esto:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-06.png)
 
-**NOTA**: La configuración de un repo como página web puede llevar unos minutos. Es posible que al acceder tu URL te salga un mensaje de error diciendo que la **página no existe**. Sólo hay que esperar unos minutos hasta que aparezca (depende de la carga de trabajo que tengan los servidores de github en ese momento)
+**NOTA**: La configuración de un repo como página web puede llevar unos minutos. 
+
+Es posible que al acceder tu URL te salga un mensaje de error diciendo que la **página no existe**. 
+
+Sólo hay que esperar unos minutos hasta que aparezca (depende de la carga de trabajo que tengan los servidores de github en ese momento)
 
 ## La URL principal de tus prácticas
 
-Si has completado el apartado anterior, ya tienes la URL disponible. La denominaremos: **URL de tus prácticas**, que debe tener esta pinta:
+Si has completado el apartado anterior, ya tienes la URL disponible. 
+
+La denominaremos: **URL de tus prácticas**, que debe tener esta pinta:
 
 > https://TU-USUARIO.github.io/2020-2021-CSAAI-Practicas/
 
@@ -110,7 +118,9 @@ Deberás realizar **dos acciones** con esta URL
 
 ### Añadir la URL a la página principal de tu repositorio
 
-Para que la URL de tus prácticas esté **accesible** para tí o cualquier otra persona que visite tu repo, la colocaremos su página principal. Ve a **tu repositorio** y pincha en el **botón de configuración** que está a la derecha de **About**, en la parte superior derecha
+Para que la URL de tus prácticas esté **accesible** para tí o cualquier otra persona que visite tu repo, la colocaremos su página principal. 
+
+Ve a **tu repositorio** y pincha en el **botón de configuración** que está a la derecha de **About**, en la parte superior derecha
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/url-01.png)
 
@@ -118,7 +128,9 @@ Te aparecerá una ventana nueva donde deberás introducir la **URL de tus práct
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/url-02.png)
 
-Tras apretar el botón verde de **Save changes** aparecerá tu URL en la zona de la derecha, debajo de About. Ahora ya es visible para cualquiera
+Tras apretar el botón verde de **Save changes** aparecerá tu URL en la zona de la derecha, debajo de About. 
+
+Ahora ya es visible para cualquiera
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/url-03.png)
 
@@ -128,11 +140,11 @@ Tras apretar el botón verde de **Save changes** aparecerá tu URL en la zona de
 
 **Envíame** la URL de tus prácticas por **Aula Virtual**. Recuerda que esta URL es la que tiene esta sintáxis: 
 
-> https://TU-USUARIO.github.io/2020-2021-CSAAI-Practicas/
+> https://TU-USUARIO.github.io/2021-2022-CSAAI-Practicas/
 
 ## Poniendo en marcha el hola_mundo
 
-El hola_mundo lo escribimos desde cero y lo probamos en local en la sesión anterior: [Escribiendo el homa mundo desde cero](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S1:-Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#escribiendo-el-hola_mundo-desde-cero)
+El hola_mundo lo escribimos desde cero y lo probamos en local en la sesión anterior: [Escribiendo el homa mundo desde cero](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-1-Introduccion-a-las-tecnologias-web#introducci%C3%B3n-a-html)
 
 Deberás guardar este fichero: **hola_mundo.html** en tu repositorio en la **carpeta P1/S1**
 
