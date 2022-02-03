@@ -92,7 +92,7 @@ Nuestro repo se configura como servidor web y en la parte superior aparece la **
 
 En mi caso, como soy el usuario Obijuan, la URL generada es esta: <https://jesusgpa.github.io/2021-2022-CSAAI-Practicas/>
 
-En tu caso la URL será similar, pero con tu **Nombre de usuario** en vez de Obijuan
+En tu caso la URL será similar, pero con tu **Nombre de usuario** en vez de jesusgpa
 
 Inicialmente, como todavía no hemos añadido ninguna página web, github crea una partir del contenido de tu README. 
 
