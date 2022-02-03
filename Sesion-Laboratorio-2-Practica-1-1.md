@@ -334,7 +334,9 @@ Ahora vemos la **nueva página web**, que estará situada en esta URL (con tu no
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-09.png)
 
-Si la vemos en el **teléfono móvil**, ahora las letras salen más grandes y se ven mejor que en el ejemplo del Hola mundo inicial. Esto es debido a las nuevas etiquetas `<meta>` que se han añadido
+Si la vemos en el **teléfono móvil**, ahora las letras salen más grandes y se ven mejor que en el ejemplo del Hola mundo inicial. 
+
+Esto es debido a las nuevas etiquetas `<meta>` que se han añadido
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-10.png)
 
@@ -348,10 +350,10 @@ Si la vemos en el **teléfono móvil**, ahora las letras salen más grandes y se
 
 Cuando no se indica fichero, el servidor web devuelve **index.html**. Por tanto, tu CV debe estar en ese fichero
 
-* Créalo desde 0 (igual que el hola_mundo2.html), para que se vea bien desde el móvil también
+* Créalo desde 0 (igual que el hola_mundo2.html), para que se vea bien desde el móvil también.
 
-* En el cuerpo mete de momento **etiquetas h1** con los diferentes apartados y **etiquetas p** con los párrafos
-* Según vayamos aprendiendo html y css, lo vas completando
+* En el cuerpo mete de momento **etiquetas h1** con los diferentes apartados y **etiquetas p** con los párrafos.
+* Según vayamos aprendiendo html y css, lo vas completando.
 
 ## Resumen de tareas a realizar
 
@@ -364,7 +366,9 @@ Cuando no se indica fichero, el servidor web devuelve **index.html**. Por tanto,
 
 ## Conclusiones
 
-Ya sabemos cómo configurar nuestro repositorio como servidor web, y colocar fichero html para que sean visibles desde cualquier parte de internet. También tenemos lista la plantilla para hacer nuestro CV, según vayamos aprendiendo html y css
+Ya sabemos cómo configurar nuestro repositorio como servidor web, y colocar fichero html para que sean visibles desde cualquier parte de internet. 
+
+También tenemos lista la plantilla para hacer nuestro CV, según vayamos aprendiendo html y css.
 
 ¡¡Ya lo tenemos todo listo para empezar nuestro viaje al mundo web!!
 
