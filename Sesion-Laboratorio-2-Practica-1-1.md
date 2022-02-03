@@ -152,7 +152,7 @@ Deberás guardar este fichero: **hola_mundo.html** en tu repositorio en la **car
 
 Una vez subido, ya será accesible como página web. Abre la URL de tu repositorio, y añade al final el recurso al que quieres acceder: P1/S1/hola_mundo.html. La **URL completa** de tu **hola mundo** será:
 
-> https://github.com/jesusgpa/2021-2022-CSAAI-Practicas/blob/main/P1/S1/hola_mundo.html
+> https://jesusgpa.github.io/2021-2022-CSAAI-Practicas/P1/S1/hola_mundo.html
 
 Desde el **navegador** del ordenador verás algo como esto:
 
@@ -330,7 +330,7 @@ Lo **subimos** al repositorio.
 
 Ahora vemos la **nueva página web**, que estará situada en esta URL (con tu nombre de usuario en vez del mío): 
 
-> https://obijuan.github.io/2020-2021-CSAAI-Practicas/P1/S1/hola_mundo2.html
+> https://jesusgpa.github.io/2021-2022-CSAAI-Practicas/P1/S1/hola_mundo2.html
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-09.png)
 
