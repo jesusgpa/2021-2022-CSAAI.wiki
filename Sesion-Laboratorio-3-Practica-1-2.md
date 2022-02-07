@@ -18,7 +18,7 @@
 
 ## ¡A practicar!
 
-Para **practicar** con las **etiquetas HTML** haz desde cero los ejemplos mostrados en la [sesión 2 de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S2:-HTML). Guárdalos en **ficheros independientes** y sitúalos en el **directorio P1/S2** de tus prácticas. Comprueba su funcionamiento con la **previsualización** de VSCode y **súbelos** al repositorio
+Para **practicar** con las **etiquetas HTML** haz desde cero los ejemplos mostrados en la [sesión 2 de teoría](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-2-HTML). Guárdalos en **ficheros independientes** y sitúalos en el **directorio P1/S2** de tus prácticas. Comprueba su funcionamiento con la **previsualización** de VSCode y **súbelos** al repositorio
 
 Comprueba que se ven correctamente tanto desde el **ordenador** como desde tu **teléfono móvil**
 
@@ -35,7 +35,7 @@ Continua con tu **práctica del CV**. Todavía no sabemos cómo darle estilo, pe
 
 ## Resumen de tareas a realizar
 
-- [ ] Haz los ejemplos de la [sesión de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S2:-HTML) en P1/S2
+- [ ] Haz los ejemplos de la [sesión 2 de teoría](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-2-HTML) en P1/S2
 - [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
 - [ ] Crea una página índice con enlaces a todos los ejemplos: P1/S2/index.html
 - [ ] Continua trabajando en tu práctica del CV
