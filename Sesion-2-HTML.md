@@ -1,4 +1,3 @@
-
 # Sesión 2: HTML
 
 * **Tiempo**: 2h (50 + 50min)
