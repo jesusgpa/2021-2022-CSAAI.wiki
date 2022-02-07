@@ -20,9 +20,19 @@
 * Tema 7. Codificación multimedia (Parte II)
 * Tema 8. Comunicación multimedia (Parte II)
 * Tema 9. Arquitecturas de red para Multimedia
-# Profesores
+# Profesor
 * [Jesús Parrado Alameda](https://github.com/jesusgpa)
 # Estudiantes
+* [Sandra Barrilero Carrasco](https://github.com/sbarri5)
+* [Paula García Rodríguez](https://github.com/paaulaagarciiaa)
+* [Patricia Pérez Ochayta](https://github.com/PatriciaPOchayta)
+* [Pablo Clarke Álvarez](https://github.com/pclarke17)
+* [Noelia Amengual Mudarra](https://github.com/namengualm)
+* [Muhamad Sidi Mohamed Saleck](https://github.com/mohasm)
+* [Marta Nuñez Garcia](https://github.com/martanunezg)
+* [Lucía Izquierdo Riolobos](https://github.com/luciaizq)
+* [Javier Velles Sánchez](https://github.com/jvelles)
+
 # Cursos anteriores
 * [Página de CSAAI del curso 2020-2021](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki)
 * [Página de CSSAI del curso 2019-2020](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki)
