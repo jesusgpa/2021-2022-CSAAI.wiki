@@ -32,6 +32,16 @@
 * [Marta Nuñez Garcia](https://github.com/martanunezg)
 * [Lucía Izquierdo Riolobos](https://github.com/luciaizq)
 * [Javier Velles Sánchez](https://github.com/jvelles)
+* [Ignacio Andrés Rodríguez de Trío](https://github.com/ignardt)
+* [Gerardo Romero Mendoza](https://github.com/Gerardo-Romero)
+* [Diego Martín Granja](https://github.com/diiegomartin)
+* [Daniel Berganciano Aguilera](https://github.com/dberganciano)
+* [Carlos Gómez-Escalonilla del Casar](https://github.com/carlosgomezcasar)
+* [Alvaro Torres Hernández](https://github.com/atorres1996)
+* [Álvaro Domínguez Errejón](https://github.com/alvarode11)
+* [Alejandro Grande García](https://github.com/AleGran)
+* [Adrián Jiménez Lozano](https://github.com/adrianjl25)
+* [Adrian Barahona Caceres](https://github.com/adri7bara)
 
 # Cursos anteriores
 * [Página de CSAAI del curso 2020-2021](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki)
