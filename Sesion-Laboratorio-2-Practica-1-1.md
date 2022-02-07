@@ -43,7 +43,7 @@ Si prefieres no hablar sobre tí, puedes hacer el currículum de un **personaje 
 
 En esta imagen se muestra el [CV de Hermione Granger](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P1/index.html) (De la saga de Harry Potter) realizado por [Elena Mª del Río Galera](https://github.com/Elenadr) en el curso 2019-2020 
 
-O también puedes echar un vistazo a este otro de [Sara Fernández Torres](https://saraft31.github.io/2020-20121-CSAAI-Practicas/P1/)
+O también puedes echar un vistazo a este otro de [Sara Fernández Torres](https://saraft31.github.io/2020-20121-CSAAI-Practicas/P1/).
 
 ## Enunciado de la Práctica 1 (ESPECIFICACIONES)
 
