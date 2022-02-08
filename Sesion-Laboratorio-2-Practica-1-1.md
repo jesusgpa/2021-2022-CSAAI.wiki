@@ -60,7 +60,7 @@ Crea tu currículum (o falso currículum) utilizando **HTML5** y **CSS3**.
 
 Debe ser una **página estática** alojada en tu **repositorio de Github**, configurado como **página web** (github pages). 
 
-Debe estar accesible en la URL: **https://TU-USUARIO.github.io/2020-2021-CSAAI-Practicas/P1/**
+Debe estar accesible en la URL: **https://TU-USUARIO.github.io/2021-2022-CSAAI-Practicas/P1/**
 
 La página **deberá contener**, al menos, los siguientes elementos:
 
@@ -123,7 +123,7 @@ Si has completado el apartado anterior, ya tienes la URL disponible.
 
 La denominaremos: **URL de tus prácticas**, que debe tener esta pinta:
 
-> https://TU-USUARIO.github.io/2020-2021-CSAAI-Practicas/
+> https://TU-USUARIO.github.io/2021-2022-CSAAI-Practicas/
 
 Deberás realizar **dos acciones** con esta URL
 
@@ -357,7 +357,7 @@ Esto es debido a las nuevas etiquetas `<meta>` que se han añadido
 
 * Tu CV debe estar en la URL: 
 
-> https://TU-USUARIO.github.io/2020-2021-CSAAI-Practicas/P1/
+> https://TU-USUARIO.github.io/2021-2022-CSAAI-Practicas/P1/
 
 Cuando no se indica fichero, el servidor web devuelve **index.html**. Por tanto, tu CV debe estar en ese fichero
 
