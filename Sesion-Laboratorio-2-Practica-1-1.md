@@ -29,6 +29,15 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
+## Tarea SL2 P1.1
+
+- [ ] **Configura** tu repositorio de prácticas como página web
+- [ ] **Añade** la **URL de tus prácticas** en la página principal de tu repo (About)
+- [ ] **Envíame** la **URL de tus prácticas** en la entrega que tienes en **Aula virtual**
+- [ ] Prueba el ejemplo Hola mundo 1 y déjalo en **P1/S1/hola_mundo.html**
+- [ ] Prueba el ejemplo Hola mundo 2 y déjalo en **P1/S1/hola_mundo2.html**
+- [ ] Haz la plantilla de tu CV en **P1/index.html**
+
 ## Introducción
 
 Para familiarizarnos con **HTML**, **CSS**, **Github** y **VSCode** crearemos una página web sencilla: **Tu Currículum**. 
