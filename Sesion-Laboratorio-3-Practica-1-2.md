@@ -16,21 +16,38 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
+## Tareas SL3 P1.2
+
+- [ ] Haz los ejemplos de la [sesión 2 de teoría](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-2-HTML) en P1/S2
+- [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
+- [ ] Crea una página índice con enlaces a todos los ejemplos: P1/S2/index.html
+- [ ] Continua trabajando en tu práctica del CV
+
 ## ¡A practicar!
 
-Para **practicar** con las **etiquetas HTML** haz desde cero los ejemplos mostrados en la [sesión 2 de teoría](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-2-HTML). Guárdalos en **ficheros independientes** y sitúalos en el **directorio P1/S2** de tus prácticas. Comprueba su funcionamiento con la **previsualización** de VSCode y **súbelos** al repositorio
+Para **practicar** con las **etiquetas HTML** haz desde cero los ejemplos mostrados en la [sesión 2 de teoría](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-2-HTML). 
 
-Comprueba que se ven correctamente tanto desde el **ordenador** como desde tu **teléfono móvil**
+Guárdalos en **ficheros independientes** y sitúalos en el **directorio P1/S2** de tus prácticas. 
 
-Haz una **página índice** de todos los ejemplos y guárdala en el fichero **P1/S2/index.html**. Esta página debe tener una lista ordenada con los enlaces a todos los ejemplos
+Comprueba su funcionamiento con la **previsualización** de VSCode y **súbelos** al repositorio.
+
+Comprueba que se ven correctamente tanto desde el **ordenador** como desde tu **teléfono móvil**.
+
+Haz una **página índice** de todos los ejemplos y guárdala en el fichero **P1/S2/index.html**. 
+
+Esta página debe tener una lista ordenada con los enlaces a todos los ejemplos
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L03/html-index-01.png)
 
-Esta página te permitirá probar fácilmente los ejemplos tanto desde el ordenador como desde el móvil. Así es como se ve en un teléfono móvil:
+Esta página te permitirá probar fácilmente los ejemplos tanto desde el ordenador como desde el móvil. 
+
+Así es como se ve en un teléfono móvil:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L03/html-index-02.png)
 
-Continua con tu **práctica del CV**. Todavía no sabemos cómo darle estilo, pero ya puede añadir imágenes y estructura
+Continua con tu **práctica del CV**. 
+
+Todavía no sabemos cómo darle estilo, pero ya puede añadir imágenes y estructura.
 
 
 ## Resumen de tareas a realizar
@@ -42,7 +59,7 @@ Continua con tu **práctica del CV**. Todavía no sabemos cómo darle estilo, pe
 
 ## Conclusiones
 
-Ya sabemos utilizar las **etiquetas básicas** de HTML y poner **enlaces** entre las páginas
+Ya sabemos utilizar las **etiquetas básicas** de HTML y poner **enlaces** entre las páginas.
 
 # Autor
 
