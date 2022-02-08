@@ -29,7 +29,7 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-## Tarea SL2 P1.1
+## Tareas SL2 P1.1
 
 - [ ] **Configura** tu repositorio de prácticas como página web
 - [ ] **Añade** la **URL de tus prácticas** en la página principal de tu repo (About)
