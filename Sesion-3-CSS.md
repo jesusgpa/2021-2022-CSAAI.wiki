@@ -135,7 +135,7 @@ Las letras del cuerpo tienen un color por defecto, pero lo hemos cambiado a negr
 
 Esta forma de asignar el estilo directamente desde las etiquetas **NO SE DEBE USAR**. 
 
-Se describe en este apartado para que se conozca la posibilidad, y porque a veces resulta útil para **depurar**, sin embargo **viola** la **regla de diseño principal** de la separación entre estructura y estilo: **NO SE DEBEN MEZCLAR**
+Se describe en este apartado para que se conozca la posibilidad, y porque a veces resulta útil para **depurar**, sin embargo **viola** la **regla de diseño principal** de la separación entre estructura y estilo: **NO SE DEBEN MEZCLAR**.
 
 ## Dando estilo en la cabecera del HTML
 
@@ -261,11 +261,17 @@ En ambos caso es necesario conocer **las reglas de aplicación del estilo**, par
 
 ### Selectores
 
-Hay **diferentes tipos** de selectores. Veremos algunos de ellos
+Hay **diferentes tipos** de selectores. 
+
+Veremos algunos de ellos.
 
 #### Selección por etiqueta
 
-El que hemos estado usando hasta es el básico: **selección por etiqueta**. Especificamos como selector la **etiqueta HTML** sobre la que queremos actuar. Todo el contenido que esté bajo esas etiquetas se le aplicará el mismo estilo
+El que hemos estado usando hasta es el básico: **selección por etiqueta**. 
+
+Especificamos como selector la **etiqueta HTML** sobre la que queremos actuar. 
+
+Todo el contenido que esté bajo esas etiquetas se le aplicará el mismo estilo.
 
 Como ejemplo usaremos este **fichero HTML**:
 
@@ -292,7 +298,9 @@ Como ejemplo usaremos este **fichero HTML**:
 </html>
 ```
 
-y se define su **estilo** en esta hoja. Se le da un color al fondo y letras del cuerpo, otro a los encabezados H1 y otro a los párrafos
+y se define su **estilo** en esta hoja. 
+
+Se le da un color al fondo y letras del cuerpo, otro a los encabezados H1 y otro a los párrafos.
 
 ```css
 body {
@@ -315,7 +323,13 @@ El **resultado** es el siguiente:
 
 #### Selección por identificador único (id)
 
-Se aplica el estilo sólo a la etiqueta que tiene un **identificador** igual al del selector. Se usa el **símbolo #** delante del identificador. En este ejemplo se ha identificado un párrafo con la cadena **"especial"**.  Mediante el **selector #especial** cambiamos el estilo de ese párrafo únicamente
+Se aplica el estilo sólo a la etiqueta que tiene un **identificador** igual al del selector. 
+
+Se usa el **símbolo #** delante del identificador. 
+
+En este ejemplo se ha identificado un párrafo con la cadena **"especial"**. 
+
+Mediante el **selector #especial** cambiamos el estilo de este párrafo únicamente.
 
 Este es el **fichero HTML**:
 
@@ -364,14 +378,17 @@ p {
   color: white;
 }
 ```
-Todos los **párrafos** tienen como color de su fondo **naranja**, salvo el párrafo "especial" que lo tiene **verde**
-Así es como se **renderiza** la página
+Todos los **párrafos** tienen como color de su fondo **naranja**, salvo el párrafo "especial" que lo tiene **verde**.
+
+Así es como se **renderiza** la página.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ex-05-1.png)
 
 #### Selección de un grupo
 
-Todas las etiquetas que pertecezcan a la **misma clase**, definida con el **atributo class**, se seleccionan con un selector que comienza por un **punto** seguido del **nombre de la clase**. En este **fichero HTML** hemos agrupado los encabezados **h1** y **h2** en la **clase "migrupo"**
+Todas las etiquetas que pertenezcan a la **misma clase**, definida con el **atributo class**, se seleccionan con un selector que comienza por un **punto** seguido del **nombre de la clase**. 
+
+En este **fichero HTML** hemos agrupado los encabezados **h1** y **h2** en la **clase "migrupo"**.
 
 ```html
 <!DOCTYPE html>
