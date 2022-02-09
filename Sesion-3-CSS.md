@@ -49,6 +49,8 @@
 * [MDN Sintaxis CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
 * [W3C Tutorial CSS](https://www.w3schools.com/css/)
 * [CSS Reset](https://piccalil.li/blog/a-modern-css-reset/)
+* [CSS Grid Layout](https://developer.mozilla.org/es/docs/Web/CSS/CSS_Grid_Layout)
+* [Bootstrap Grid System](https://getbootstrap.com/docs/4.3/layout/grid/)
 * [Pixel](https://es.wikipedia.org/wiki/P%C3%ADxel)
 * [Color Hex Color Codes](https://www.color-hex.com/)
 * [Adobe Color](https://color.adobe.com/es/create/color-wheel)
@@ -890,7 +892,7 @@ Usamos este **fichero HTML** que define un cuerpo con un párrafo dentro.
 
 En la **hoja de estilo** ponemos a cero las propiedades de la **caja del cuerpo**: margen 0, relleno 0 y borde deshabilitado. 
 
-Para el **párrafo** hacemos lo mismo pero **activamos el borde**, y le damos el **color azul** para resaltarlo
+Para el **párrafo** hacemos lo mismo pero **activamos el borde**, y le damos el **color azul** para resaltarlo.
 
 ```css
 /* Ponemos a cero todas las propiedades del cuerpo */
@@ -1101,13 +1103,13 @@ En muchos diseños veréis al comienzo algo como esto:
   box-sizing: border-box;
 }
 ```
-Significa que para **TODOS** los elementos se usa este modelo de dimensionado: lo que se especifica es el tamño exterior (y no el interior)
+Significa que para **TODOS** los elementos se usa este modelo de dimensionado: lo que se especifica es el tamaño exterior (y no el interior).
 
 Aquí puedes encontrar [más información sobre esta propiedad](https://www.w3schools.com/css/css3_box-sizing.asp)
 
 ### Más sobre el modelo de caja
 
-En estos [tutoriales del w3chool](https://www.w3schools.com/css/css_boxmodel.asp) se puede encontrar más información sobre el **modelo de caja**
+En estos [tutoriales del w3chool](https://www.w3schools.com/css/css_boxmodel.asp) se puede encontrar más información sobre el **modelo de caja**.
 
 
 # Autor
