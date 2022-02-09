@@ -43,6 +43,12 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
+# Recursos
+
+* [MDN CSS](https://developer.mozilla.org/es/docs/Web/CSS)
+* [MDN Sintaxis CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
+* [W3C Tutorial CSS](https://www.w3schools.com/css/)
+
 ## Introducción
 
 Con **HTML** definimos la **estructura** de nuestros documentos, para almacenar el **contenido de forma estructurada**. 
@@ -171,13 +177,23 @@ En ella se establecen los **valores** de las **propiedades** usando los **select
 </html>
 ```
 
-El **resultado** es exactamente el mismo que en el **ejemplo anterior**.  Esta otra forma de asignar estilo, aunque es mejor que la anterior opciónn, TAMBIÉN **SE DEBE EVITAR**, por el mismo motivo: dentro del fichero HTML estamos mezclando estructura con estilo
+El **resultado** es exactamente el mismo que en el **ejemplo anterior**.  
+
+Esta otra forma de asignar estilo, aunque es mejor que la anterior opción, TAMBIÉN **SE DEBE EVITAR**, por el mismo motivo: dentro del fichero HTML estamos mezclando estructura con estilo.
 
 ## Dando estilo desde una hoja de estilo externa
 
-Esta es la forma buena: utilizar una **hoja de estilo externa**. De esta forma, la separación entre contenido y estilo es muy clara. Se usa un fichero para cada cosa. Las hojas de estilo tienen la extensión **.css**
+Esta es la forma buena: utilizar una **hoja de estilo externa**. 
 
-Para cargar la hoja de estilo se usa la **etiqueta link** desde la cabeza del documento HTML. Se especifica el archivo mediante el **atributo href**. En este caso se está usando el fichero [03-hello.css](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/Examples/03-hello.css)
+De esta forma, la separación entre contenido y estilo es muy clara. 
+
+Se usa un fichero para cada cosa. Las hojas de estilo tienen la extensión **.css**.
+
+Para cargar la hoja de estilo se usa la **etiqueta link** desde la cabeza del documento HTML. 
+
+Se especifica el archivo mediante el **atributo href**. 
+
+En este caso se está usando el fichero [03-hello.css](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/Examples/03-hello.css)
 
 ```html
 <!DOCTYPE html>
@@ -221,21 +237,27 @@ p {
 
 ## Hoja de estilo
 
-La **hoja de estilo** es un conjunto de **reglas** que indican **cómo representar el contenido**. El estándar recibe el nombre de [CSS](https://es.wikipedia.org/wiki/Hoja_de_estilos_en_cascada) que significa **Hojas de estilo en cascada**
+La **hoja de estilo** es un conjunto de **reglas** que indican **cómo representar el contenido**. 
 
-La **sintáxis de las reglas** es la siguiente:
+El estándar recibe el nombre de [CSS](https://es.wikipedia.org/wiki/Hoja_de_estilos_en_cascada) que significa **Hojas de estilo en cascada**.
+
+La **sintaxis de las reglas** es la siguiente:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/css-02.svg)
 
-Se colocan una a continuación de la siguiente. El **selector** es el que permite **seleccionar** las etiquetas HTML a las que **aplicar el estilo**. Para esas etiquetas se especifican las **propiedades** de estilo que se quieren modificar, y el **valor** que asignarles
+Se colocan una a continuación de la siguiente. 
+
+El **selector** es el que permite **seleccionar** las etiquetas HTML a las que **aplicar el estilo**. 
+
+Para esas etiquetas se especifican las **propiedades** de estilo que se quieren modificar, y el **valor** que asignarles.
 
 Al **aplicar** las reglas pueden surgir **dos problemas**:
 
 * Que se apliquen **diferentes reglas** (contradictorias) a los **mismos elementos**. Por ejemplo, que en una regla se diga que la letra de un párrafo es negra y en otra roja. Esto se soluciona conociendo las **prioridades**: Unas reglas tiene más preferencia que otras
 
-* Que haya **elementos sin reglas**. En ese caso **heredan** el estilo de otro ámbito
+* Que haya **elementos sin reglas**. En ese caso **heredan** el estilo de otro ámbito.
 
-En ambos caso es necesario conocer **las reglas de aplicación del estilo**, para saber qué se aplicará en cada momento
+En ambos caso es necesario conocer **las reglas de aplicación del estilo**, para saber qué se aplicará en cada momento.
 
 ### Selectores
 
