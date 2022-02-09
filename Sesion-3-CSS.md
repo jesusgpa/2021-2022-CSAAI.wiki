@@ -87,7 +87,11 @@ background-color: lightblue;
 
 **¿Dónde asignamos estos valores del estilo?** 
 
-Se puede hacer desde tres lugares diferentes: En las **etiquetas HTML**, en la **cabecera HTML** o desde una **hoja de estilo independiente**.
+Se puede hacer desde tres lugares diferentes: 
+
+* En las **etiquetas HTML**. 
+* En la **cabecera HTML**. 
+* Desde una **hoja de estilo independiente**.
 
 ### Dando estilo en las etiquetas HTML
 
@@ -412,7 +416,9 @@ En este **fichero HTML** hemos agrupado los encabezados **h1** y **h2** en la **
 </html>
 ```
 
-Ahora aplicamos esta **hoja de estilo**. Queremos que los encabezados de la **clase "migrupo"** tengan el mismo estilo: fondo azul y letras blancas
+Ahora aplicamos esta **hoja de estilo**. 
+
+Queremos que los encabezados de la **clase "migrupo"** tengan el mismo estilo: fondo azul y letras blancas.
 
 ```css
 body {
@@ -429,7 +435,7 @@ p {
   background-color: orange;
 }
 ```
-Este es el **renderizado** en el navegador
+Este es el **renderizado** en el navegador.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ex-06-1.png)
 
@@ -476,17 +482,31 @@ p {
 
 #### Solución al ejercicio 1
 
-El primer encabezado tiene el identificador **"unico"**, cuyo estilo está definido por el **selector #unico**, por tanto sale en color **rojo**. El segundo y tercer encabezados pertenecen al **mismo grupo**, definido por la **clase resaltado**. Su estilo lo determina el selector de clase **.resaltado**. Por tanto los encabezados **h1** y **h2** salen en color **naranja**.  Por último, el estilo del párrafo lo determina el **selector de etiqueta p**, que le asigna el color **azul**
+El primer encabezado tiene el identificador **"unico"**, cuyo estilo está definido por el **selector #unico**, por tanto sale en color **rojo**. 
+
+El segundo y tercer encabezados pertenecen al **mismo grupo**, definido por la **clase resaltado**. 
+
+Su estilo lo determina el selector de clase **.resaltado**. 
+
+Por tanto los encabezados **h1** y **h2** salen en color **naranja**.
+
+Por último, el estilo del párrafo lo determina el **selector de etiqueta p**, que le asigna el color **azul**.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ej1-1.png)
 
 ## Reglas de aplicación del estilo
 
-A la hora de **aplicar el estilo**, el navegador sigue las siguientes **reglas de aplicación**. Es importante conocerlas
+A la hora de **aplicar el estilo**, el navegador sigue las siguientes **reglas de aplicación**. 
+
+Es importante conocerlas.
 
 ### Regla 1: El último será el primero
 
-Cuando se aplican valores **contradictorios** a la misma propiedad de un elemento, el **último estilo** definido es el que prevalece. En este ejemplo se están aplicando los **colores azul** y **verde** a un **mismo párrafo**. ¿Cual prevalece?
+Cuando se aplican valores **contradictorios** a la misma propiedad de un elemento, el **último estilo** definido es el que prevalece. 
+
+En este ejemplo se están aplicando los **colores azul** y **verde** a un **mismo párrafo**. 
+
+¿Cual prevalece?
 
 ```html
 <!DOCTYPE html>
@@ -509,9 +529,13 @@ Cuando se aplican valores **contradictorios** a la misma propiedad de un element
   </body>
 </html>
 ```
-Aplicando la regla 1, será el color verde. Siempre gana el último definido
+Aplicando la regla 1, será el color verde. 
 
-Lo mismo ocurre en las **hojas de estilo**. Si aplicamos esta hoja al código anterior, que define dos colores diferentes para el encabezado h1, prevalece el color definido en la **última regla**:
+Siempre gana el último definido.
+
+Lo mismo ocurre en las **hojas de estilo**. 
+
+Si aplicamos esta hoja al código anterior, que define dos colores diferentes para el encabezado h1, prevalece el color definido en la **última regla**:
 
 ```css
 /* R1: El último será el primero */
@@ -538,9 +562,13 @@ Al renderizar este **HTML** con su hoja de estilo, obtenemos esto:
 
 ### Regla 2: Inline es INmodificable
 
-El **estilo** aplicado directamente sobre las **etiquetas HTML**, en el fichero html, tiene **prioridad** sobre el estilo aplicado en la **hoja de estilo**.  O visto de otra manera, si definimos el estilo en las etiquetas, no podremos modificarlo con ninguna hoja de estilo
+El **estilo** aplicado directamente sobre las **etiquetas HTML**, en el fichero html, tiene **prioridad** sobre el estilo aplicado en la **hoja de estilo**. 
 
-* **Ejemplo** de uso de la regla. Tenemos este código html, donde se ha definido que el párrafo sea de color azul 
+O visto de otra manera, si definimos el estilo en las etiquetas, no podremos modificarlo con ninguna hoja de estilo.
+
+* **Ejemplo** de uso de la regla. 
+
+Tenemos este código html, donde se ha definido que el párrafo sea de color azul.
 
 
 ```html
@@ -582,7 +610,9 @@ El **resultado** obtenido es este: El párrafo será azul
 
 ## Regla 3: El que no tiene, hereda
 
-Si **NO** está definido un **estilo de un elemento**, lo **heredará** del elemento que lo contiene. En este ejemplo hay un **párrafo** dentro de un **bloque genérico div** que a su vez está dentro del **cuerpo**
+Si **NO** está definido un **estilo de un elemento**, lo **heredará** del elemento que lo contiene. 
+
+En este ejemplo hay un **párrafo** dentro de un **bloque genérico div** que a su vez está dentro del **cuerpo**.
 
 ```html
 <!DOCTYPE html>
@@ -603,7 +633,13 @@ Si **NO** está definido un **estilo de un elemento**, lo **heredará** del elem
 </html>
 ```
 
-Esta es la **hoja de estilo** aplicada. El párrafono no tiene estilo definido. Tampoco el bloque div. Pero el cuerpo sí
+Esta es la **hoja de estilo** aplicada. 
+
+El párrafo no tiene estilo definido. 
+
+Tampoco el bloque div. 
+
+Pero el cuerpo sí.
 
 ```css
 /* R3: El que no tiene hereda */
@@ -614,13 +650,13 @@ body {
 }
 ```
 
-El color de la letra del párrafo será **verde**, porque al no tener estilo propio lo herede de sus contenedores
+El color de la letra del párrafo será **verde**, porque al no tener estilo propio lo herede de sus contenedores.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/R3-1.png)
 
 ### Regla 4: El que no tiene hereda del más cercano
 
-Si un elemento **NO** tiene un estilo definido, lo **hereda del elemento superior más cercano** que  lo contiene, y que sí tiene estilo definido
+Si un elemento **NO** tiene un estilo definido, lo **hereda del elemento superior más cercano** que  lo contiene, y que sí tiene estilo definido.
 
 Usamos la misma estructura del ejemplo anterior: un **párrafo** dentro de un **bloque div** que a su vez está dentro del **cuerpo**:
 
@@ -643,7 +679,9 @@ Usamos la misma estructura del ejemplo anterior: un **párrafo** dentro de un **
 </html>
 ``` 
 
-Aplicamos esta **hoja de estilo**. Ahora el **bloque div sí tiene estilo definido**, por tanto se heredará de él (y no del cuerpo como en el ejemplo anterior)
+Aplicamos esta **hoja de estilo**. 
+
+Ahora el **bloque div sí tiene estilo definido**, por tanto se heredará de él (y no del cuerpo como en el ejemplo anterior).
 
 ```css
 /* R4: El que no tiene hereda del más cercano */
@@ -664,9 +702,11 @@ El **resultado** es este:
 
 ### Regla 5: Primero yo, luego mi clase y luego el resto
 
-Cuando a un **elemento** se le aplica el **mismo estilo** desde diferentes reglas, la **prioridad** la tienen la regla aplicada al **identificador** único. Luego se aplica el estilo de la **clase**, y finalmente el **resto de estilos**
+Cuando a un **elemento** se le aplica el **mismo estilo** desde diferentes reglas, la **prioridad** la tienen la regla aplicada al **identificador** único. 
 
-En este HTML hemos definido un **párrafo** con el **identificador** único **"yo"** y pertenece a la **clase "miclase"**
+Luego se aplica el estilo de la **clase**, y finalmente el **resto de estilos**.
+
+En este HTML hemos definido un **párrafo** con el **identificador** único **"yo"** y pertenece a la **clase "miclase"**.
 
 ```html
 <!DOCTYPE html>
@@ -690,7 +730,7 @@ Aplicamos la siguiente **hoja de estilo**:
 ```css
 /* R5: Primero yo, luego mi clase, y luego el resto */
 
-/* Estlo para el elemento con identificador único yo */
+/* Estilo para el elemento con identificador único yo */
 #yo {
   color: blue;
 }
@@ -706,7 +746,13 @@ p {
 }
 ```
  
-Se ha definido el estilo para los **párrafos** (colo naranja), para la **clase** "mi clase" (verde) y para el **elemento "yo"**. Como la **prioridad** la tiene "yo", el párrafo será de **color azul**.  Si no estuviese definida esa regla, se tomaría la de la clase, y sería de color verde. Si tampoco estuviese definida, se tomaría la del párrafo, y sería naranja
+Se ha definido el estilo para los **párrafos** (color naranja), para la **clase** "mi clase" (verde) y para el **elemento "yo"**. 
+
+Como la **prioridad** la tiene "yo", el párrafo será de **color azul**.  
+
+Si no estuviese definida esa regla, se tomaría la de la clase, y sería de color verde. 
+
+Si tampoco estuviese definida, se tomaría la del párrafo, y sería naranja.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/R5-1.png)
 
@@ -762,36 +808,60 @@ body {
 }
 ```
 
-determinar de qué color se renderizarán los textos **P1**, **P2**, **P3** y **P4**. ¿Cual sería el color de P4 si se elimina la regla de estilo 1?. ¿Cuál sería el color de P4 si se eliminan las reglas de estilo 1 y 2?
+determinar de qué color se renderizarán los textos **P1**, **P2**, **P3** y **P4**. 
+
+¿Cuál sería el color de P4 si se elimina la regla de estilo 1? 
+
+¿Cuál sería el color de P4 si se eliminan las reglas de estilo 1 y 2?
 
 
 #### Solución ejercicio 2
 
-El texto **P1** está dentro de una **etiqueta p**, cuyo estilo está definido en la hoja de estilos (azul). Pero por otro lado estamos definiendo su estilo dentro de la **propia etiqueta**: rojo. Aplicando la regla R1, gana el color rojo. **P1 sale en rojo**
+El texto **P1** está dentro de una **etiqueta p**, cuyo estilo está definido en la hoja de estilos (azul). 
 
-El texto **P2** está dentro otra etiqueta p, que le asigna el color azul. Pero por otro lado el selector #quien le asigna el color naranja. ¿Quién gana? Aplicando la regla 5, gana el selector #quien. **P2 sale en naranja**
+Pero por otro lado estamos definiendo su estilo dentro de la **propia etiqueta**: rojo. 
 
-El texto **P2** es otra etiqueta p, por lo que se le asigna el color azul. Pero también pertenece a la clase "cual", cuyo color lo define el **selector .cual**, es el verde. Aplicando la regla 5, gana el selector de clase. **P3 sale en verde**
+Aplicando la regla R1, gana el color rojo. **P1 sale en rojo**.
 
-Finalmente, el texto **P4** está dentro de una etiqueta p, cuyo estilo está definido sin contradicciones. Sólo se aplica ese estilo. **P4 sale en azul**
+El texto **P2** está dentro otra etiqueta p, que le asigna el color azul. 
+
+Pero por otro lado el selector #quien le asigna el color naranja. 
+
+¿Quién gana? Aplicando la regla 5, gana el selector #quien. **P2 sale en naranja**
+
+El texto **P2** es otra etiqueta p, por lo que se le asigna el color azul. 
+
+Pero también pertenece a la clase "cual", cuyo color lo define el **selector .cual**, es el verde. 
+
+Aplicando la regla 5, gana el selector de clase. **P3 sale en verde**
+
+Finalmente, el texto **P4** está dentro de una etiqueta p, cuyo estilo está definido sin contradicciones. 
+
+Sólo se aplica ese estilo. **P4 sale en azul**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ej2-1.png)
 
-Si se **elimina** la regla de estilo 1, el texto P4 deja de tener estilo, por lo que se hereda de su contenedor más próximo, que en este caso es el bloque DIV. El color de **P4** será por tanto **amarillo**
+Si se **elimina** la regla de estilo 1, el texto P4 deja de tener estilo, por lo que se hereda de su contenedor más próximo, que en este caso es el bloque DIV. 
+
+El color de **P4** será por tanto **amarillo**.
 
 Si se **eliminan** las reglas de estilo 1 y 2, el texto P4 hereda su estilo del cuerpo, que es rosa. **P4 saldrá en rosa**
 
 ## Modelo de caja
 
-Todos los **elementos HTML** se tratan como **cajas**, a la hora de renderizarlos. Cada caja tiene **4 partes**: el **contenido**, el **relleno** (padding), el **borde** y el **margen**
+Todos los **elementos HTML** se tratan como **cajas**, a la hora de renderizarlos. 
+
+Cada caja tiene **4 partes**: el **contenido**, el **relleno** (padding), el **borde** y el **margen**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-01.svg)
 
-Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valores
+Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valores.
 
 ### Activando el borde
 
- Como **ejemplo**, vamos a jugar con el **modelo de caja** de un **párrafo**. Usamos este **fichero HTML** que define un cuerpo con un párrafo dentro
+Como **ejemplo**, vamos a jugar con el **modelo de caja** de un **párrafo**. 
+
+Usamos este **fichero HTML** que define un cuerpo con un párrafo dentro.
 
 ```html
 <!DOCTYPE html>
@@ -809,7 +879,9 @@ Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valo
 </html>
 ```
 
-En la **hoja de estilo** ponemos a cero las propiedades de la **caja del cuerpo**: margen 0, relleno 0 y borde deshabilitado. Para el **párrafo** hacemos lo mismo pero **activamos el borde**, y le damos el **color azul** para resaltarlo
+En la **hoja de estilo** ponemos a cero las propiedades de la **caja del cuerpo**: margen 0, relleno 0 y borde deshabilitado. 
+
+Para el **párrafo** hacemos lo mismo pero **activamos el borde**, y le damos el **color azul** para resaltarlo
 
 ```css
 /* Ponemos a cero todas las propiedades del cuerpo */
@@ -832,11 +904,15 @@ p {
 }
 ```
 
-Este es el aspecto al **renderizarlo**. El **borde** está tocando las paredes del navegador porque no hemos puesto margen. Y el texto interior está lo más cerca posible del borde
+Este es el aspecto al **renderizarlo**. 
+
+El **borde** está tocando las paredes del navegador porque no hemos puesto margen. 
+
+Y el texto interior está lo más cerca posible del borde.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-01.png)
 
-Modificamos el **HTML** para incluir un párrafo adicional, que se colocará debajo del anterior
+Modificamos el **HTML** para incluir un párrafo adicional, que se colocará debajo del anterior.
 
 ```html
 <!DOCTYPE html>
@@ -855,7 +931,7 @@ Modificamos el **HTML** para incluir un párrafo adicional, que se colocará deb
 </html>
 
 ```
-Como los **márgenes están a 0**, los bordes de ambos párrafos se tocan
+Como los **márgenes están a 0**, los bordes de ambos párrafos se tocan.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-02.png)
 
@@ -879,13 +955,17 @@ p {
   border-color: blue;
 }
 ```
-Así es como queda el nuevo **renderizado**. Ahora el texto de los dos párrafos está **más alejado** de los bordes
+Así es como queda el nuevo **renderizado**. 
+
+Ahora el texto de los dos párrafos está **más alejado** de los bordes.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-03.png)
 
 ### Activando el borde del cuerpo
 
-El **cuerpo** es otro elemento html, que también se representa con el **modelo de caja**. Modificamos el estilo para hacer **visible el borde del cuerpo**, y le damos el **color rojo** para resaltarlo
+El **cuerpo** es otro elemento html, que también se representa con el **modelo de caja**. 
+
+Modificamos el estilo para hacer **visible el borde del cuerpo**, y le damos el **color rojo** para resaltarlo.
 
 ```css
 /* Propiedades de la caja del cuerpo */
@@ -905,13 +985,15 @@ p {
 }
 ```
 
-Como no tiene ni márgenes ni relleno, el borde del cuerpo sale **pegado** a las paredes de la ventana del navegador y a los bordes azules de los párrafos
+Como no tiene ni márgenes ni relleno, el borde del cuerpo sale **pegado** a las paredes de la ventana del navegador y a los bordes azules de los párrafos.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-04.png)
 
 ### Dando margen al cuerpo
 
-El borde rojo del cuerpo lo **separamos** de las pareces de la ventana del navegador dando valores al **margen**. Modificamos la **hoja de estilo**:
+El borde rojo del cuerpo lo **separamos** de las pareces de la ventana del navegador dando valores al **margen**. 
+
+Modificamos la **hoja de estilo**:
 
 ```css
 /* Propiedades de la caja del cuerpo */
@@ -930,13 +1012,19 @@ p {
   border-color: blue;
 }
 ```
-Y este es el **resultado**. Los bordes rojo y azul todavía se tocan. Pero el rojo ya no toca a los del navegador
+Y este es el **resultado**. 
+
+Los bordes rojo y azul todavía se tocan. 
+
+Pero el rojo ya no toca a los del navegador.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-05.png)
 
 ### Dando relleno al cuerpo
 
-Ahora añadimos relleno al cuerpo. La hoja de estilo queda:
+Ahora añadimos relleno al cuerpo. 
+
+La hoja de estilo queda:
 
 ```css
 /* Propiedades de la caja del cuerpo */
@@ -955,7 +1043,9 @@ p {
   border-color: blue;
 }
 ```
-Y en el renderizado vemos cómo ahora el **marco rojo** del cuerpo ya **NO** toca a los azules de los párrafos. Aunque todavía los azules sí se tocan entre sí (porque no tienen margen)
+Y en el renderizado vemos cómo ahora el **marco rojo** del cuerpo ya **NO** toca a los azules de los párrafos. 
+
+Aunque todavía los azules sí se tocan entre sí (porque no tienen margen).
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-06.png)
 
@@ -987,9 +1077,13 @@ El **renderizado** queda de la siguiente manera:
 
 ### Calculando el tamaño de un objeto
 
-Cuando se establece el tamaño de cualquier objeto mediante las propiedades **width** y **height**, por defecto indican el **tamaño interior**. El tamaño real será estas dimensiones más el relleno (padding) más el borde.
+Cuando se establece el tamaño de cualquier objeto mediante las propiedades **width** y **height**, por defecto indican el **tamaño interior**. 
 
-Esto resulta muy incómodo la mayoría de las veces. Por eso, este comportamiento se puede cambiar usando la propiedad **box-sizing: border-box;**
+El tamaño real será estas dimensiones más el relleno (padding) más el borde.
+
+Esto resulta muy incómodo la mayoría de las veces. 
+
+Por eso, este comportamiento se puede cambiar usando la propiedad **box-sizing: border-box;**
 
 En muchos diseños veréis al comienzo algo como esto:
 
