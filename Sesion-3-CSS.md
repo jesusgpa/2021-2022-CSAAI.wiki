@@ -59,25 +59,37 @@ El **contenido** y el **estilo** son dos cosas completamente diferentes, aunque 
 
 Hacer esta separación tiene las siguientes **ventajas**:
 
-* Conceptualmente **son cosas diferentes**. Se tratan por separado
-* **Mayor facilidad** para realizar cambios: se puede añadir contenido sin tener que preocuparse por el formato final
-* **Independencia** entre los generadores de contenido y los generadores de hoja de estilo. Los expertos en contenido no tiene que saber nada de estio. Y los expertos en estilo no tiene que saber nada del contenido
-* Posibilidad de mostrar **diferentes representaciones** del mismo contenido (Por ejemplo según el dispositivo usado)
+* Conceptualmente **son cosas diferentes**. Se tratan por separado.
+* **Mayor facilidad** para realizar cambios: se puede añadir contenido sin tener que preocuparse por el formato final.
+* **Independencia** entre los generadores de contenido y los generadores de hoja de estilo. Los expertos en contenido no tiene que saber nada de estio. Y los expertos en estilo no tiene que saber nada del contenido.
+* Posibilidad de mostrar **diferentes representaciones** del mismo contenido (Por ejemplo según el dispositivo usado).
 
 ## Estilo y propiedades
 
-El **estilo** se define dando **valores** a las **propiedades** de los **elementos**. Una propiedad es por ejemplo **color**. Así, de manera genérica (luego vemos los detalles), para cambiar el color de la letra de un elelmento hay que asignar un valor a la **propiedad color**. Para cambiar su fondo, asignamos un valor a la **propiedad background-color**
+El **estilo** se define dando **valores** a las **propiedades** de los **elementos**. 
+
+Una propiedad es por ejemplo **color**. 
+
+Así, de manera genérica (luego vemos los detalles), para cambiar el color de la letra de un elemento hay que asignar un valor a la **propiedad color**. 
+
+Para cambiar su fondo, asignamos un valor a la **propiedad background-color**.
 
 ```css
 color: blue;
 background-color: lightblue;
 ```
 
-**¿Dónde asignamos estos valores del estilo?**. Se puede hacer desde tres luegares diferentes: En las **etiquetas HTML**, en la **cabecera HTML** o desde una **hoja de estilo independiente**
+**¿Dónde asignamos estos valores del estilo?** 
+
+Se puede hacer desde tres lugares diferentes: En las **etiquetas HTML**, en la **cabecera HTML** o desde una **hoja de estilo independiente**.
 
 ### Dando estilo en las etiquetas HTML
 
-Empezamos por el ejemplo **Hola Mundo**, que sólo define un **encabezado h1** y un **párrafo** dentro del cuerpo. Damos un **color azul claro** al **fondo del cuerpo**, **color negro** a las letras del encabezado y un **color azul** a las **letras del párrafo**. Esto lo hacemos desde el atributo **style** de las etiquetas
+Empezamos por el ejemplo **Hola Mundo**, que sólo define un **encabezado h1** y un **párrafo** dentro del cuerpo. 
+
+Damos un **color azul claro** al **fondo del cuerpo**, **color negro** a las letras del encabezado y un **color azul** a las **letras del párrafo**. 
+
+Esto lo hacemos desde el atributo **style** de las etiquetas.
 
 ```html
 <!DOCTYPE html>
@@ -105,17 +117,25 @@ El **renderizado** quedaría así:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ex-01-1.png)
 
-La **estrutura** la representamos con su **estilo**, para que sea más fácil entender algunos conceptos:
+La **estructura** la representamos con su **estilo**, para que sea más fácil entender algunos conceptos:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ex-01-2.svg)
 
-El **color del fondo** del cuerpo se ha establecido en azul claro, pero el color del fondo del resto de los elementos, h1 y p, **NO** se ha modificado. Sin embargo también se ponen en azul porque lo **heredan** del cuerpo. Las letras del cuerpo tienen un color por defecto, pero lo hemos cambiado a negro en la etiqueta H1 y azul para el párrafo
+El **color del fondo** del cuerpo se ha establecido en azul claro, pero el color del fondo del resto de los elementos, h1 y p, **NO** se ha modificado. 
 
-Esta forma de asignar el estilo directamente desde las etiquetas **NO SE DEBE USAR**. Se describe en este apartado para que se conozca la posibilidad, y porque a veces resulta útil para **depurar**, sin embargo **viola** la **regla de diseño principal** de la separación entre estructura y estilo: **NO SE DEBEN MEZCLAR**
+Sin embargo también se ponen en azul porque lo **heredan** del cuerpo. 
+
+Las letras del cuerpo tienen un color por defecto, pero lo hemos cambiado a negro en la etiqueta H1 y azul para el párrafo.
+
+Esta forma de asignar el estilo directamente desde las etiquetas **NO SE DEBE USAR**. 
+
+Se describe en este apartado para que se conozca la posibilidad, y porque a veces resulta útil para **depurar**, sin embargo **viola** la **regla de diseño principal** de la separación entre estructura y estilo: **NO SE DEBEN MEZCLAR**
 
 ## Dando estilo en la cabecera del HTML
 
-Otra manera de definir el estilo es usando la **etiqueta style** dentro de la **cabeza del HTML**. En ella se establecen los **valores** de las **propiedades** usando los **selectores**, que veremos más adelante
+Otra manera de definir el estilo es usando la **etiqueta style** dentro de la **cabeza del HTML**. 
+
+En ella se establecen los **valores** de las **propiedades** usando los **selectores**, que veremos más adelante.
 
 ```html
 <!DOCTYPE html>
