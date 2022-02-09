@@ -197,7 +197,9 @@ Esta es la forma buena: utilizar una **hoja de estilo externa**.
 
 De esta forma, la separación entre contenido y estilo es muy clara. 
 
-Se usa un fichero para cada cosa. Las hojas de estilo tienen la extensión **.css**.
+Se usa un fichero para cada cosa. 
+
+Las hojas de estilo tienen la extensión **.css**.
 
 Para cargar la hoja de estilo se usa la **etiqueta link** desde la cabeza del documento HTML. 
 
