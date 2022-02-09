@@ -48,6 +48,7 @@
 * [MDN CSS](https://developer.mozilla.org/es/docs/Web/CSS)
 * [MDN Sintaxis CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
 * [W3C Tutorial CSS](https://www.w3schools.com/css/)
+* [CSS Reset](https://piccalil.li/blog/a-modern-css-reset/)
 * [Pixel](https://es.wikipedia.org/wiki/P%C3%ADxel)
 * [Color Hex Color Codes](https://www.color-hex.com/)
 * [Adobe Color](https://color.adobe.com/es/create/color-wheel)
