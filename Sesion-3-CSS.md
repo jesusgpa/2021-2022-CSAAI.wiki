@@ -57,6 +57,7 @@
 * [Hero Patterns](https://heropatterns.com/)
 * [Imagify](https://imagify.io/optimizer/)
 * [Canva](https://www.canva.com/)
+* [<Hack Design>](https://hackdesign.org/)
 
 ## Introducción
 
