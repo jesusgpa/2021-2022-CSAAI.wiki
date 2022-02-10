@@ -52,6 +52,7 @@
 * [Bootstrap Grid System](https://getbootstrap.com/docs/4.3/layout/grid/)
 * [Pixel](https://es.wikipedia.org/wiki/P%C3%ADxel)
 * [Color Hex Color Codes](https://www.color-hex.com/)
+* [Color Hex W3C](https://www.w3schools.com/colors/colors_hexadecimal.asp)
 * [Adobe Color](https://color.adobe.com/es/create/color-wheel)
 * [Hero Patterns](https://heropatterns.com/)
 * [Imagify](https://imagify.io/optimizer/)
