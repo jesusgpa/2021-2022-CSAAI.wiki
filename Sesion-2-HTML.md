@@ -26,7 +26,6 @@
 * [Agrupando e identificando elementos](#agrupando-e-identificando-elementos)
 * [Comentarios](#comentarios)
 * [Nuevo en HTML5](#nuevo-en-html5) 
-* [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
