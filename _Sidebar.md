@@ -31,7 +31,7 @@
 
 * L5: Probando Javascript 
 * L6: Calculadora simple  
-* L7: ¡Practica!
+* L7: ¡Práctica!
 
 ## Práctica 3: Videojuego retro
 
