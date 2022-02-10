@@ -38,7 +38,6 @@
   * [Calculando el tamaño de un objeto](#calculando-el-tama%C3%B1o-de-un-objeto)
   * [Más sobre el modelo de caja](#m%C3%A1s-sobre-el-modelo-de-caja)
 * [Diseño de la página (layout)](#dise%C3%B1o-de-la-p%C3%A1gina-layout)
-* [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
