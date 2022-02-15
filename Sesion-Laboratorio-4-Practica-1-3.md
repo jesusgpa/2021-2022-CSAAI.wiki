@@ -101,7 +101,9 @@ Al poner la primera llave (**{**) automáticamente nos aparecerá la **llave de 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-04.png)
 
-**Pulsamos Enter**. El cursor pasa a la siguiente línea y aplica **automáticamente** un **indentado**. 
+**Pulsamos Enter**. 
+
+El cursor pasa a la siguiente línea y aplica **automáticamente** un **indentado**. 
 
 Comenzamos a escribir la **propiedad background-color**, en cuanto hemos escrito las primeras letras nos aparecen las **sugerencias**:
 
@@ -157,7 +159,9 @@ Comprueba que también te funciona correctamente en el navegador en tu ordenador
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-15.png)
 
-Luego **súbelo** al repositorio remoto y visualízalo como **página web**. Ahora lo podrás ver también desde el **teléfono móvil**
+Luego **súbelo** al repositorio remoto y visualízalo como **página web**. 
+
+Ahora lo podrás ver también desde el **teléfono móvil**.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-16.jpg)
 
@@ -178,11 +182,13 @@ h1  {
 
 Guardamos el fichero (recuerda que se guarda muy fácilmente con el atajo **Control-S**). 
 
-La previsualización todavía NO se actualiza
+La previsualización todavía NO se actualiza.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-16.png)
 
-Vamos a la pestaña del fichero test-01.html y lo guardamos (o pulsamos **Control-S**). Ahora ya sí que se **actualiza**
+Vamos a la pestaña del fichero test-01.html y lo guardamos (o pulsamos **Control-S**). 
+
+Ahora ya sí que se **actualiza**.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-18.png)
 
