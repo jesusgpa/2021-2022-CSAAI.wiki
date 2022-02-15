@@ -58,6 +58,6 @@
 
 ### Curso 2021/2022
 
-* [2022-05: Parcial 1 - 19 de Mayo de 2022]  
-* [2022-06: Parcial 2 - 02 de Julio de 2022]
+* [2022 -: Parcial 1 ]  
+* [2022 -: Parcial 2 ]
 * [Final. Conv. extraordinaria ]
