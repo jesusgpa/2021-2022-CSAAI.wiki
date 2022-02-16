@@ -47,6 +47,7 @@
 * [MDN CSS](https://developer.mozilla.org/es/docs/Web/CSS)
 * [MDN Sintaxis CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
 * [W3C Tutorial CSS](https://www.w3schools.com/css/)
+* [CSS Tricks](https://css-tricks.com/)
 * [CSS Reset](https://piccalil.li/blog/a-modern-css-reset/)
 * [CSS Grid Layout](https://developer.mozilla.org/es/docs/Web/CSS/CSS_Grid_Layout)
 * [Bootstrap Grid System](https://getbootstrap.com/docs/4.3/layout/grid/)
