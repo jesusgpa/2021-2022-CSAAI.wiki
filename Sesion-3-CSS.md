@@ -56,6 +56,7 @@
 * [Color Hex W3C](https://www.w3schools.com/colors/colors_hexadecimal.asp)
 * [Adobe Color](https://color.adobe.com/es/create/color-wheel)
 * [Google Fonts](https://fonts.google.com/)
+* [Font Awesome](https://fontawesome.com/)
 * [Helvetica](http://www.area-documental.com/player.php?titulo=Helvetica)
 * [Hero Patterns](https://heropatterns.com/)
 * [Imagify](https://imagify.io/optimizer/)
