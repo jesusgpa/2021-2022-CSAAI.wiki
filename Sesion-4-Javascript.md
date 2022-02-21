@@ -77,22 +77,28 @@ Aplicaciones multiplataforma (que en realidad son webs locales).
 
 ## JS en el cliente
 
-En esta asignatura nos centraremos en usar **JS** para desarrollar la **parte del cliente** y crear **páginas web interactivas**. Todos nuestros programas JS están asociados a un **fichero HTML** y **SIEMPRE SE EJECUTARÁN EN EL NAVEGADOR**
+En esta asignatura nos centraremos en usar **JS** para desarrollar la **parte del cliente** y crear **páginas web interactivas**. 
 
-Cuando desarrollamos programas en Javascript para las páginas web, **trabajamos en local**. Los **ficheros** están en nuestro **ordenador local** y el navegador los cargas desde nuestro disco duro, en vez de hacer peticiones al servidor
+Todos nuestros programas JS están asociados a un **fichero HTML** y **SIEMPRE SE EJECUTARÁN EN EL NAVEGADOR**.
+
+Cuando desarrollamos programas en Javascript para las páginas web, **trabajamos en local**. 
+
+Los **ficheros** están en nuestro **ordenador local** y el navegador los carga desde nuestro disco duro, en vez de hacer peticiones al servidor.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/intro-03.svg)
 
 ### Objetos disponibles en el navegador
 
-Puesto que **nuestro programa JS se ejecuta en el navegador**, sólo tenemos acceso a los **elementos** que este ponga a nuestra disposición. Cuando se ejecutan nuestro programas tenemos **acceso directo** (sin tener que importar nada) a los siguientes **elementos**:
+Puesto que **nuestro programa JS se ejecuta en el navegador**, sólo tenemos acceso a los **elementos** que este ponga a nuestra disposición. 
+
+Cuando se ejecutan nuestro programas tenemos **acceso directo** (sin tener que importar nada) a los siguientes **elementos**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/intro-05.svg)
 
-* **Consola básica**. Objeto `console`. Nos permite escribir mensajes en la consola
-* **Interfaz gráfica del navegador**. Objeto `window`. Nos permite acceder a la interfaz gráfica del navegador. Por ejemplo para lanzar una ventana nuevo (pop-up)
+* **Consola básica**. Objeto `console`. Nos permite escribir mensajes en la consola.
+* **Interfaz gráfica del navegador**. Objeto `window`. Nos permite acceder a la interfaz gráfica del navegador. Por ejemplo para lanzar una ventana nuevo (pop-up).
 * **Recursos del navegador**. Objeto `navigator`. A través de este objeto podemos saber qué elementos están disponibles: sistema de almacenamiento local, webworkers, posicionamiento...
-* **Interfaz con documento HTML**. Objeto `document`: Nodo raiz de nuestro documento HTML. A través de una API accedemos a todos los elementos del DOM (Document Object Model)
+* **Interfaz con documento HTML**. Objeto `document`: Nodo raíz de nuestro documento HTML. A través de una API accedemos a todos los elementos del DOM (Document Object Model)
 
 ## Programa Hola Mundo
 
@@ -102,21 +108,33 @@ El programa **hola mundo** en Javascript es el siguiente:
 console.log("¡¡Hola Mundo!!")
 ```
 
-Al ejecutarlo muestra el mensaje "**¡¡Hola mundo!!**" en la consola del navegador. El objeto `console`, que pone el navegador a neustra disposición, contiene el método `log()` para imprimir mensajes en la consola. Para probarlo abrimos el navegador (Por ejemplo Firefox) y en el menú superior derecho pinchamos abrimos la opción de **web developer/Web console**
+Al ejecutarlo muestra el mensaje "**¡¡Hola mundo!!**" en la consola del navegador. 
+
+El objeto `console`, que pone el navegador a nuestra disposición, contiene el método `log()` para imprimir mensajes en la consola. 
+
+Para probarlo abrimos el navegador (Por ejemplo Firefox) y en el menú superior derecho pinchamos abrimos la opción de **web developer/Web console**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-01.gif)
 
-Esto nos abre una console con el **intérprete de Javascript** listo. Ahí escribimos nuestro código javascript para probarlo
+Esto nos abre una console con el **intérprete de Javascript** listo. 
+
+Ahí escribimos nuestro código javascript para probarlo.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-02.png)
 
 ## Ejecutando JS desde nuestros documentos HTML
 
-Existen **tres formas** de enlazar nuestro código javascript con el HTML
+Existen **tres formas** de enlazar nuestro código javascript con el HTML.
 
 #### Desde las etiquetas HTML
 
-El código javascript lo podemos empotrar directamente en las etiquetas HTML. Por un lado podemos **ejecutar el código** cuando ocurra un **evento**, como un **click** de ratón (onclick).  Por otro lado podemos ejecutarlo al **pinchar sobre un enlace**. En este documento se muestran ambas posibilidades:
+El código javascript lo podemos empotrar directamente en las etiquetas HTML. 
+
+Por un lado podemos **ejecutar el código** cuando ocurra un **evento**, como un **clic** de ratón (onclick). 
+
+Por otro lado podemos ejecutarlo al **pinchar sobre un enlace**. 
+
+En este documento se muestran ambas posibilidades:
 
 * **Ejemplo 1**
 
@@ -148,26 +166,34 @@ El código javascript lo podemos empotrar directamente en las etiquetas HTML. Po
 </body>
 </html>
 ```
-Dentro del cuerpo se han definido un **párrafo** y un **enlace**. En el párrafo se ha cambiado el valor del atributo **onclick**:
+Dentro del cuerpo se han definido un **párrafo** y un **enlace**. 
+
+En el párrafo se ha cambiado el valor del atributo **onclick**:
 
 ```
 onclick="console.log('Pulsado sobre Párrafo');"
 ```
-Esto significa que cada vez que se genere el **evento click** sobre este **párrafo**, se ejecutará el código javascript que está entrecomillado
+Esto significa que cada vez que se genere el **evento clic** sobre este **párrafo**, se ejecutará el código javascript que está entrecomillado.
 
-Para probarlo lo **abrimos en el navegador**, y sacamos la **consola**
+Para probarlo lo **abrimos en el navegador**, y sacamos la **consola**.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-03.png)
 
-Al hacer **click** sobre el párrafo y sobre el enlace obtenemos los mensajes en la consola
+Al hacer **clic** sobre el párrafo y sobre el enlace obtenemos los mensajes en la consola.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-04.gif)
 
-Aunque podemos incluir javascript dentro del HTML, **NO ES BUENA PRÁCTICA HACERLO**. Nosotros siempre situaremos nuestro código en un **fichero separado**. Este estilo empotrado sólo lo utilizaremos una vez en nuestros código: para **llamar a nuestro programa principal** (main)
+Aunque podemos incluir javascript dentro del HTML, **NO ES BUENA PRÁCTICA HACERLO**. 
+
+Nosotros siempre situaremos nuestro código en un **fichero separado**. 
+
+Este estilo empotrado sólo lo utilizaremos una vez en nuestro código: para **llamar a nuestro programa principal** (main)
 
 ### Usando la etiqueta <script> 
 
-El navegador ejecutará **cualquier código javascript** delimitado por las etiquetas `<script>` y `</script>`. En este ejemplo se ha incluido **código javascript** en el **cuerpo del HTML** (pero se puede poner también en la cabeza) que muestra un par de mensajes en la **consola**
+El navegador ejecutará **cualquier código javascript** delimitado por las etiquetas `<script>` y `</script>`. 
+
+En este ejemplo se ha incluido **código javascript** en el **cuerpo del HTML** (pero se puede poner también en la cabeza) que muestra un par de mensajes en la **consola**.
 
 ```html
 <!DOCTYPE html>
@@ -190,17 +216,23 @@ El navegador ejecutará **cualquier código javascript** delimitado por las etiq
 </body>
 </html>
 ```
-Al **ejecutarlo** y abrir la **consola** vemos esto
+Al **ejecutarlo** y abrir la **consola** vemos esto.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-05.png)
 
-Nada más cargarse la página HTML se **ejecuta el código javascript**, que lo único que hace es **imprimir dos mensajes** en la **consola** del navegador
+Nada más cargarse la página HTML se **ejecuta el código javascript**, que lo único que hace es **imprimir dos mensajes** en la **consola** del navegador.
 
-Igual que hemos comentado en el caso anterior, **NO ES UNA BUENA PRÁCTICA** colocar código dentro del HTML. Es preferible situar el código javascript en un fichero separado
+Igual que hemos comentado en el caso anterior, **NO ES UNA BUENA PRÁCTICA** colocar código dentro del HTML. 
+
+Es preferible situar el código javascript en un fichero separado.
 
 ### Javascript en un fichero externo
 
-Esta es la forma recomendada de hacer: Situar el código javascript en un **fichero separado**. Usamos el **atributo src** de la etiqueta `<script>` para especificar el fichero javascript. En este ejemplo HTML se invoca el código javascript que está situado en el fichero **Ej-03.js**
+Esta es la forma recomendada de hacer: Situar el código javascript en un **fichero separado**. 
+
+Usamos el **atributo src** de la etiqueta `<script>` para especificar el fichero javascript. 
+
+En este ejemplo HTML se invoca el código javascript que está situado en el fichero **Ej-03.js**
 
 ```html
 <!DOCTYPE html>
@@ -232,19 +264,25 @@ console.log("Se recomienda hacerlo así");
 console.log("------");
 ```
 
-En Javascript utilizamos dos símbolos de dividir consecutivos `//` para poner **comentarios** en una línea. Tabién podemos utilizar los mismos comentarios que en CSS:  `/*` para empezar y `*/` para terminar
+En Javascript utilizamos dos símbolos de dividir consecutivos `//` para poner **comentarios** en una línea. 
 
-Al **ejecutarlo** y ver la **consola** obtenemos lo siguiente
+También podemos utilizar los mismos comentarios que en CSS:  `/*` para empezar y `*/` para terminar.
+
+Al **ejecutarlo** y ver la **consola** obtenemos lo siguiente:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-06.png)
 
-Si el nombre del fichero .js es incorrecto o se el navegador no es capaz de encontrarlo, aparecerá en la **consola** un mensaje como el siguiente
+Si el nombre del fichero .js es incorrecto o se el navegador no es capaz de encontrarlo, aparecerá en la **consola** un mensaje como el siguiente:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-07.png)
 
 ## Ejecución retrasada: defer
 
-El **código javascript** se ejecuta según el fichero HTML se va procesando. Puede ocurrir que se comience a ejecutar el programa cuando todavía **no se ha terminado de procesar el fichero HTML**. Esto no es un problema salvo que desde el código js tengamos que acceder al propio documento HTML
+El **código javascript** se ejecuta según el fichero HTML se va procesando. 
+
+Puede ocurrir que se comience a ejecutar el programa cuando todavía **no se ha terminado de procesar el fichero HTML**. 
+
+Esto no es un problema salvo que desde el código js tengamos que acceder al propio documento HTML.
 
 Para **garantizar** que nuestro código js se empiece a ejecutar una vez que el **fichero html ha sido procesado completamente**, y que por tanto tenemos acceso a él, utilizaremos el atributo defer en la etiqueta `<script>`
 
@@ -274,7 +312,9 @@ console.log("defer....")
 
 ## Plantilla para nuestros proyectos
 
-Nuestros proyectos tendrán un fichero **HTML** con la estructura y contenido, otro **CSS** con el estilo y un tercero **JS** con el código. La **plantilla HTML** es la siguiente:
+Nuestros proyectos tendrán un fichero **HTML** con la estructura y contenido, otro **CSS** con el estilo y un tercero **JS** con el código. 
+
+La **plantilla HTML** es la siguiente:
 
 ```html
 <!DOCTYPE html>
@@ -301,9 +341,9 @@ Nuestros proyectos tendrán un fichero **HTML** con la estructura y contenido, o
 </html>
 ```
 
-Esta plantilla carga una **hoja de estilos** y un **código javascript** desde ficheros exteriores
+Esta plantilla carga una **hoja de estilos** y un **código javascript** desde ficheros exteriores.
 
-El resto del fichero HTML lo haremos como hasta ahora: colocando etiquetas con sus identificadores **id** y agrupándolas en clases con **class**
+El resto del fichero HTML lo haremos como hasta ahora: colocando etiquetas con sus identificadores **id** y agrupandolas en clases con **class**.
 
 La **hoja de estilos** usada en la plantilla es esta:
 
@@ -337,11 +377,17 @@ Al **ejecutarlo** en el navegador y **abrir la consola** vemos estos:
 
 ## Accediendo a los elementos HTML
 
-Desde el **código javascript** tenemos acceso a todos los elementos del árbol HTML mediante el [DOM](https://es.wikipedia.org/wiki/Document_Object_Model): **Modelo de Objetos del documento**. Accedemos a ellos mediante el objeto `document` que tenemos disponible. Este objeto tiene una serie de **métodos** para localizar los elementos de nuestro interés. Estos son algunos ejemplos:
+Desde el **código javascript** tenemos acceso a todos los elementos del árbol HTML mediante el [DOM](https://es.wikipedia.org/wiki/Document_Object_Model): **Modelo de Objetos del documento**. 
 
-* **document.getElementById(id)**: Obtener el elemento cuyo identificador es id. Devuelve un único elemento, ya que este identificador debe ser único
-* **document.getElementsByClassName(nombre)**: Obtener un array con todos los elementos que pertenecen a la clase nombre
-* **document.getelementsByTagName(nombre)**: Obtener un array con todos los elementos que tienen un nombre de etiqueta igual al indicado
+Accedemos a ellos mediante el objeto `document` que tenemos disponible. 
+
+Este objeto tiene una serie de **métodos** para localizar los elementos de nuestro interés. 
+
+Estos son algunos ejemplos:
+
+* **document.getElementById(id)**: Obtener el elemento cuyo identificador es id. Devuelve un único elemento, ya que este identificador debe ser único.
+* **document.getElementsByClassName(nombre)**: Obtener un array con todos los elementos que pertenecen a la clase nombre.
+* **document.getelementsByTagName(nombre)**: Obtener un array con todos los elementos que tienen un nombre de etiqueta igual al indicado.
 
 ### Ejemplo 5: Leyendo un párrafo
 
@@ -365,9 +411,13 @@ Partimos de este **fichero HTML** donde hay un párrafo identificado como "test"
 </html>
 ```
 
-Para localizar el párrafo identificado como **"test"** usamos el método **getElementById('test')**. El texto contenido en un elemento HTML es accesible mediante la **propiedad innerHTML**
+Para localizar el párrafo identificado como **"test"** usamos el método **getElementById('test')**. 
 
-Este es el código **javascript** de ejemplo, que se invoca una vez cargada la página. Lo primero que hacemos es **localizar** el párrafo test, y luego **imprimimos su texto**
+El texto contenido en un elemento HTML es accesible mediante la **propiedad innerHTML**.
+
+Este es el código **javascript** de ejemplo, que se invoca una vez cargada la página. 
+
+Lo primero que hacemos es **localizar** el párrafo test, y luego **imprimimos su texto**.
 
 ```javascript
 
@@ -387,17 +437,23 @@ Al **ejecutarlo** en el navegador y abrir la **consola** vemos lo siguiente:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-09.png)
 
-Efectivamente, al ejecutarse el código javascript, ha impreso en la consola lo mismo que había en el párrafo en el HTML
+Efectivamente, al ejecutarse el código javascript, ha impreso en la consola lo mismo que había en el párrafo en el HTML.
 
 ## Eventos
 
-Javascript es un **lenguaje orientado a eventos**, pensado para **ejecutar acciones** cada vez que ocurren cosas, como un click del ratón, la pulsación de una tecla, la carga de una página, etc
+Javascript es un **lenguaje orientado a eventos**, pensado para **ejecutar acciones** cada vez que ocurren cosas, como un clic del ratón, la pulsación de una tecla, la carga de una página, etc.
 
-Las funciones que atienden a esos eventos se denominan **manejadores**. Los elementos HTML tiene unos atributos para definir estos manejadores. Ya conocemos uno: **onclick**
+Las funciones que atienden a esos eventos se denominan **manejadores**. 
+
+Los elementos HTML tiene unos atributos para definir estos manejadores. 
+
+Ya conocemos uno: **onclick**
 
 ### Ejemplo 6: Detectando un click
 
-Vamos a **configurar un manejador** para que cada vez que se haga **click** sobre el párrafo identificado como **test** se imprima un **mensaje en la consola**. El **código HTML** es el siguiente (es similar al del ejemplo 5)
+Vamos a **configurar un manejador** para que cada vez que se haga **clic** sobre el párrafo identificado como **test** se imprima un **mensaje en la consola**. 
+
+El **código HTML** es el siguiente (es similar al del ejemplo 5)
 
 ```html
 <!DOCTYPE html>
@@ -416,14 +472,14 @@ Vamos a **configurar un manejador** para que cada vez que se haga **click** sobr
 </html>
 ```
 
-El **código javascript** es el siguiente. Definimos la función **manejador_parrafo()** para que se ejecute con cada click de ratón. En el **main()** configuramos el manejador
+El **código javascript** es el siguiente. Definimos la función **manejador_parrafo()** para que se ejecute con cada click de ratón. En el **main()** configuramos el manejador.
 
 ```javascript
-//-- Manejador del evento click sobre el párrafo test
-//-- Cada vez que se hace click en el se invoca a esta función
+//-- Manejador del evento clic sobre el párrafo test
+//-- Cada vez que se hace clic en el párrafo se invoca a esta función
 function manejador_parrafo()
 {
-  console.log("Click sobre el párrafo...")
+  console.log("Clic sobre el párrafo...")
 }
 
 console.log("Ejecutando js...")
@@ -442,21 +498,31 @@ test.onclick = manejador_parrafo;
 ```javascript
 test.onclick = manejador_parrafo;
 ```
-Estamos usando la **función manejador_parrafo** como un **objeto**, y por eso NO usamos manejador_parrafo() con los paréntesis al final. Si se ponen los paréntesis lo que se hace es llamar a la función primero y asignar a onclick el valor devuelto por ella. Es un **ERROR MUY COMUN**
+Estamos usando la **función manejador_parrafo** como un **objeto**, y por eso NO usamos manejador_parrafo() con los paréntesis al final. 
+
+Si se ponen los paréntesis lo que se hace es llamar a la función primero y asignar a onclick el valor devuelto por ella. 
+
+Es un **ERROR MUY COMUN**.
 
 Lo **ejecutamos** en el navegador y **abrimos la consola**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-10.png)
 
-En esta **animación** lo vemos en funcionamiento. Se hace un click **5 veces**. La primera aparece el mensaje, y en las restantes aparece un número a la izquierda del texto, indicando que se repite el número de veces indicado por el número
+En esta **animación** lo vemos en funcionamiento. 
+
+Se hace un click **5 veces**. 
+
+La primera aparece el mensaje, y en las restantes aparece un número a la izquierda del texto, indicando que se repite el número de veces indicado por el número.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-11.gif)
 
-Si **recargamos** la página, se hace un **reset** y se ejecuta el programa otra vez desde el comienzo
+Si **recargamos** la página, se hace un **reset** y se ejecuta el programa otra vez desde el comienzo.
 
 ### Ejemplo 7: Manejador compacto
 
-En Javascript se usan tanto los eventos que **NO** hace falta definir una nueva función externa, sino que se puede **crear en la propia asignación del manejador**. Así, el código javascript del ejemplo anterior se podría escribir de esta manera:
+En Javascript se usan tanto los eventos que **NO** hace falta definir una nueva función externa, sino que se puede **crear en la propia asignación del manejador**. 
+
+Así, el código javascript del ejemplo anterior se podría escribir de esta manera:
 
 ```javascript
 console.log("Ejecutando js...")
@@ -479,11 +545,17 @@ La **función manejador_párrafo()** ha desaparecido, y se ha incluido directame
   }
 ```
 
-El **comportamiento** es **exactamente el mismo** que antes: cada vez que se hace click sobre el párrafono, se ejecuta el código console.log("Click sobre el párrafo..."). La diferencia es que esta **notación** es **más compacta**, y nos **ahorramos** el tener que definir el nombre de una función. Lo cual tiene mucho sentido, porque esta función nunca será llamada desde otro lugar, sino que sólo se ejecuta al hacer click en el párrafo
+El **comportamiento** es **exactamente el mismo** que antes: cada vez que se hace clic sobre el párrafo, se ejecuta el código console.log("Click sobre el párrafo..."). 
+
+La diferencia es que esta **notación** es **más compacta**, y nos **ahorramos** el tener que definir el nombre de una función. 
+
+Lo cual tiene mucho sentido, porque esta función nunca será llamada desde otro lugar, sino que sólo se ejecuta al hacer clic en el párrafo.
 
 ### Ejemplo 8:  Notación () => 
 
-Existe todavía otra notación más compacta para definir los manejadores, que nos ahorra escribir la palabra clave **function**. Este ejemplo es igual que los dos anteriores, pero usando esta nueva notación
+Existe todavía otra notación más compacta para definir los manejadores, que nos ahorra escribir la palabra clave **function**. 
+
+Este ejemplo es igual que los dos anteriores, pero usando esta nueva notación.
 
 ```javascript
 console.log("Ejecutando js...")
@@ -500,11 +572,15 @@ test.onclick = () => {
 
 ## Modificando elementos HTML
 
-Una vez que hemos localizado el **elemento html**, no sólo podemos **leer sus propiedades**, sino que las **podemos modificar**. He incluso se pueden **añadir nuevos elementos HTML** para que se incorporen al **árbol**
+Una vez que hemos localizado el **elemento html**, no sólo podemos **leer sus propiedades**, sino que las **podemos modificar**. 
+
+He incluso se pueden **añadir nuevos elementos HTML** para que se incorporen al **árbol**.
 
 ### Ejemplo 9: Escribiendo texto en un párrafo
 
-Haremos un ejemplo que **cambie el texto** de un párrafo al hacer click sobre otro párrafo. En el **HTML** definimos **dos párrafos**, identificados como **test1** y **test2**:
+Haremos un ejemplo que **cambie el texto** de un párrafo al hacer clic sobre otro párrafo. 
+
+En el **HTML** definimos **dos párrafos**, identificados como **test1** y **test2**:
 
 ```html
 <!DOCTYPE html>
@@ -522,7 +598,9 @@ Haremos un ejemplo que **cambie el texto** de un párrafo al hacer click sobre o
 </body>
 </html>
 ```
-Desde el código javascript definimos el **manejador** para que se ejecute al hacer **click** sobre el **párrafo 2**. Dentro del manejador, obtenemos el elemento párrafo 1 y cambiamos su texto asignando uno nuevo a través de la propiedad **innerHTML**
+Desde el código javascript definimos el **manejador** para que se ejecute al hacer **clic** sobre el **párrafo 2**. 
+
+Dentro del manejador, obtenemos el elemento párrafo 1 y cambiamos su texto asignando uno nuevo a través de la propiedad **innerHTML**
 
 ```js
 //-- Leer el elemento párrafo test2
