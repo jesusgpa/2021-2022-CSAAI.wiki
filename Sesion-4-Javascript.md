@@ -272,7 +272,7 @@ Al **ejecutarlo** y ver la **consola** obtenemos lo siguiente:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-06.png)
 
-Si el nombre del fichero .js es incorrecto o se el navegador no es capaz de encontrarlo, aparecerá en la **consola** un mensaje como el siguiente:
+Si el nombre del fichero .js es incorrecto o el navegador no es capaz de encontrarlo, aparecerá en la **consola** un mensaje como el siguiente:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-07.png)
 
