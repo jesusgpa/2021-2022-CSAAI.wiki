@@ -618,11 +618,15 @@ test2.onclick = () => {
   test1.innerHTML = "¡TEXTO CAMBIADO!"
 }
 ```
-Ejecutamos el código en el navegador, con la consola abierta. Al hacer clic en el párrafo inferior, el texto del párrafo superior cambia:
+Ejecutamos el código en el navegador, con la consola abierta. 
+
+Al hacer clic en el párrafo inferior, el texto del párrafo superior cambia:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-11.png) 
 
-En esta **animación** vemos el proceso completo. Al hacer una **recarga** de la página aparece el **texto original**
+En esta **animación** vemos el proceso completo. 
+
+Al hacer una **recarga** de la página aparece el **texto original**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-12.gif)
 
