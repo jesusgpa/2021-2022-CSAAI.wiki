@@ -36,14 +36,16 @@
 
 ## Introducción
 
-¡Vamos a aprender Javascript!. Es un **lenguaje de programación** que nos permite **interactuar** con los objetos definidos en nuestros **documentos HTML**
+Vamos a aprender Javascript. 
+
+Es un **lenguaje de programación** que nos permite **interactuar** con los objetos definidos en nuestros **documentos HTML**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/intro-01.svg)
 
-* Sintaxis derivada de C y Java. No tiene nada que ver con Java
-* Aparición 1995. Netscape. Lenguaje de scripts para navegadores
-* 1997 sale el primer estándar: ECMAScript 
-* Javascript está en el top 1 de lenguajes más usados, en github ([Octoverse, 2020](https://octoverse.github.com/))
+* Sintaxis derivada de C y Java. No tiene nada que ver con Java.
+* Aparición 1995. Netscape. Lenguaje de scripts para navegadores.
+* 1997 sale el primer estándar: ECMAScript. 
+* Javascript está en el top 1 de lenguajes más usados, en github ([Octoverse, 2021](https://octoverse.github.com/))
 
 ## Usos de Javascript
 
@@ -52,18 +54,26 @@ Hay un **núcleo de js** común a todos los usos: la propia definición del leng
 Los **usos** son:
 
 * **JS en cliente**. Se ejecuta en el navegador
-  * Interactuar con el navegador
-  * Interactuar con los documentos HTML
-  * Dibujar en la página
-  * El código se ejecuta **dentro del navegador**
+  * Interactuar con el navegador.
+  * Interactuar con los documentos HTML.
+  * Dibujar en la página.
+  * El código se ejecuta **dentro del navegador**.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/intro-02.svg)
 
-* **JS en servidor**: node.js. Es un lenguaje que se **ejecuta sobre la máquina** (y por tanto se tiene acceso a todos los recursos). Esto se ve en la asignatura [Laboratorio de Tecnologías Audiovisuales en la Web](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki) en cuarto curso. Es similar a ejecutar programas en otro lenguaje, como por ejemplo python
+* **JS en servidor**: node.js. 
+
+Es un lenguaje que se **ejecuta sobre la máquina** (y por tanto se tiene acceso a todos los recursos). 
+
+Esto se ve en la asignatura [Laboratorio de Tecnologías Audiovisuales en la Web](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki) en cuarto curso. 
+
+Es similar a ejecutar programas en otro lenguaje, como por ejemplo python.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/intro-04.svg)
 
-* **Programas de ordenador con interfaz web**: [electron](https://electronjs.org/). Aplicaciones multiplataforma (que en realidad son webs locales)
+* **Programas de ordenador con interfaz web**: [electron](https://electronjs.org/). 
+
+Aplicaciones multiplataforma (que en realidad son webs locales).
 
 ## JS en el cliente
 
