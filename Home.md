@@ -42,6 +42,7 @@
 * [Alejandro Grande García](https://github.com/AleGran)
 * [Adrián Jiménez Lozano](https://github.com/adrianjl25)
 * [Adrian Barahona Caceres](https://github.com/adri7bara)
+* [Nuria González Veiga](https://github.com/gonzaleznuria12)
 
 # Cursos anteriores
 * [Página de CSAAI del curso 2020-2021](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki)
