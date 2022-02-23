@@ -62,6 +62,8 @@
 * [Imagify](https://imagify.io/optimizer/)
 * [Canva](https://www.canva.com/)
 * [Hack Design](https://hackdesign.org/)
+* [Validar la calidad del código HTML](https://validator.w3.org/#validate_by_uri)
+* [Validar la calidad del código CSS](https://jigsaw.w3.org/css-validator/)
 
 ## Introducción
 
