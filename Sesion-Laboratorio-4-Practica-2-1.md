@@ -1,7 +1,7 @@
 # Sesión Laboratorio 5: Práctica 2-1
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 16 de Marzo de 2021
+* **Fecha**: Martes, 24 de Febrero de 2022
 * **Objetivos de la sesión**:
   * Enunciado de la práctica 2
   * Toma de contacto con Javascript
