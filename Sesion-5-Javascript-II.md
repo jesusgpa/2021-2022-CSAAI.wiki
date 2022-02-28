@@ -1,7 +1,7 @@
 # Sesión 5: Javascript II
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Jueves, 18-Marzo-2021 
+* **Fecha**: Martes, 1-Marzo-2021 
 * **Objetivos de la sesión**:
   * Seguimos aprendiendo conceptos básicos de Javascript, que nos permitan hacer las prácticas
   * Manejando variables
