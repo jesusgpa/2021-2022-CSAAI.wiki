@@ -92,7 +92,11 @@ boton.onclick = () => {
 }
 ```
 
-Primero obtenemos todos los elementos de la **interfaz gráfica** que necesitamos: el **display** y el **pulsador**. Luego definimos una **variable contador**, inicializada a **0**. Finalmente modificamos la **función de retrollamada** del botón para que cada vez que se apriete se **incremente el contador** y se introduzca su valor en el display
+Primero obtenemos todos los elementos de la **interfaz gráfica** que necesitamos: el **display** y el **pulsador**. 
+
+Luego definimos una **variable contador**, inicializada a **0**. 
+
+Finalmente modificamos la **función de retrollamada** del botón para que cada vez que se apriete se **incremente el contador** y se introduzca su valor en el display.
 
 Lo **lanzamos** en el navegador, y tras darle cuatro veces al pulsador tendríamos lo siguiente:
 
@@ -104,10 +108,12 @@ Y en esta **animación** lo vemos en **acción**:
 
 ### Ejemplo 2: Añadiendo los clicks al párrafo
 
-Haremos lo mismo que antes: un **contador de clicks**, pero ahora en vez de meter el nuevo valor machacando el que había antes, lo **añadiremos al párrafo** a continuación del anterior. Basta con usar el **operador de añadir** cadenas: `+=`
+Haremos lo mismo que antes: un **contador de clicks**, pero ahora en vez de meter el nuevo valor machacando el que había antes, lo **añadiremos al párrafo** a continuación del anterior. 
+
+Basta con usar el **operador de añadir** cadenas: `+=`
 
 ```js
-//-- Contador de clicks de boton
+//-- Contador de clics de botón
 
 console.log("Ejecutando JS...");
 
@@ -130,7 +136,9 @@ boton.onclick = () => {
 }
 ```
 
-Lo que veremos en el párrafo es similar a esto. Cada vez que hacemos click el **contador se incrementa** y se **añade** al párrafo, por lo que va **creciendo**
+Lo que veremos en el párrafo es similar a esto. 
+
+Cada vez que hacemos click el **contador se incrementa** y se **añade** al párrafo, por lo que va **creciendo**.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/cont-01.png)
 
@@ -141,9 +149,13 @@ En esta **animación** lo vemos en acción:
 
 ## Trabajando con objetos
 
-Los **objetos** en javascript son **contenedores** que almacenan pares **nombre:valor**.  Se puede tratar bien de **datos**, denominados **atributos**, o bien de **acciones** (funciones) que se denominan **métodos**
+Los **objetos** en javascript son **contenedores** que almacenan pares **nombre:valor**.  
 
-Los **objetos** los usamos para **organizar datos**, **agrupar variables** y **estructurar nuestro código** para que sea **más fácilmente reutilizable**. Se pueden crear de tres maneras:
+Se puede tratar bien de **datos**, denominados **atributos**, o bien de **acciones** (funciones) que se denominan **métodos**.
+
+Los **objetos** los usamos para **organizar datos**, **agrupar variables** y **estructurar nuestro código** para que sea **más fácilmente reutilizable**. 
+
+Se pueden crear de tres maneras:
 
 * Directamente al **crear una variable**, utilizando las llaves `{}`. Se denominan **objetos literales**
 * Mediante una **función constructora**
@@ -151,7 +163,11 @@ Los **objetos** los usamos para **organizar datos**, **agrupar variables** y **e
 
 ### Objetos literales
 
-Los objetos literales se crean al definir variables (let) o constantes (const). Entre llaves `{}` se sitúan los pares `nombre:valor`. La sintáxis genérica es la siguiente:
+Los objetos literales se crean al definir variables (let) o constantes (const). 
+
+Entre llaves `{}` se sitúan los pares `nombre:valor`. 
+
+La sintaxis genérica es la siguiente:
 
 ```js
 {
@@ -162,15 +178,25 @@ Los objetos literales se crean al definir variables (let) o constantes (const). 
 }
 ```
 
-Donde los **valores** puede ser **variables**, **constantes**, otros **objetos** o **funciones**. Las funciones situadas dentro de un objeto se denominan **métodos**
+Donde los **valores** puede ser **variables**, **constantes**, otros **objetos** o **funciones**. 
+
+Las funciones situadas dentro de un objeto se denominan **métodos**.
 
 #### Ejemplo 3: Contador con objeto literal
 
-Vamos a **reestructurar** el Ejemplo 1 para usar objetos. Antes usábamos la variable **cont** para almacenar el contador. Ahora lo rehacemo de la siguiente manera:
+Vamos a **reestructurar** el Ejemplo 1 para usar objetos. 
 
-* Por un lado, **agrupamos** los dos elementos de la **interfaz** en el objeto **gui**. A través de gui tenemos acceso a todo lo relacionado con la interfaz gráfica, en vez que tenerlo disperson en elmentos aislados. Esto es muy cómodo porque el **objeto gui** lo podemos pasar como parámetro a otras **funciones**
+Antes usábamos la variable **cont** para almacenar el contador. 
 
-* Por otro lado, el elemento **contador** lo convertimos en un **objeto** que contiene por un lado su **valor** y por otro el método **inc** para incrementarlo
+Ahora lo rehacemos de la siguiente manera:
+
+* Por un lado, **agrupamos** los dos elementos de la **interfaz** en el objeto **gui**. 
+
+A través de gui tenemos acceso a todo lo relacionado con la interfaz gráfica, en vez que tenerlo disperso en elementos aislados. 
+
+Esto es muy cómodo porque el **objeto gui** lo podemos pasar como parámetro a otras **funciones**.
+
+* Por otro lado, el elemento **contador** lo convertimos en un **objeto** que contiene por un lado su **valor** y por otro el método **inc** para incrementarlo.
 
 El **fichero HTML** sigue siendo el mismo que antes:
 
@@ -198,7 +224,7 @@ y este es el fichero **javascript**:
 console.log("Ejecutando JS...");
 
 //-- Crear objeto gui, con los elementos de la interfaz gráfica
-//-- Al tenerlo agrupado podemos pasarlo como parámetro o asignárselo
+//-- Al tenerlo agrupado podemos pasarlo como parámetro o asignarlo
 //-- a otro objeto
 const gui = {
   display: document.getElementById("display"),
@@ -214,19 +240,25 @@ const counter = {
   }
 }
 
-//-- Acciones: Ligar el boton al contador
+//-- Acciones: Ligar el botón al contador
 gui.boton.onclick = () => {
   counter.inc(1)
 }
 ```
 
-La **función de retrollamada** del botón ahora sólo tiene que llamar al método **counter.inc(1)** para incrementarlo. Hemos añadido el parámetro para poder hacer, en el siguiente ejemplo, que también se **decremente**, sin más que cambiar el parámetro por -1. El funcionamiento es exactamente igual que el del ejemplo anterior
+La **función de retrollamada** del botón ahora sólo tiene que llamar al método **counter.inc(1)** para incrementarlo. 
+
+Hemos añadido el parámetro para poder hacer, en el siguiente ejemplo, que también se **decrementa**, sin más que cambiar el parámetro por -1. 
+
+El funcionamiento es exactamente igual que el del ejemplo anterior.
 
 Las **funciones en javascript** se tratan como cualquier otro **objeto**, y por tanto se pueden usar para meterlas dentro de otros objeto, en un array, pasarlo como parámetro a otra función, etc...
 
 #### Ejemplo 4: Contador de incremento/decremento
 
-Ahora queremos añadir un **nuevo botón** para **decrementar** el contador cada vez que se pulse. Por un lado **modificamos el HTML** para añadir el nuevo elemento:
+Ahora queremos añadir un **nuevo botón** para **decrementar** el contador cada vez que se pulse. 
+
+Por un lado **modificamos el HTML** para añadir el nuevo elemento:
 
 
 ```html
@@ -247,7 +279,9 @@ Ahora queremos añadir un **nuevo botón** para **decrementar** el contador cada
 </html>
 ```
 
-En el **código javascript** añadimos el nuevo elemento dentro del objeto **gui** y establecemos una **nueva función de retrollamada** que invocará a **counter.inc(-1)**. El **objeto contador queda exactamente igual**: lo hemos podido reutilizar
+En el **código javascript** añadimos el nuevo elemento dentro del objeto **gui** y establecemos una **nueva función de retrollamada** que invocará a **counter.inc(-1)**. 
+
+El **objeto contador queda exactamente igual**: lo hemos podido reutilizar.
 
 ```js
 console.log("Ejecutando JS...");
@@ -292,11 +326,19 @@ Y el nuevo **funcionamiento** se muestra en esta **animación**: incrementamos y
 
 ### Constructores
 
-Los objetos literales son muy cómodos, pero son **únicos**. Sólo hay uno por cada declaración. En muchas ocasiones necesitaremos utilizar **más copias** del mismo objeto. O incluso crear los **objetos bajo demanda**, según los vayamos necesitando
+Los objetos literales son muy cómodos, pero son **únicos**. 
+
+Sólo hay uno por cada declaración. 
+
+En muchas ocasiones necesitaremos utilizar **más copias** del mismo objeto. 
+
+O incluso crear los **objetos bajo demanda**, según los vayamos necesitando.
 
 #### Ejemplo 5: Dos contadores con incremento/decremento
 
-Modificaremos el ejemplo anterior para incluir **dos contadores**, cada uno controlado con sus propias teclas de incremento/decremento. Para ello hay que definir el **constructor** del contador y luego crear los objetos a través de ese constructor, usando la palabra reservada **new**
+Modificaremos el ejemplo anterior para incluir **dos contadores**, cada uno controlado con sus propias teclas de incremento/decremento. 
+
+Para ello hay que definir el **constructor** del contador y luego crear los objetos a través de ese constructor, usando la palabra reservada **new**.
 
 El fichero **HTML** es:
 
@@ -322,7 +364,15 @@ El fichero **HTML** es:
 </html>
 ```
 
-Y este es el nuevo **javascript**. La **función counter** es el **constructor**. Devuelve un objeto contador. Como argumento se le pasa el **display** a usar para cada contador creado. Se almacena en el interior del objecto y se usa cada vez que se llama al **método inc** para modificar su valorjs
+Y este es el nuevo **javascript**. 
+
+La **función counter** es el **constructor**. 
+
+Devuelve un objeto contador. 
+
+Como argumento se le pasa el **display** a usar para cada contador creado. 
+
+Se almacena en el interior del objeto y se usa cada vez que se llama al **método inc** para modificar su valorjs
 
 ```js
 console.log("Ejecutando JS...");
@@ -393,13 +443,13 @@ y en esta **animación** se muestra su **funcionamiento**
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-06.gif)
 
-Tenemos **dos contadores** independientes, pero con su estructura definida en un **constructor único**
+Tenemos **dos contadores** independientes, pero con su estructura definida en un **constructor único**.
 
 ### Clases
 
-A partir del 2015, se incluyó la posibilidad de **utilizar clases**, que nos permiten definir la estructura de los objetos, de forma similar a como se hace en otros lenguajes de programación
+A partir del 2015, se incluyó la posibilidad de **utilizar clases**, que nos permiten definir la estructura de los objetos, de forma similar a como se hace en otros lenguajes de programación.
 
-La **sintáxis** de la clase es la siguiente:
+La **sintaxis** de la clase es la siguiente:
 
 ```js
 class nombre_clase {
@@ -424,7 +474,11 @@ class nombre_clase {
 
 #### Ejemplo 6: Clase counter
 
-Vamos a modificar el ejemplo 5 para utilizar la **clase counter**. Sólo tenemos que sustituir la **función constructora counter** que teníamos antes por la nueva clase. El resto del código es igual
+Vamos a modificar el ejemplo 5 para utilizar la **clase counter**. 
+
+Sólo tenemos que sustituir la **función constructora counter** que teníamos antes por la nueva clase. 
+
+El resto del código es igual.
 
 ```js
 //-- Clase counter para crear contadores
@@ -433,7 +487,7 @@ Vamos a modificar el ejemplo 5 para utilizar la **clase counter**. Sólo tenemos
 class counter {
 
     //-- Constructor del objeto
-    //-- Inicializacion de las propiedades
+    //-- Inicialización de las propiedades
     constructor(display) {
 
         //-- Valor del contador
@@ -454,9 +508,13 @@ class counter {
 
 ## Cronometrando con setInterval
 
-En javascript podemos ejecutar **acciones temporizadas** por medio de la función **setinterval**, que llama a una función cada cierto **tiempo**
+En javascript podemos ejecutar **acciones temporizadas** por medio de la función **setinterval**, que llama a una función cada cierto **tiempo**.
 
-El siguiente programa se puede **probar directamente** en la **consola** de javascript del navegador. Primero definimos la funcion que queremos que se ejecute cada cierto tiempo. La podemos llamar como queramos:
+El siguiente programa se puede **probar directamente** en la **consola** de javascript del navegador. 
+
+Primero definimos la función que queremos que se ejecute cada cierto tiempo. 
+
+La podemos llamar como queramos:
 
 ```javascript
 function timer() {
@@ -464,7 +522,9 @@ function timer() {
 }
 ```
 
-Simplemente haremos que salga un **mensaje** por la consola cada vez que se llama. Ahora la activamos con setInterval para que se ejecute cada **segundo** (1000 milisegundos)
+Simplemente haremos que salga un **mensaje** por la consola cada vez que se llama. 
+
+Ahora la activamos con setInterval para que se ejecute cada **segundo** (1000 milisegundos)
 
 ```javascript
 t1 = setInterval(timer, 1000)
@@ -474,7 +534,7 @@ Al hacerlo, veremos cómo la consola se actualiza **cada segundo**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-07.gif)
 
-Para **desactivarlo** hay que llamar a la **funcion clearInterval** y pasarle como argumento el **temporizador** obtenido en su creación:
+Para **desactivarlo** hay que llamar a la **función clearInterval** y pasarle como argumento el **temporizador** obtenido en su creación:
 
 ```javascript
 clearInterval(t1)
@@ -482,7 +542,11 @@ clearInterval(t1)
 
 ### Ejemplo 7: Cronómetro
 
-Vamos a implementar un cronómetro que me muestre en la pantalla el número **centésimas**, **segundos** y **minutos** transcurridos. En este cronómetro definimos tres acciones: Comenzar (start), parar (stop) y poner a cero (reset). Lo modelamos como una **clase** que tiene con estos tres **métodos definidos**
+Vamos a implementar un cronómetro que me muestre en la pantalla el número **centésimas**, **segundos** y **minutos** transcurridos. 
+
+En este cronómetro definimos tres acciones: Comenzar (start), parar (stop) y poner a cero (reset). 
+
+Lo modelamos como una **clase** que tiene con estos tres **métodos definidos**.
 
 Esta **clase** la metemos en el fichero **crono.js**:
 
@@ -502,7 +566,7 @@ class Crono {
         this.timer = 0;  //-- Temporizador asociado
     }
 
-    //-- Metodo que se ejecuta cada centésima
+    //-- Método que se ejecuta cada centésima
     tic() {
         //-- Incrementar en una centesima
         this.cent += 1;
@@ -553,13 +617,14 @@ class Crono {
 }
 ```
 
-El objeto crono tiene **cuatro métodos**: 
-* **tic()**, que es el que se ejecuta cada **centésima** (10 milisegundos), y es el que recalcula el tiempo, además de actualizar el **display** con el nuevo valor
-* **start()**: Arrancar el cronómetro. Se encarga de llamar a **setInterval**, pero sólo una vez. e usa el atributo timer para saber si ya estaba en marcha o no
-* **stop()**: Parar el cronómetro. Se elimina el temporizador, si es que estaba lanzado
-* **reset()**: Poner a cero el cronómetro
+El objeto crono tiene **cuatro métodos**:
+ 
+* **tic()**, que es el que se ejecuta cada **centésima** (10 milisegundos), y es el que recalcula el tiempo, además de actualizar el **display** con el nuevo valor.
+* **start()**: Arrancar el cronómetro. Se encarga de llamar a **setInterval**, pero sólo una vez. e usa el atributo timer para saber si ya estaba en marcha o no.
+* **stop()**: Parar el cronómetro. Se elimina el temporizador, si es que estaba lanzado.
+* **reset()**: Poner a cero el cronómetro.
 
-La aplicación del cronómetro la definimos en el fichero **Ej-07.js**
+La aplicación del cronómetro la definimos en el fichero **Ej-07.js**.
 
 ```js
 //-- Elementos de la gui
@@ -596,9 +661,13 @@ gui.reset.onclick = () => {
 }
 ```
 
-Creamos el objeto **gui** que contine a todos los elementos de la interfaz html: el **display** y los **tres botones**. Luego creamos el **objeto crono** y configuramos las funciones de retrollamada de los botones de la interfaz.
+Creamos el objeto **gui** que contiene a todos los elementos de la interfaz html: el **display** y los **tres botones**. 
 
-Por último, en el **fichero HTML** tenemos que indicarle que cargue los **dos ficheros javascript**. Primero el de la clase y luego el principal:
+Luego creamos el **objeto crono** y configuramos las funciones de retrollamada de los botones de la interfaz.
+
+Por último, en el **fichero HTML** tenemos que indicarle que cargue los **dos ficheros javascript**. 
+
+Primero el de la clase y luego el principal:
 
 ```html
 <!DOCTYPE html>
@@ -626,7 +695,9 @@ Este es un ejemplo de **funcionamiento**:
 
 ## Arrays
 
-Los arrays nos permiten **agrupar** elementos heterogéneos, y **enumerarlos**. A diferencia de otros lenguajes, los elementos almacenados en un array pueden ser **cualquier objeto javascript**: una cadena, una función, un objecto...
+Los arrays nos permiten **agrupar** elementos heterogéneos, y **enumerarlos**. 
+
+A diferencia de otros lenguajes, los elementos almacenados en un array pueden ser **cualquier objeto javascript**: una cadena, una función, un objecto...
 
 Este es un ejemplo de **array de cadenas**:
 
@@ -634,16 +705,24 @@ Este es un ejemplo de **array de cadenas**:
 const identificador = ["display", "boton1", "boton2"];
 ```
 
-Accedemos a los elementos usando su **índice**. El primer elemento es el 0. Así, el elemento identificador[0] representa a la cadena "display". El atributo **length** nos da su tamaño
+Accedemos a los elementos usando su **índice**. 
 
-Los arrays los podemos **recorrer** de diversas formas. Este ejemplo recorre los tres identificadores anteriores e imprime sus cadenas
+El primer elemento es el 0. 
+
+Así, el elemento identificador[0] representa a la cadena "display". 
+
+El atributo **length** nos da su tamaño.
+
+Los arrays los podemos **recorrer** de diversas formas. 
+
+Este ejemplo recorre los tres identificadores anteriores e imprime sus cadenas.
 
 ```js
 for (let i=0; i < identificador.length; i++) {
   console.log(identificador[i])
 }
 ```
-Utilizando el método **forEach()**, que ejecuta la función de callback para cada elemento del array
+Utilizando el método **forEach()**, que ejecuta la función de callback para cada elemento del array.
 
 ```js
 
@@ -662,19 +741,25 @@ for (let element of identificador) {
 
 ## Calculadora
 
-Vamos a ver algunas cosas **útiles** para hacer la calculadora de la práctica 2
+Vamos a ver algunas cosas **útiles** para hacer la calculadora de la práctica 2.
 
 ### Ejemplo 8: Agrupando los botones por clase
 
-Las **funciones de retrollamada** de los **botones** de la calculadora se pueden establecer como ya sabemos: asignamos un **identificador único** (id) a cada botón y utilizamos el método **document.getElementByID()** para acceder al componente
+Las **funciones de retrollamada** de los **botones** de la calculadora se pueden establecer como ya sabemos: asignamos un **identificador único** (id) a cada botón y utilizamos el método **document.getElementByID()** para acceder al componente.
 
-Sin embargo, en aplicaciones en las que hay **muchos botones**, este método es poco recomendable. Es mejor automatizarlo, haciendo un **bucle** que lea todos los botones y que establezca sus funciones de retrollamada
+Sin embargo, en aplicaciones en las que hay **muchos botones**, este método es poco recomendable. 
 
-Así, todos los botones que representan **números** en nuestra calculadora, lo podemos agrupar en la **clase dígito**. A través del método `document.getElementsByClassName()` obtenemos una colección con todos los elementos que pertenecen a esa clase. Es decir, todos los botones que representan un dígito
+Es mejor automatizarlo, haciendo un **bucle** que lea todos los botones y que establezca sus funciones de retrollamada.
 
-Además, la **etiqueta button** permite usar el **atributo value** para asignar un valor a cada botón
+Así, todos los botones que representan **números** en nuestra calculadora, lo podemos agrupar en la **clase dígito**. 
 
-En este **fichero HTML** tenemos definidos dos botones para los **dígitos** 1 y 2 respectivamente
+A través del método `document.getElementsByClassName()` obtenemos una colección con todos los elementos que pertenecen a esa clase. 
+
+Es decir, todos los botones que representan un dígito.
+
+Además, la **etiqueta button** permite usar el **atributo value** para asignar un valor a cada botón.
+
+En este **fichero HTML** tenemos definidos dos botones para los **dígitos** 1 y 2 respectivamente.
 
 ```html
 <!DOCTYPE html>
@@ -710,11 +795,15 @@ Al **ejecutarlo**, vemos en la **consola** sus valores:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/botones-01.png)
 
-### Ejemplo 9: Función de retrollamada para todos los miembros de una clase
+### Ejemplo 9: Función de retrollamada para todos los miembros de una clase.
 
-Ahora que sabemos recorrer todos los elementos de la misma clase, basta con **establecer la función de retrollamada** dentro del **bucle**. Así conseguimos que se llame a esa función cuando se pulse cualquier de los botones de la misma clase
+Ahora que sabemos recorrer todos los elementos de la misma clase, basta con **establecer la función de retrollamada** dentro del **bucle**. 
 
-La **función de retrollamada** del evento **click** recibe el **argumento ev**, que tiene una **propiedad** llamada **target** que es el botón que ha sido pulsado. Invocamos a la **función digito()** pasándole el valor del botón, obtenido de **ev.target.value**
+Así conseguimos que se llame a esa función cuando se pulse cualquier de los botones de la misma clase.
+
+La **función de retrollamada** del evento **click** recibe el **argumento ev**, que tiene una **propiedad** llamada **target** que es el botón que ha sido pulsado. 
+
+Invocamos a la **función digito()** pasándole el valor del botón, obtenido de **ev.target.value**
 
 ```js
 console.log("Ejecutando JS...");
@@ -739,11 +828,11 @@ for (let boton of botones) {
 }
 ```
 
-Al ejecutarlo se muestra en la **consola** el valor del botón apretado
+Al ejecutarlo se muestra en la **consola** el valor del botón apretado.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/botones-02.png)
 
-Lo interesante de este método, es que ahora podemos **añadir otro botón** de la misma clase dígito en el **HTML** y se mostrará también su valor en la consola **sin modificar** el programa **javascript**
+Lo interesante de este método, es que ahora podemos **añadir otro botón** de la misma clase dígito en el **HTML** y se mostrará también su valor en la consola **sin modificar** el programa **javascript**.
 
 ```html
 <!DOCTYPE html>
@@ -764,14 +853,11 @@ Lo interesante de este método, es que ahora podemos **añadir otro botón** de 
 </html>
 ```
 
-Simplemente hemos añadido un nuevo botón en el HTML. Ahora **recargamos** la página y probamos:
+Simplemente hemos añadido un nuevo botón en el HTML. 
+
+Ahora **recargamos** la página y probamos:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/botones-03.png)
-
-
-# El rincón Friki
-
-TODO
 
 # Autor
 
