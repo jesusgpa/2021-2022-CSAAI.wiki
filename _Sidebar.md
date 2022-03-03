@@ -30,7 +30,7 @@
 ## Práctica 2: Calculadora
 
 * [L5: Probando Javascript](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-5-Practica-2-1) 
-* L6: Calculadora simple  
+* [L6: Calculadora simple](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-6-Practica-2-2)  
 * L7: ¡Práctica!
 
 ## Práctica 3: Videojuego retro
