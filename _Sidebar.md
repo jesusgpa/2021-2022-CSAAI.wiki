@@ -29,7 +29,7 @@
 
 ## Práctica 2: Calculadora
 
-* [L5: Probando Javascript](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-4-Practica-2-1) 
+* [L5: Probando Javascript](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-5-Practica-2-1) 
 * L6: Calculadora simple  
 * L7: ¡Práctica!
 
@@ -58,6 +58,6 @@
 
 ### Curso 2021/2022
 
-* [2022 - 17 de Marzo: Parcial 1 ]  
+* [2022 - 15 de Marzo: Parcial 1 ]  
 * [2022 - 19 de Mayo: Parcial 2 ]
 * [2022 - 2 de Julio: Final. Conv. extraordinaria ]
