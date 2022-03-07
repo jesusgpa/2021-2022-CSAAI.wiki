@@ -567,7 +567,7 @@ Recuerda: hacer la calculadora es la excusa para aprender javascript.
 
 No te centres sólo en la calculadora, sino en aprender y practicar con Javascript. 
 
-Para ello comienza haciendo **todos los ejemplos** que vimos en la sesión de teoría: [S5: Javascript II](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S5:-Javascript-II). 
+Para ello comienza haciendo **todos los ejemplos** que vimos en la sesión de teoría: [S5: Javascript II](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-5-Javascript-II). 
 
 Súbelos a tu repositorio en la **carpeta P2/S5**
 
