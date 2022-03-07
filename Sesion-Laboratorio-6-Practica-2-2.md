@@ -590,7 +590,7 @@ Te propongo como **reto** que uses el **estilo** para que tu **calculadora sea u
 
 ## Resumen de tareas a realizar
 
-- [ ] Haz los ejemplos del 1 al 9 de la sesión de Teoría: [S5: Javascript II](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S5:-Javascript-II). Súbelos al repo en P2/S5
+- [ ] Haz los ejemplos del 1 al 9 de la sesión de Teoría: [S5: Javascript II](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-5-Javascript-II). Súbelos al repo en P2/S5
 - [ ] Haz los ejemplos mostrados en esta sesión del laboratorio. Súbelos al repo  en P2/L6
 - [ ] Asimila toda la información y piensa sobre tu calculadora. Impleméntala
 
