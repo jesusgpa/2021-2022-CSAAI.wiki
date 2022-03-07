@@ -1,7 +1,7 @@
 # Sesión Laboratorio 3: Práctica 1-2
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves,  de Febrero de 2021
+* **Fecha**: Jueves,  10 de Febrero de 2022
 * **Objetivos de la sesión**:
   * Practicar con el manejo de encabezados (h1,h2...), párrafos (p), enlaces (a), Imágenes (img), listas (ol,ul,li) y secciones genéricas (div, span)
   * Aplicar lo aprendido para la construcción de la estructura de tu cv
