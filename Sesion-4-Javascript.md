@@ -1,6 +1,6 @@
 # Sesión 4: Javascript
 
-* **Tiempo**: 2h (50 + 50min)
+* **Tiempo**: 2h (50 + 50 min)
 * **Fecha**: Martes, 22-Febrero-2022 
 * **Objetivos de la sesión**:
   * Introducción al lenguaje Javascript
