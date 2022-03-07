@@ -26,27 +26,39 @@
 
 ## Introducción
 
-Seguimos trabajando en nuestra calculadora. En esta sesión puedes encontrar las pistas y los elementos necesarios para implementar una **primera versión simple** de la calculadora. Tu objetivo será entender bien lo que se está haciendo, y luego refinarlo y pulir los detalles
+Seguimos trabajando en nuestra calculadora. 
+
+En esta sesión puedes encontrar las pistas y los elementos necesarios para implementar una **primera versión simple** de la calculadora. 
+
+Tu objetivo será entender bien lo que se está haciendo, y luego refinarlo y pulir los detalles.
 
 ## Calculadora Versión 0
 
-Como en cualquier **reto de programación**, existen **infinitas** soluciones para resolver el mismo problema. En esta sección daremos algunas pinceladas de cómo se puede implementar una **calculadora muy básica**
+Como en cualquier **reto de programación**, existen **infinitas** soluciones para resolver el mismo problema. 
 
-### La funcion eval
+En esta sección daremos algunas pinceladas de cómo se puede implementar una **calculadora muy básica**.
 
-Un enfoque sencillo para implementar la calculadora es usar la función **eval()**. Lo que hace es evaluar la expresión contenida en la cadena que se le pasa como parámetro y devolver el número calculo
+### La función eval
 
-Así, si invocamos a la función eval() sobre la cadena **"1+2"**, nos devuelve el 3. Lo comprobamos en la **consola javascript** del navegador
+Un enfoque sencillo para implementar la calculadora es usar la función **eval()**. 
+
+Lo que hace es evaluar la expresión contenida en la cadena que se le pasa como parámetro y devuelve el número cálculo.
+
+Así, si invocamos a la función eval() sobre la cadena **"1+2"**, nos devuelve el 3. 
+
+Lo comprobamos en la **consola javascript** del navegador.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L05/calc0-01.png)
 
-El problema de la calculadora se reduce ahora a ser capaces de **generar una cadena** con la **expresión** que queremos luego evaluar
+El problema de la calculadora se reduce ahora a ser capaces de **generar una cadena** con la **expresión** que queremos luego evaluar.
 
 ### Calculadora de dos dígitos
 
-Vamos a crear una **calculadora mini** con sólo dos dígitos: el **1** y el **2**. Además añadimos la tecla de **sumar (+)**, la tecla para calcular el **resultado (=)** y una para **inicializar** todo a 0 y comenzar una nueva expresión: en total **5 teclas**
+Vamos a crear una **calculadora mini** con sólo dos dígitos: el **1** y el **2**. Además añadimos la tecla de **sumar (+)**, la tecla para calcular el **resultado (=)** y una para **inicializar** todo a 0 y comenzar una nueva expresión: en total **5 teclas**.
 
-Usaremos **botones HTML** para las teclas (etiqueta `<button>`). Cada tecla tiene su propio identificador
+Usaremos **botones HTML** para las teclas (etiqueta `<button>`). 
+
+Cada tecla tiene su propio identificador.
 
 Este es el fichero HTML: **calc0-01.html**:
 
@@ -73,7 +85,7 @@ Este es el fichero HTML: **calc0-01.html**:
 </html>
 ```
 
-El **programa en Javascript** obtiene todos los elementos del interfaz: display + botones y establece las **funciones de retrollamada** para cada botón
+El **programa en Javascript** obtiene todos los elementos del interfaz: display + botones y establece las **funciones de retrollamada** para cada botón.
 
 * Fichero javacript: **calc0-01.js**
 
@@ -90,7 +102,7 @@ igual = document.getElementById("igual")
 clear = document.getElementById("clear")
 
 //-- Funciones de retrollamada de los botones
-//-- Cada vez que se aprieta un boton se actua
+//-- Cada vez que se aprieta un botón se actúa
 //-- sobre la cadena: añadiendo digito, operador +
 //-- poniendo a cero o evaluando la expresión
 
@@ -120,13 +132,15 @@ clear.onclick = () => {
 }
 ```
 
-Al apretarse las teclas 1,2 y suma, se insertan en el **párrafo display** cada uno de sus símbolos correspondientes: el 1, el 2 ó el "+". Se utiliza el operador **"+="** para **añadirlos al final**
+Al apretar las teclas 1,2 y suma, se insertan en el **párrafo display** cada uno de sus símbolos correspondientes: el 1, el 2 ó el "+". 
 
-El **botón de igual** es el que llama a la **función de evaluación**, leyendo la expresión insertada en el párrafo y colocando el resultado
+Se utiliza el operador **"+="** para **añadirlos al final**.
 
-Y finalmente el **botón de AC** lo que hace es elminar la expresión que hubiese sustituyéndola por el carácter "0"
+El **botón de igual** es el que llama a la **función de evaluación**, leyendo la expresión insertada en el párrafo y colocando el resultado.
 
-En esta **animacion** vemos el funcionamiento:
+Y finalmente el **botón de AC** lo que hace es eliminar la expresión que hubiese sustituyéndolo por el carácter "0"
+
+En esta **animación** vemos el funcionamiento:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L06/Images/calc0-01.gif)
 
@@ -134,7 +148,17 @@ Todavía hay que pulir muchos detalles, pero con muy poquitas líneas de código
 
 ### Usando el atributo value de los botones
 
-Los **botones de HTML** tienen un atributo que se llama **value**. Su función es asignar un valor a cada botón. Este valor lo podemos **leer** en cualquier momento. Lo vamos a utilizar para dar un **valor a cada tecla**. Así, las teclas numéricas tendrán un valor igual a su número. La tecla de la suma tendrá un valor igual a **"+"** 
+Los **botones de HTML** tienen un atributo que se llama **value**. 
+
+Su función es asignar un valor a cada botón. 
+
+Este valor lo podemos **leer** en cualquier momento. 
+
+Lo vamos a utilizar para dar un **valor a cada tecla**. 
+
+Así, las teclas numéricas tendrán un valor igual a su número. 
+
+La tecla de la suma tendrá un valor igual a **"+"**.
 
 Modificamos el HTML:  
 
@@ -163,7 +187,9 @@ Modificamos el HTML:
 </html>
 ```
 
-Y este es el nuevo programa en Javascript. Es muy parecido al anterior
+Y este es el nuevo programa en Javascript. 
+
+Es muy parecido al anterior.
 
 * Fichero **calc0-02.j2**
 
@@ -210,11 +236,15 @@ clear.onclick = () => {
 }
 ```
 
-Ahora no tenemos "valores mágicos" para  las **funciones de retrollamada** de los botones, sino que el valor a introducir en el párrafo display se lee directamente del **valor del botón**. Es una pequeña mejora, pero que nos permitirá **simplificar** la configuración de las retrollamdas en las mejoras siguientes
+Ahora no tenemos "valores mágicos" para las **funciones de retrollamada** de los botones, sino que el valor a introducir en el párrafo display se lee directamente del **valor del botón**. 
+
+Es una pequeña mejora, pero que nos permitirá **simplificar** la configuración de las retrollamadas en las mejoras siguientes.
 
 ### Leyendo el elemento target de los eventos
 
-Hasta ahora no lo hemos usado, pero cuando ocurre el **evento de click**, el navegador prepara un **objeto** llamado **ev** que contiene **información** sobre ese **evento**. En concreto, la propiedad **ev.target** contiene el **elemento html** sobre el que se ha hecho click
+Hasta ahora no lo hemos usado, pero cuando ocurre el **evento de click**, el navegador prepara un **objeto** llamado **ev** que contiene **información** sobre ese **evento**. 
+
+En concreto, la propiedad **ev.target** contiene el **elemento html** sobre el que se ha hecho click.
 
 Esto nos permite **unificar** el código javascript un poquito más, haciendo que la **implementación** de las **retrollamadas** de los botones 1, 2 y "+" sea **exactamente igual**:
 
@@ -237,7 +267,9 @@ suma.onclick = (ev) => {
 
 ### Agrupando botones en la misma clase
 
-Si **agrupamos** en una **misma clase** todos los botones que son **dígitos**, podremos obtener un **Array** de todos ellos, y lo podremos recorrer con un bucle. De esta forma podemos asignar sus funciones de retrollamada de forma más compacta
+Si **agrupamos** en una **misma clase** todos los botones que son **dígitos**, podremos obtener un **Array** de todos ellos, y lo podremos recorrer con un bucle. 
+
+De esta forma podemos asignar sus funciones de retrollamada de forma más compacta.
 
 En el **HTML** metemos a los botones 1 y 2 en dentro de la **clase dígito**:
 
@@ -257,7 +289,7 @@ igual = document.getElementById("igual")
 clear = document.getElementById("clear")
 
 //-- Obtener una colección con todos los elementos
-//-- de la clase digito
+//-- de la clase dígito
 digitos = document.getElementsByClassName("digito")
 
 //-- Establecer la misma función de retrollamada
@@ -290,27 +322,75 @@ clear.onclick = () => {
 }
 ```
 
-Como en este ejemplo sólo tenemos 2 botones de dígito, no se nota mucho la diferencia. Pero ahora este código nos vale para **cualquier número de dígitos** (10 para decimal, y 16 para hexadecimal)
+Como en este ejemplo sólo tenemos 2 botones de dígito, no se nota mucho la diferencia. 
 
-Esto mismo lo podemos hacer con los **botones de tipo operación**: suma, resta, producto y división. Los agrupamos en una clase y asignamos sus funciones de retrollamada con un bucle
+Pero ahora este código nos vale para **cualquier número de dígitos** (10 para decimal, y 16 para hexadecimal).
+
+Esto mismo lo podemos hacer con los **botones de tipo operación**: suma, resta, producto y división. 
+
+Los agrupamos en una clase y asignamos sus funciones de retrollamada con un bucle.
 
 ## Calculadora Versión 1: Estados
 
-En la calculadora no sólo es importante **qué tecla** se aprieta, sino **cuándo** se aprieta. El **orden importa** mucho. Por ejemplo, tras el reset (botón AC) hay que introducir un número. No sería válido introducir un operador. En este **estado inicial**, las entradas de **operadores** se deben **ignorar**. También la entrada de la tecla "=", porque no hay nada que calcular todavía
+En la calculadora no sólo es importante **qué tecla** se aprieta, sino **cuándo** se aprieta. 
 
-Una forma de resolver este tipo de problemas es usando una **máquina de estados**. Hay un **estado inicial** y para poder realizar el cálculo hay que llegar al **estado final**. Entre medias hay una serie de **estado posibles** y sus **transiciones**. Sólo se pasa de un estado a otro cuando se reciben entradas (en nuestro ejemplo pulsaciones de teclas).  Así, por ejemplo, si estamos en el **estado inicial** y llega un dígito, cambiamos al **estado Operando 1**: en el que tenemos una expresión que tiene un dígito del primer operando
+El **orden importa** mucho. 
 
-Esto lo dibujamos en un **diagrama de estados**. Los diagramas de estado no son únicos: a cada uno se le puede ocurrir uno diferentes. Este sería un ejemplo de uno que tiene **4 estados**
+Por ejemplo, tras el reset (botón AC) hay que introducir un número. 
+
+No sería válido introducir un operador. En este **estado inicial**, las entradas de **operadores** se deben **ignorar**. 
+
+También la entrada de la tecla "=", porque no hay nada que calcular todavía.
+
+Una forma de resolver este tipo de problemas es usando una **máquina de estados**. 
+
+Hay un **estado inicial** y para poder realizar el cálculo hay que llegar al **estado final**. 
+
+Entre medias hay una serie de **estado posibles** y sus **transiciones**. 
+
+Sólo se pasa de un estado a otro cuando se reciben entradas (en nuestro ejemplo pulsaciones de teclas).  
+
+Así, por ejemplo, si estamos en el **estado inicial** y llega un dígito, cambiamos al **estado Operando 1**: en el que tenemos una expresión que tiene un dígito del primer operando.
+
+Esto lo dibujamos en un **diagrama de estados**. 
+
+Los diagramas de estado no son únicos: a cada uno se le puede ocurrir uno diferentes. 
+
+Este sería un ejemplo de uno que tiene **4 estados**.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L06/Images/diagrama-estados.svg)
 
-El significado es el siguiente. Inicialmente la calculadora está en el estado `INIT`. En este estado sólo procesa dígitos. Si llega algo que no es un dígito: se ignora o se informa de error. Sólo en caso de que llegue un dígito pasamos al estado `OP1`. En este estado pueden llegar un dígito o bien un operador. Si llega un dígito lo procesamos y nos quedamos en el mismo estado. Pero si llega un operador significa que el primer operando ya ha sido introducido
+El significado es el siguiente. Inicialmente la calculadora está en el estado `INIT`. 
 
-Tras la introducción del operador pasamos al estado `OPERATION`, donde sólo esperamos recibir un dígito (si se recibe otro operador sería erroneo, o la tecla igual). El siguiente estado `OP2` es el **estado final**. Si llegamos aquí es que el usuario ha introducido el **operando 1**, el **operador** y **al menos un dígitos del operando 2**.  El usuario puede seguir introduciendo dígitos o bien pulsar la **tecla igual**. Sólo en este estado es donde **la expresión que tenemos es correcta**, y por tanto se puede **calcular**
+En este estado sólo procesa dígitos. 
 
-En cualquier momento, si se pulsa la **tecla AC**, se vuelve al **estado inicial**
+Si llega algo que no es un dígito: se ignora o se informa de error. 
 
-**¿Cómo se programa esto en Javascript?** De muchas formas. Será neceario tener una **variable de estado**, que contenga el estado actual. Para determinalo podemos usar constantes asignadas a números: así a cada estado le damos un número diferente
+Sólo en caso de que llegue un dígito pasamos al estado `OP1`. 
+
+En este estado pueden llegar un dígito o bien un operador. 
+
+Si llega un dígito lo procesamos y nos quedamos en el mismo estado. 
+
+Pero si llega un operador significa que el primer operando ya ha sido introducido.
+
+Tras la introducción del operador pasamos al estado `OPERATION`, donde sólo esperamos recibir un dígito (si se recibe otro operador sería erróneo, o la tecla igual). 
+
+El siguiente estado `OP2` es el **estado final**. 
+
+Si llegamos aquí es que el usuario ha introducido el **operando 1**, el **operador** y **al menos un dígitos del operando 2**.  
+
+El usuario puede seguir introduciendo dígitos o bien pulsar la **tecla igual**. 
+
+Sólo en este estado es donde **la expresión que tenemos es correcta**, y por tanto se puede **calcular**.
+
+En cualquier momento, si se pulsa la **tecla AC**, se vuelve al **estado inicial**.
+
+**¿Cómo se programa esto en Javascript?** De muchas formas. 
+
+Será necesario tener una **variable de estado**, que contenga el estado actual. 
+
+Para determinarlo podemos usar constantes asignadas a números: así a cada estado le damos un número diferente.
 
 
 ```js
@@ -332,7 +412,9 @@ let estado = ESTADO.INIT;
 ```
 
 
-Necesitamos tener **tres funciones de retrollamada**: una para los **dígitos**, otra para los **operandos** y otra para la **tecla igual**, que calcula el **resultado final**. Para cada una de ellas habrá que comprobar el estado de la calculadora y determinar qué operaciones se pueden o no se pueden hacer
+Necesitamos tener **tres funciones de retrollamada**: una para los **dígitos**, otra para los **operandos** y otra para la **tecla igual**, que calcula el **resultado final**. 
+
+Para cada una de ellas habrá que comprobar el estado de la calculadora y determinar qué operaciones se pueden o no se pueden hacer.
 
 Este sería un fragmento de la función de retrollamada de cuando llega un dígito:
 
@@ -351,9 +433,17 @@ function number(num)
 
 ### Ejemplo: Acción especial en el estado inicial
 
-Como ejemplo de un programa que usa estados vamos a hacer que no aparezca el "0" inicial al introducir el primer dígito. Cuando arranca la culadora en el display está el valor "0". Sin embargo, al introducir el primer dígito, como se añade al display, lo que nos aparece es "01"
+Como ejemplo de un programa que usa estados vamos a hacer que no aparezca el "0" inicial al introducir el primer dígito. 
 
-El **primer dígito** introducido es por tanto **especial**. En vez de añadirlo hay que asignarlo directametne a **display.innerHTML**. En este código se muestra cómo está solucionado usando la máquina de estados:
+Cuando arranca la culadora en el display está el valor "0". 
+
+Sin embargo, al introducir el primer dígito, como se añade al display, lo que nos aparece es "01".
+
+El **primer dígito** introducido es por tanto **especial**. 
+
+En vez de añadirlo hay que asignarlo directamente a **display.innerHTML**. 
+
+En este código se muestra cómo está solucionado usando la máquina de estados:
 
 ```js
 console.log("Ejecutando JS...");
@@ -372,7 +462,7 @@ const ESTADO = {
 }
  
  //-- Variable de estado de la calculadora
- //-- Al comenzar estamos en el estado incial
+ //-- Al comenzar estamos en el estado inicial
  let estado = ESTADO.INIT;   
 
 //-- Función de retrollamada de los digitos
@@ -436,19 +526,19 @@ suma.onclick = (ev) => {
   
 }
 
-//-- Evaluar la expresion
+//-- Evaluar la expresión
 igual.onclick = () => {
   
     //-- Calcular la expresión y añadirla al display
     display.innerHTML = eval(display.innerHTML);
 
     //-- ¡Ojo! Aquí se hace siempre!
-    //-- Sólo se debe permitar que eso se haga
+    //-- Sólo se debe permitir que eso se haga
     //-- si se está en el estado final (OP2)
   
 }
 
-//-- Poner a cero la expresion
+//-- Poner a cero la expresión
 //-- Y volver al estado inicial
 clear.onclick = () => {
   display.innerHTML = "0";
@@ -456,22 +546,46 @@ clear.onclick = () => {
 }
 ```
 
-Para que el código sea más legible, se usa la **función digito** como función de **callback** de los dígitos, en lugar de utilizar su versión compacta. En esta función, según el estado en el que se encuentre la calculadora, el dígito recibido se procesa de una forma u otra: Si es el primer dígito se asigna a display.innerHTML. Si NO es el primer dígito entonces se añade, manteniendo lo que antes hubiese en el display
+Para que el código sea más legible, se usa la **función digito** como función de **callback** de los dígitos, en lugar de utilizar su versión compacta. 
+
+En esta función, según el estado en el que se encuentre la calculadora, el dígito recibido se procesa de una forma u otra: 
+
+Si es el primer dígito se asigna a display.innerHTML. 
+
+Si NO es el primer dígito entonces se añade, manteniendo lo que antes hubiese en el display
 
 En cualquier momento, si se aprieta la **tecla AC**, se muestra un 0 en el display y se vuelve al **estado inicial**
 
-En esta **animación** se muestra el funcionamiento
+En esta **animación** se muestra el funcionamiento.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L06/Images/calc1-01.gif)
 
 
 ## ¡A practicar!
 
-Recuerda: hacer la calculadora es la excusa para aprender javascript. No te centres sólo en la calculadora, sino en aprender y practicar con Javascript. Para ello comienza haciendo **todos los ejemplos** que vimos en la sesión de teoría: [S5: Javascript II](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S5:-Javascript-II). Súbelos a tu repositorio en la **carpeta P2/S5**
+Recuerda: hacer la calculadora es la excusa para aprender javascript. 
 
-Luego analiza detenidamente los **ejemplos** que se han mostrado aquí. Asegúrate de entenderlos bien y de probarlos. Súbelos al repositorio en la **carpeta P2/L6**
+No te centres sólo en la calculadora, sino en aprender y practicar con Javascript. 
 
-A partir de ahí ya puedes implementar la calculadora. Intenta primero lograr la **funcionalidad pedida**. Para ello tendrás que implementar la **máquina de estados**. Una vez que te funcione, **añade estilo** para que tenga una estética más bonita. Te propongo como **reto** que uses el **estilo** para que tu **calculadora sea usable desde el teléfono móvil**
+Para ello comienza haciendo **todos los ejemplos** que vimos en la sesión de teoría: [S5: Javascript II](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S5:-Javascript-II). 
+
+Súbelos a tu repositorio en la **carpeta P2/S5**
+
+Luego analiza detenidamente los **ejemplos** que se han mostrado aquí. 
+
+Asegúrate de entenderlos bien y de probarlos. 
+
+Súbelos al repositorio en la **carpeta P2/L6**
+
+A partir de ahí ya puedes implementar la calculadora. 
+
+Intenta primero lograr la **funcionalidad pedida**. 
+
+Para ello tendrás que implementar la **máquina de estados**. 
+
+Una vez que te funcione, **añade estilo** para que tenga una estética más bonita. 
+
+Te propongo como **reto** que uses el **estilo** para que tu **calculadora sea usable desde el teléfono móvil**.
 
 
 ## Resumen de tareas a realizar
