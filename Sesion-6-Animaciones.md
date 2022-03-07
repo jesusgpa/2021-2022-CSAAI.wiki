@@ -39,19 +39,31 @@
 
 ## Animaciones
 
-Las **animaciones** se realizan dibujando **elementos** en cada **fotograma**. Si estos fotogramas se muestran con una **frecuencia** suficientemente alta, se obtendrá una **animación suave**. Si la frecuencia no es tan alta, la animación irá "a saltos".
+Las **animaciones** se realizan dibujando **elementos** en cada **fotograma**. 
 
-Seguro que alguna vez has hecho una **animación** en las **hojas de un cuaderno**. Basta con pintar en cada una de ellas un dibujo, y que entre dos hojas consecutivas el personaje o elemento **cambie ligeramente de posición**. Luego  al pasar las hojas rápidamente se nos genera la ilusión de la animación
+Si estos fotogramas se muestran con una **frecuencia** suficientemente alta, se obtendrá una **animación suave**. 
 
-En este [(cutre) vídeo](https://www.youtube.com/watch?v=dep0qnVeh-s) puedes ver un ejemplo
+Si la frecuencia no es tan alta, la animación irá "a saltos".
+
+Seguro que alguna vez has hecho una **animación** en las **hojas de un cuaderno**. 
+
+Basta con pintar en cada una de ellas un dibujo, y que entre dos hojas consecutivas el personaje o elemento **cambie ligeramente de posición**. 
+
+Luego  al pasar las hojas rápidamente se nos genera la ilusión de la animación.
+
+En este [(cutre) vídeo](https://www.youtube.com/watch?v=dep0qnVeh-s) puedes ver un ejemplo.
 
 [![Click to see the youtube video](http://img.youtube.com/vi/dep0qnVeh-s/0.jpg)](https://www.youtube.com/watch?v=dep0qnVeh-s)
 
-Esto mismo lo podemos hacer **digitalmente**. Basta con hacer una serie de **dibujos**, generar las **imágenes** correspondientes y **visualizarlas** una detrás de otra. Por ejemplo, podemos tener la siguiente secuencia de imágenes:
+Esto mismo lo podemos hacer **digitalmente**. 
+
+Basta con hacer una serie de **dibujos**, generar las **imágenes** correspondientes y **visualizarlas** una detrás de otra. 
+
+Por ejemplo, podemos tener la siguiente secuencia de imágenes:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-fotogramas-2.svg)
 
-A partir de ellas podemos tener un **gif animado**, o las podemos **reproducir manualmente**
+A partir de ellas podemos tener un **gif animado**, o las podemos **reproducir manualmente**.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-fotograma-3.gif)
 
@@ -64,33 +76,47 @@ El proceso para hacer **animaciones**, y que se aprecie cómo los objetos se mue
 * **Pintar** en la pantalla todos los objetos visibles
 * **Repetir**
 
-Este proceso se debe realizar al menos **60 veces** por segundo (frecuencia de 60Hz). Es decir, que se dispone de unos **17ms** para realizar los **cálculos** y pintar el **nuevo frame**
+Este proceso se debe realizar al menos **60 veces** por segundo (frecuencia de 60Hz). 
 
-Si nuestra escena a animar requiere de **muchos cálculos** (hay muchos elementos que se mueven), podría ocurrir que se no se tenga suficiente tiempo con 17ms para recalcularlo todo y pintarlo. Si eso ocurre la frecuencia de la animación (frames/seg) será menor de 60 y el movimiento no se verá tan fluido
+Es decir, que se dispone de unos **17ms** para realizar los **cálculos** y pintar el **nuevo frame**.
+
+Si nuestra escena a animar requiere de **muchos cálculos** (hay muchos elementos que se mueven), podría ocurrir que se no se tenga suficiente tiempo con 17ms para recalcular todo y pintarlo. 
+
+Si eso ocurre la frecuencia de la animación (frames/seg) será menor de 60 y el movimiento no se verá tan fluido.
 
 ### Ejemplo: Cálculo de los frames por segundo
 
 Un **juego** programado en javascript tarda los siguientes tiempos en realizar una serie de acciones:
 
-* **Cálculo de la física del juego**: posiciones, velocidades y acelaraciones de los objetos: 10ms
+* **Cálculo de la física del juego**: posiciones, velocidades y aceleraciones de los objetos: 10ms
 * **Borrado de la pantalla**: 4ms
 * **Pintar cada frame**: 6ms
 
-¿Cuáles será la frecuencia de referesco? (fps)
+¿Cuáles será la frecuencia de refresco? (fps)
 
 #### Solución:
 
-El tiempo total que se requiere para obtener cada frame es de: 10 + 4 + 6 = 20ms. Por tanto, la frecuencia de refresco será de 1/20ms = 0.05Khz = 50Hz
+El tiempo total que se requiere para obtener cada frame es de: 10 + 4 + 6 = 20ms. 
+
+Por tanto, la frecuencia de refresco será de 1/20ms = 0.05Khz = 50Hz
 
 ## Elemento canvas: Dibujando gráficos 2D
 
-En **HTML** disponemos de un elementos para hacer dibujos en él: **El canvas** (Lienzo). Dentro de un canvas podemos realizar el dibujo que queramos, incluir texto, figuras geométricas, rectas, curvas, imágenes...
+En **HTML** disponemos de un elementos para hacer dibujos en él: **El canvas** (Lienzo). 
+
+Dentro de un canvas podemos realizar el dibujo que queramos, incluir texto, figuras geométricas, rectas, curvas, imágenes...
 
 Aprenderemos a usarlo mediante **ejemplos**
 
 ### Ejemplo 1: Creando el canvas
 
-Comenzaremos creando un **canvas vacío**. Como siempre, lo definimos en el documento HTML, dándole un identificador (display en nuestro ejemplo). En el **documento HTML** situamos el elemento y su identificador, pero **NO** establecemos su tamaño ni su estilo. El canvas se define mediante la **etiqueta \<canvas\>**
+Comenzaremos creando un **canvas vacío**. 
+
+Como siempre, lo definimos en el documento HTML, dándole un identificador (display en nuestro ejemplo). 
+
+En el **documento HTML** situamos el elemento y su identificador, pero **NO** establecemos su tamaño ni su estilo. 
+
+El canvas se define mediante la **etiqueta \<canvas\>**
 
 ```html
 <!DOCTYPE html>
@@ -111,7 +137,9 @@ Comenzaremos creando un **canvas vacío**. Como siempre, lo definimos en el docu
 
 ``` 
 
-En el fichero **canvas-01.css** definimos su **estilo**: lo bordeamos con una línea negra y establecemos el color de su fondo a azul, para distinguirlo. También redondeamos sus esquinas
+En el fichero **canvas-01.css** definimos su **estilo**: lo bordeamos con una línea negra y establecemos el color de su fondo a azul, para distinguirlo. 
+
+También redondeamos sus esquinas.
 
 ```css
 /* Estilo del canvas
@@ -135,7 +163,7 @@ console.log("Ejecutando JS...");
 
 const canvas = document.getElementById("canvas");
 
-//-- Definir el tamaño del convas
+//-- Definir el tamaño del canvas
 canvas.width = 300;
 canvas.height = 100;
 ```
@@ -145,21 +173,35 @@ Esto es lo que nos aparece al abrirlo en el **navegador**:
 
 ### Ejemplo 2: Dibujando el trazo de un rectángulo
 
-Vamos a dibujar un **rectángulo** en el interior del canvas. Utilizaremos el mismo HTML y CSS que en el ejemplo anterior, pero cambiamos el código **javascript**
+Vamos a dibujar un **rectángulo** en el interior del canvas. 
 
-Para poder dibujar en el canvas hay que obtener un **objeto HTML especial** que permite hacer dibujos, que denominamos el **contexto**. El contexto lo obtenemos mediante el método **getContext("2d")** del canvas:
+Utilizaremos el mismo HTML y CSS que en el ejemplo anterior, pero cambiamos el código **javascript**.
+
+Para poder dibujar en el canvas hay que obtener un **objeto HTML especial** que permite hacer dibujos, que denominamos el **contexto**. 
+
+El contexto lo obtenemos mediante el método **getContext("2d")** del canvas:
 
 ```javascript
 const ctx = canvas.getContext("2d");
 ```
 
-Ahora ya podemos dibujar usando los **métodos del contexto**. Cada una de los objetos a dibujar los delimitaremos por los métodos `ctx.beginPath()` y `ctx.closePath()`. Para definir un **rectángulo** invocamos al método **rect()**, pasándole como parámetros las **cordenadas x**,**y** de la esquina superior izquierda, su **anchura** y su **altura**. En este ejemplo pintaremos el trazado de un rectángulo de **dimensiones 100x50**, y cuya esquina superior izquierda está situada en la **coordenada (5,5)**.  El **origin de coordenadas** (0,0) está situado en la **esquina superior izquierda** del canvas
+Ahora ya podemos dibujar usando los **métodos del contexto**. 
+
+Cada una de los objetos a dibujar los delimitamos por los métodos `ctx.beginPath()` y `ctx.closePath()`. 
+
+Para definir un **rectángulo** invocamos al método **rect()**, pasándole como parámetros las **coordenadas x**,**y** de la esquina superior izquierda, su **anchura** y su **altura**. 
+
+En este ejemplo pintaremos el trazado de un rectángulo de **dimensiones 100x50**, y cuya esquina superior izquierda está situada en la **coordenada (5,5)**.  
+
+El **origen de coordenadas** (0,0) está situado en la **esquina superior izquierda** del canvas.
 
 ```javascript
 ctx.rect(5,5, 100, 50);
 ```
 
-Cada elemento tiene una parte interna: el relleno (fill) y un trazo (stroke). Para mostrar el interior usamos el método `ctx.fill()` y para mostrar el trazo el método `ctx.stroke()`
+Cada elemento tiene una parte interna: el relleno (fill) y un trazo (stroke). 
+
+Para mostrar el interior usamos el método `ctx.fill()` y para mostrar el trazo el método `ctx.stroke()`.
 
 El **código javascript** completo es el siguiente:
 
@@ -168,7 +210,7 @@ console.log("Ejecutando JS...");
 
 const canvas = document.getElementById("canvas");
 
-//-- Definir el tamaño del convas
+//-- Definir el tamaño del canvas
 canvas.width = 200;
 canvas.height = 100;
 
@@ -178,7 +220,7 @@ const ctx = canvas.getContext("2d");
 //-- Cada objeto a dibujar lo delimitaremos 
 //-- por los métodos beginPath() y closePath()
 ctx.beginPath();
-  //-- Definir un rectangulo de dimensiones 100x50,
+  //-- Definir un rectángulo de dimensiones 100x50,
   //-- cuya esquina superior izquierda está en (5,5)
   ctx.rect(5,5, 100, 50);
 
@@ -199,14 +241,18 @@ Y al **ejecutarlo** en el **navegador** nos aparece el **rectángulo** dentro de
 
 ### Ejemplo 3: Trazos y relleno
 
-Es posible dibujar tanto el **relleno** como el **trazo**, y cambiar sus propiedades. En este ejemplo modificamos el grosor del trazo para que sea mayor, utilizando la propiedad `lineWidth`
+Es posible dibujar tanto el **relleno** como el **trazo**, y cambiar sus propiedades. 
+
+En este ejemplo modificamos el grosor del trazo para que sea mayor, utilizando la propiedad `lineWidth`.
 
 ```javascript
-//-- Cambiar el tamaño de la linea del trazo
+//-- Cambiar el tamaño de la línea del trazo
   ctx.lineWidth = 4;
 ```
 
-El **programa completo** es el siguiente. Primero se dibuja el relleno, con el **método fill()** y luego el contorno, con el **método stroke()**
+El **programa completo** es el siguiente. 
+
+Primero se dibuja el relleno, con el **método fill()** y luego el contorno, con el **método stroke()**.
 
 ```javascript
 //-- Obtener el contexto del canvas
@@ -214,14 +260,14 @@ const ctx = canvas.getContext("2d");
 
 
 ctx.beginPath();
-    //-- Definir un rectangulo de dimensiones 100x50,
+    //-- Definir un rectángulo de dimensiones 100x50,
     //-- cuya esquina superior izquierda está en (5,5)
     ctx.rect(5,5, 100, 50);
 
     //-- Dibujar
     ctx.fillStyle = 'red';
 
-    //-- Cambiar el tamaño de la linea del trazo
+    //-- Cambiar el tamaño de la línea del trazo
     ctx.lineWidth = 4;
 
     //-- Rellenar
@@ -240,16 +286,26 @@ El **resultado** es este:
 
 ### Ejemplo 4: Tirando líneas
 
-Para dibujar **líneas** en el canvas se usan los **métodos moveTo()** y **lineTo()**. Con el primero se define el **punto inicial** de la línea. Y con el segundo se **pinta la línea** hasta el punto destino. El **grosor de los trazos** de las líneas se define con la **propiedad lineWidth** y el **color** con **strokeStyle**
+Para dibujar **líneas** en el canvas se usan los **métodos moveTo()** y **lineTo()**. 
 
-En este ejemplo se tiran **3 líneas**. La primera es una **horizontal**. La siguiente es una **horizontal** seguida de una **vertical**, unidas
+Con el primero se define el **punto inicial** de la línea. 
+
+Y con el segundo se **pinta la línea** hasta el punto destino. 
+
+El **grosor de los trazos** de las líneas se define con la **propiedad lineWidth** y el **color** con **strokeStyle**.
+
+En este ejemplo se tiran **3 líneas**. 
+
+La primera es una **horizontal**. 
+
+La siguiente es una **horizontal** seguida de una **vertical**, unidas.
 
 ```javascript
 console.log("Ejecutando JS...");
 
 const canvas = document.getElementById("canvas");
 
-//-- Definir el tamaño del convas
+//-- Definir el tamaño del canvas
 canvas.width = 200;
 canvas.height = 100;
 
@@ -284,14 +340,18 @@ Este es el **resultado**:
 
 ### Ejemplo 5: Dibujando círculos
 
-Para dibujar **círculos**, **circunferencias** y **arcos** usamos el **método arc()**. Primero hay que invocar el **método beginPath()**, y luego se dibujan las curvas. En este ejemplo se dibuja un **círculo** con relleno **amarillo** y **trazo azul**
+Para dibujar **círculos**, **circunferencias** y **arcos** usamos el **método arc()**. 
+
+Primero hay que invocar el **método beginPath()**, y luego se dibujan las curvas. 
+
+En este ejemplo se dibuja un **círculo** con relleno **amarillo** y **trazo azul**.
 
 ```javascript
 console.log("Ejecutando JS...");
 
 const canvas = document.getElementById("canvas");
 
-//-- Definir el tamaño del convas
+//-- Definir el tamaño del canvas
 canvas.width = 200;
 canvas.height = 100;
 
@@ -323,14 +383,18 @@ El **resultado** es:
 
 ### Ejemplo 6: Poniendo textos
 
-En el canvas podemos colocar **dos tipos de texto**, igual que el resto de objetos: **Texto sólido** (que está rellenado) y **texto** definido sólo por su **trazo** exterior (sin rellenado). En este ejemplo se escriben en el canvas ambos texto. Usamos los métodos **fillText()** y **strokeText()**. Con la propiedad **font** establecemos el **tamaño** y el **tipo de letra**
+En el canvas podemos colocar **dos tipos de texto**, igual que el resto de objetos: **Texto sólido** (que está rellenado) y **texto** definido sólo por su **trazo** exterior (sin rellenado). 
+
+En este ejemplo se escriben en el canvas ambos texto. Usamos los métodos **fillText()** y **strokeText()**. 
+
+Con la propiedad **font** establecemos el **tamaño** y el **tipo de letra**.
 
 ```javascript
 console.log("Ejecutando JS...");
 
 const canvas = document.getElementById("canvas");
 
-//-- Definir el tamaño del convas
+//-- Definir el tamaño del canvas
 canvas.width = 200;
 canvas.height = 100;
 
@@ -340,7 +404,7 @@ const ctx = canvas.getContext("2d");
 //-- Texto solido
 ctx.font = "25px Arial";
 ctx.fillStyle = 'yellow'
-ctx.fillText("Texo sólido", 10, 30);
+ctx.fillText("Texto sólido", 10, 30);
 
 //-- Texto trazo
 ctx.strokeStyle = 'blue';
@@ -354,7 +418,15 @@ Este es el **resultado**:
 
 ### Ejemplo 7: Poniendo imágenes
 
-Dentro del canvas también podemos meter **imágenes**. Las imágenes las colocamos dentro del **fichero HTML**, pero cambiamos sus **propiedades de estilo** modificadas para que estén **deshabilitadas** y NO se muestren. Desde el programa javascript accedemos a esas imágenes y las insertamos en el canvas. En este ejemplo insertamos una única imágen. El **fichero HTML** es el siguiente:
+Dentro del canvas también podemos meter **imágenes**. 
+
+Las imágenes las colocamos dentro del **fichero HTML**, pero cambiamos sus **propiedades de estilo** modificadas para que estén **deshabilitadas** y NO se muestren. 
+
+Desde el programa javascript accedemos a esas imágenes y las insertamos en el canvas. 
+
+En este ejemplo insertamos una única imágen. 
+
+El **fichero HTML** es el siguiente:
 
 ```html
 <!DOCTYPE html>
@@ -432,13 +504,13 @@ Este es el **resultado** en el **navegador**:
 
 ## Programando animaciones en Javascript
 
-Como ya sabemos pintar en el **canvas**, podemos empezar a hacer **animaciones**, y **mover objetos** por el canvas
+Como ya sabemos pintar en el **canvas**, podemos empezar a hacer **animaciones**, y **mover objetos** por el canvas.
 
 ### Bucle principal: requestAnimationFrame()
 
 En el **bucle principal** de la animación se tienen que realizar las tareas comentadas en el apartado inicial, que recordamos aquí:
 
-1. **Actualizar las posiciones** de los elementos: Cálculos relativos a la **fisica** del movimiento
+1. **Actualizar las posiciones** de los elementos: Cálculos relativos a la **física** del movimiento
 2. **Borrar el canvas**
 3. **Pintar los elementos visibles**
 4. **Repetir**
@@ -459,7 +531,7 @@ function update()
 {
   //-- Implementación del algoritmo de animación:
 
-  //-- 1) Actualizar posicion de los elementos
+  //-- 1) Actualizar posición de los elementos
 
   //-- 2) Borrar el canvas
 
@@ -476,26 +548,34 @@ update();
 ```
 ### Actualización de elementos: Física
 
-Para tener **elementos móviles** en nuestra animación, y que parezcan reales, utilizamos las **ecuaciones de la cinemática** de partículas. En cada itración del **bucle principal** estas ecuacioens se deben **recalcular** para obtener las **variables de estado** de nuestros elementos: posiciones, velocidades, etc...
+Para tener **elementos móviles** en nuestra animación, y que parezcan reales, utilizamos las **ecuaciones de la cinemática** de partículas. 
 
-El movimiento más sencillo de implementar es el **rectilínea uniforme**. Si nuestro elemento se está moviendo horizontalmente hay que actualizar su posición x sumándole la velocidad, que será una constante. Si la velocidad está definida en la constante `VELX`, el cálculo a realizar es una simple suma:
+En cada iteración del **bucle principal** estas ecuaciones se deben **recalcular** para obtener las **variables de estado** de nuestros elementos: posiciones, velocidades, etc...
+
+El movimiento más sencillo de implementar es el **rectilínea uniforme**. 
+
+Si nuestro elemento se está moviendo horizontalmente hay que actualizar su posición x sumándole la velocidad, que será una constante. 
+
+Si la velocidad está definida en la constante `VELX`, el cálculo a realizar es una simple suma:
 
 ```javascript
 //-- Fisica del movimiento rectilíneo uniforme horizontal
 x = x + VELX;
 ```
 
-El **signo de la velocidad** determina hacia dónde se desplaza el elemento: En el sentido positivo del eje de las Xs o en el negativo
+El **signo de la velocidad** determina hacia dónde se desplaza el elemento: En el sentido positivo del eje de las Xs o en el negativo.
 
 En el caso del **movimiento rectilíneo uniforme bidimensional** (y no sólo en línea recta) bastará con incrementar de manera independientes sus variables x,y con las velocidades en el eje vertical y horizontal: VELX, VELY:
 
 ```javascript
-//-- Física del movimiento rectilineo uniforme bidimensional
+//-- Física del movimiento rectilíneo uniforme bidimensional
 x = x + VELX;
 y = y + VELY;
 ```
 
-Si lo que queremos implementar es un movimiento rectilíneo uniformemente acelerado, necesitamos una constante nueva: la aceleración en los ejes X e Y: ACCELX, ACCELY.  Ahora las velocidades NO son constantes, sino que van aumentando debido a la aceleración. Los cálculos a realizar son los siguientes:
+Si lo que queremos implementar es un movimiento rectilíneo uniformemente acelerado, necesitamos una constante nueva: la aceleración en los ejes X e Y: ACCELX, ACCELY.  
+
+Ahora las velocidades NO son constantes, sino que van aumentando debido a la aceleración. Los cálculos a realizar son los siguientes:
 
 ```javascript
 //-- Física del movimiento uniformemente acelerado bidimensional
@@ -511,9 +591,11 @@ vely = vely + ACCELY;
 
 Mezclando ambos tipos de movimientos: el uniformemente acelerado y el rectilíneo uniforme obtenemos otros, como el **tiro parabólico**
 
-Además de las ecuaciones que describen el tipo de movimiento, necesitamos **condiciones especiales adicionales** para **detectar colisiones** y **realizar rebotes**
+Además de las ecuaciones que describen el tipo de movimiento, necesitamos **condiciones especiales adicionales** para **detectar colisiones** y **realizar rebotes**.
 
-La **física del rebote** es también muy sencilla de programar: basta con **comprobar la posición del elemento**, y si ha llegado a la **pared límite** hay que cambiar el **signo de su velocidad**. Así por ejemplo si hay una bola que se mueve horizontalmente hacia una pared situada en la derecha, con velocidad velx, al llegar a la posición de la pared deberemos cambiar el signo de la velocidad en el eje horizontal:
+La **física del rebote** es también muy sencilla de programar: basta con **comprobar la posición del elemento**, y si ha llegado a la **pared límite** hay que cambiar el **signo de su velocidad**. 
+
+Así por ejemplo si hay una bola que se mueve horizontalmente hacia una pared situada en la derecha, con velocidad velx, al llegar a la posición de la pared deberemos cambiar el signo de la velocidad en el eje horizontal:
 
 ```javascript
 //-- Rebote en pared vertical: cambiar el signo de la velocidad x
@@ -522,16 +604,24 @@ velx = -velx;
 
 ### Borrado del canvas
 
-El **borrado del canvas**, para poder pintar el siguiente frame, se realiza con el método `ctx.clearRect()` al que le pasamos como argumentos la **posición del origen** y de la **esquina inferior derecha**. Este método se usa para borrar un área del cavas, pero si le pasamos el área completa lo borrará todo. La instrucción a ejecutar siempre será esta:
+El **borrado del canvas**, para poder pintar el siguiente frame, se realiza con el método `ctx.clearRect()` al que le pasamos como argumentos la **posición del origen** y de la **esquina inferior derecha**. 
+
+Este método se usa para borrar un área del cavas, pero si le pasamos el área completa lo borrará todo. 
+
+La instrucción a ejecutar siempre será esta:
 
 ```javascript
 ctx.clearRect(0, 0, canvas.width, canvas.height);
 ```
-Donde canvas es el elemento HTML del canvas
+Donde canvas es el elemento HTML del canvas.
 
 ### Ejemplo 8: Animando un objeto en reposo
 
-En este primer ejemplo mostraremos el **esquema de animación**, pero aplicado a un objeto que está en **reposo**, es decir, con **velocidad 0**, por lo que no se mueve. Sin embargo el **bucle principal** de la animación sí está activo. La posición del elemento la podemos cambiar manualmente, desde la consola del navegador
+En este primer ejemplo mostraremos el **esquema de animación**, pero aplicado a un objeto que está en **reposo**, es decir, con **velocidad 0**, por lo que no se mueve. 
+
+Sin embargo el **bucle principal** de la animación sí está activo. 
+
+La posición del elemento la podemos cambiar manualmente, desde la consola del navegador.
 
 En los ficheros html y css tenemos lo mismo que en los ejemplos anteriores:
 
@@ -590,11 +680,11 @@ const ctx = canvas.getContext("2d");
 let x = 0;
 let y = 0;
 
-//-- Funcion principal de animacion
+//-- Función principal de animación
 function update() 
 {
   console.log("test");
-  //-- Algoritmo de animacion:
+  //-- Algoritmo de animación:
   //-- 1) Actualizar posiciones de los elementos
   //-- Por hacer
 
@@ -623,7 +713,9 @@ function update()
 update();
 ```
 
-Se definen las variables x,y para almacenar la posición del elemento. En la función principal (update) se imprime un mensaje en la constola (test) para comprobar que está funcionando. Como el elemento está en reposo, no se actualiza su posición. O visto de otra manera, al ser la velocidad 0 la actualización de sus coordenadas sería:
+Se definen las variables x,y para almacenar la posición del elemento. En la función principal (update) se imprime un mensaje en la consola (test) para comprobar que está funcionando. 
+
+Como el elemento está en reposo, no se actualiza su posición. O visto de otra manera, al ser la velocidad 0 la actualización de sus coordenadas sería:
 
 ```javascript
 //-- El objeto está en reposo (velocidad = 0)
@@ -635,11 +727,13 @@ El elemento a animar está constantemente siendo redibujado, pero siempre en la 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-cube-01.gif)
 
-Al ejecutarlo observamos en la consola que efectivamente el mensaje de **test** está siendo constantemente actualizado. Si ahora desde la consola cambiamos las coordenadas del objeto, asignando valores a x,y, veremos cómo efectivamente cambia de posición, aunque sigue en reposo, sin moverse
+Al ejecutarlo observamos en la consola que efectivamente el mensaje de **test** está siendo constantemente actualizado. 
+
+Si ahora desde la consola cambiamos las coordenadas del objeto, asignando valores a x,y, veremos cómo efectivamente cambia de posición, aunque sigue en reposo, sin moverse.
 
 ### Ejemplo 9: Movimiento horizontal de un rectángulo
 
-Para lograr que el rectángulo se mueva con **movimiento rectilinea uniforme**, horizontalmente, sólo hay que asignarle una velocidad en x, e implementar su física correspondiente dentro de la **función update()**
+Para lograr que el rectángulo se mueva con **movimiento rectilínea uniforme**, horizontalmente, sólo hay que asignarle una velocidad en x, e implementar su física correspondiente dentro de la **función update()**
 
 Los cambios son los siguientes. Primero definimos la variable de la velocidad: velx
 
@@ -651,7 +745,7 @@ let velx = 1;
 Y ahora implementamos su física:
 
 ```javascript
- //-- (física del movimiento rectilineo uniforme)
+ //-- (física del movimiento rectilíneo uniforme)
   x = x + velx;
 ```
 Este es el **código completo**:
@@ -675,7 +769,7 @@ let y = 10;
 //-- Velocidad horizontal del objeto
 let velx = 1;
 
-//-- Funcion principal de animacion
+//-- Función principal de animacion
 function update() 
 {
   console.log("test");
@@ -713,13 +807,17 @@ Al recargar la página veremos cómo el **rectángulo rojo** se mueve hacia la *
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-cube-02.gif)
 
-Desde la consola podemos controlar su física. Asignamos el valor x = 0 para volver al inicio, y cambiamos la velocidad a diferentes valores para comprobar que efectivamente se mueve más rápidamente: velx = 2, velx = 5,...
+Desde la consola podemos controlar su física. 
+
+Asignamos el valor x = 0 para volver al inicio, y cambiamos la velocidad a diferentes valores para comprobar que efectivamente se mueve más rápidamente: velx = 2, velx = 5,...
 
 ¡Ya tenemos nuestra primera animación! 😀️
 
 ### Ejemplo 10: Rebote del rectángulo
 
-Vamos a **modificar la física** para que cuando el rectángulo alcance la **posición de la derecha** del canvas, **rebote** y vuelva hacia atrás. Para lograr este rebote hay que detectar primero **cuándo** se alcanza el borde derecho y luego **cambiar de signo su velocidad**
+Vamos a **modificar la física** para que cuando el rectángulo alcance la **posición de la derecha** del canvas, **rebote** y vuelva hacia atrás. 
+
+Para lograr este rebote hay que detectar primero **cuándo** se alcanza el borde derecho y luego **cambiar de signo su velocidad**
 
 Añadimos esto en la **física**:
 
@@ -732,7 +830,9 @@ Añadimos esto en la **física**:
   }
 ```
 
-También modificamos la velocidad inicial a 2, para que vaya más rápido. El código final que nos queda es este:
+También modificamos la velocidad inicial a 2, para que vaya más rápido. 
+
+El código final que nos queda es este:
 
 ```javascript
 console.log("Ejecutando JS...");
@@ -796,13 +896,17 @@ function update()
 update();
 ```
 
-Al **recargar** la página vemos su funcionamiento. Efectivamente ahora el **rectángulo rebota** al llegar al extremo derecho del canvas:
+Al **recargar** la página vemos su funcionamiento. 
+
+Efectivamente ahora el **rectángulo rebota** al llegar al extremo derecho del canvas:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-cube-03.gif)
 
 ### Ejemplo 11: Rectángulo confinado horizontalmente
 
-Para que nuestro rectángulo se quede **confinado dentro del canvas**, rebotando a izquierda y derecha indefinidamente, sólo hay que añadir la **condición de comprobación** de que el borde izquierdo se ha alcanzado. Esto ocurre cuando su **posición x sea menor que 0**
+Para que nuestro rectángulo se quede **confinado dentro del canvas**, rebotando a izquierda y derecha indefinidamente, sólo hay que añadir la **condición de comprobación** de que el borde izquierdo se ha alcanzado. 
+
+Esto ocurre cuando su **posición x sea menor que 0**
 
 ```javascript
  //-- Condicion de rebote en extremos del canvas
@@ -837,7 +941,7 @@ function update()
 {
   console.log("test");
   //-- Algoritmo de animacion:
-  //-- 1) Actualizar posicion del  elemento
+  //-- 1) Actualizar posición del  elemento
   //-- (física del movimiento rectilineo uniforme)
 
    //-- Condicion de rebote en extremos del canvas
@@ -873,13 +977,19 @@ function update()
 update();
 ```
 
-En esta animación vemos el funcionamiento. Ahora nuestro rectángulo está confinado dentro de los límites del canvas...
+En esta animación vemos el funcionamiento. 
+
+Ahora nuestro rectángulo está confinado dentro de los límites del canvas...
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-cube-04.gif)
 
-### Ejemplo 12: Movimiento rectilineo uniforme bidimensional
+### Ejemplo 12: Movimiento rectilíneo uniforme bidimensional
 
-Para que nuestro rectángulo se mueva en línea recta pero en cualquier dirección, y no sólo horizontalmente, hay que superponer el movimiento en el eje y. Tenemos que definir ambas velocidades: la horizontal y la vertical. Vamos a darle un valor bajo a la vertical:
+Para que nuestro rectángulo se mueva en línea recta pero en cualquier dirección, y no sólo horizontalmente, hay que superponer el movimiento en el eje y. 
+
+Tenemos que definir ambas velocidades: la horizontal y la vertical. 
+
+Vamos a darle un valor bajo a la vertical:
 
 ```javascript
 //-- Velocidades del objeto
@@ -917,7 +1027,7 @@ let y = 10;
 let velx = 3;
 let vely = 0.2;
 
-//-- Funcion principal de animacion
+//-- Función principal de animación
 function update() 
 {
   console.log("test");
@@ -925,7 +1035,7 @@ function update()
   //-- 1) Actualizar posicion del  elemento
   //-- (física del movimiento rectilineo uniforme)
 
-   //-- Condicion de rebote en extremos del canvas
+   //-- Condición de rebote en extremos del canvas
    if (x < 0 || x >= (canvas.width - 20) ) {
     velx = -velx;
   }
@@ -959,14 +1069,18 @@ function update()
 update();
 ```
 
-En la animación vemos el resultado. Nuestro objeto se mueve también verticalmente, pero con velocidad más lenta
+En la animación vemos el resultado. 
+
+Nuestro objeto se mueve también verticalmente, pero con velocidad más lenta.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-cube-05.gif)
 
 
 ### Ejemplo 13: Rectángulo rebotando dentro del canvas en 2D
 
-Para terminar, haremos que nuestro rectángulo se quede confinado dentro del canvas, rebotando tanto en los límites verticales como horizontales del canvas. Basta con añadir las condiciones para la coordenada y:
+Para terminar, haremos que nuestro rectángulo se quede confinado dentro del canvas, rebotando tanto en los límites verticales como horizontales del canvas. 
+
+Basta con añadir las condiciones para la coordenada y:
 
 ```js
 //-- Condición de rebote en extremos horizontales del canvas
@@ -1006,15 +1120,15 @@ let y = 10;
 let velx = 3;
 let vely = 1;
 
-//-- Funcion principal de animacion
+//-- Función principal de animación
 function update() 
 {
   console.log("test");
   //-- Algoritmo de animacion:
-  //-- 1) Actualizar posicion del  elemento
+  //-- 1) Actualizar posición del  elemento
   //-- (física del movimiento rectilineo uniforme)
 
-   //-- Condicion de rebote en extremos verticales del canvas
+   //-- Condición de rebote en extremos verticales del canvas
    if (x < 0 || x >= (canvas.width - 20) ) {
     velx = -velx;
   }
