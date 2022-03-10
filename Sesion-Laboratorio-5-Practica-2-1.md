@@ -243,7 +243,7 @@ Esto todavía no es una calculadora, pero se va acercando 🙂
 
 ## Resumen de tareas a realizar
 
-- [ ] Haz los ejemplos de la [sesión 4 de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S4:-Javascript) en P2/S4
+- [ ] Haz los ejemplos de la [sesión 4 de teoría](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-4-Javascript) en P2/S4
 - [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
 - [ ] Haz el ejemplo 10
 - [ ] Haz los ejercicios del 1 al 4 propuestos en la práctica
