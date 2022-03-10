@@ -7,7 +7,7 @@
 
 ## ¡A practicar!
 
-En la próxima sesión del laboratorio empezamos con la práctica 3. Aprovecha para avanzar tu calculadora todo lo puedas
+En la próxima sesión del laboratorio empezamos con la práctica 3. Aprovecha para avanzar tu calculadora todo lo que puedas.
 
 # Autor
 
