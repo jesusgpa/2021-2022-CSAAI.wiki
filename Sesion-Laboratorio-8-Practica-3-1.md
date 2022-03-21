@@ -73,7 +73,7 @@ Algunas propuestas de mejora son:
 
 Para **orientarte** en el diseño del videojuego se proponen las siguientes actividades:
 
-* Haz desde cero todos los **ejemplos** mostrados en la [Sesión 6 de Teoría: Animaciones 2D](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S6:-Animaciones-2D). Asegúrate de probarlos y entenderlos. Guárdalos en el **directorio P3/S6** de tus prácticas. Si los subes al repositorio serán la prueba objetiva de que has estado trabajando.
+* Haz desde cero todos los **ejemplos** mostrados en la [Sesión 6 de Teoría: Animaciones 2D](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-6-Animaciones). Asegúrate de probarlos y entenderlos. Guárdalos en el **directorio P3/S6** de tus prácticas. Si los subes al repositorio serán la prueba objetiva de que has estado trabajando.
 
 * Haz los siguientes ejercicios para practicar y pensar sobre la práctica. Guárdalos en el **directorio P3/L8**. Dale los nombres que consideres.
 
