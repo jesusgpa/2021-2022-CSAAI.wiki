@@ -35,7 +35,7 @@
 
 ## Práctica 3: Videojuego retro
 
-* L8: Mis primeras animaciones
+* [L8: Mis primeras animaciones](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-8-Practica-3-1)
 * L9: Teclas y sonidos 
 * L10: Destruyendo ladrillos
 
