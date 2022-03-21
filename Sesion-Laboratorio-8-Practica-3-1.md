@@ -24,11 +24,11 @@ Para practicar la **generación de animaciones** vamos a implementar un videojue
 
 En [este vídeo de youtube](https://www.youtube.com/watch?v=hW7Sg5pXAok) puedes ver en funcionamiento el juego original. 
 
-Está influenciado por el [Pong](https://es.wikipedia.org/wiki/Pong), uno de los primeros videojuegos
+Está influenciado por el [Pong](https://es.wikipedia.org/wiki/Pong), uno de los primeros videojuegos.
 
 [![Click to see the youtube video](http://img.youtube.com/vi/hW7Sg5pXAok/0.jpg)](https://www.youtube.com/watch?v=hW7Sg5pXAok)
 
-El jugador mueve una **raqueta** horizontalmente, que golpea una **pelota** que rebota en las paredes y rompe unos **ladrillos** situados en la parte superior
+El jugador mueve una **raqueta** horizontalmente, que golpea una **pelota** que rebota en las paredes y rompe unos **ladrillos** situados en la parte superior.
 
 ## Enunciado de la Práctica 3 (ESPECIFICACIONES)
 
