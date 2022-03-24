@@ -95,7 +95,7 @@ Deberás pensar en cómo hacerlo (hay infinitas soluciones)
 
 ## Resumen de tareas a realizar
 
-- [ ] Haz los ejemplos 4, 5 y 6 de la [sesión 7](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S7:-HTML-(parte-2)). Súbelos a P3/S7
+- [ ] Haz los ejemplos 4, 5 y 6 de la [sesión 7](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-7-HTML-Parte-2). Súbelos a P3/S7
 - [ ] Haz los ejercicios del 3 al 6 propuestos en esta sesión (L9). Súbelos con los nombres que quieras al directorio P3/L9
 - [ ] Piensa cómo podrías implementar los ladrillos
 
