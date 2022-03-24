@@ -1,7 +1,7 @@
 # Sesión 7: HTML (Parte 2)
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Martes, 15-Abril-2021 
+* **Fecha**: Jueves, 24-Marzo-2022 
 * **Objetivos de la sesión**:
   * Aprender nuevos elementos de HTML y su control con Javascript: Control de la interfaz, lectura de teclas, Sonidos y reproducción de vídeo
 
@@ -33,7 +33,6 @@
   * [Ejemplo 10: Control desde javascript](#ejemplo-10-control-desde-javascript)  
 * [Youtube](#youtube)  
   * [Ejemplo 11: Reproduciendo un vídeo de Youtube](#ejemplo-11-reproduciendo-un-v%C3%ADdeo-de-youtube)  
-* [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -44,7 +43,19 @@ En esta sesión veremos **más elementos de HTML** y ejemplos de **cómo usarlos
 
 ## Elementos de interfaz con el usuario
 
-En HTML existen **elementos de interfaz** para que el **usuario** introduzca datos y los reciban nuestras **aplicaciones Javascript**. Ya conocemos uno de ellos: los **botones**. Con ellos el usuario introduce los **números** y **operaciones** en la calculadora de la práctica 2. Pero existen otros elementos: entradas de texto, de color, de fichero, de números, deslizadores, selectores... Sólo veremos ejemplos de algunos de ellos. Se utilizan con las etiquetas `<input>` y `<select>`.  Puedes encontrar más información en [esta pagina de documentación de Mozilla](https://developer.mozilla.org/es/docs/Web/HTML/Element/input)
+En HTML existen **elementos de interfaz** para que el **usuario** introduzca datos y los reciban nuestras **aplicaciones Javascript**. 
+
+Ya conocemos uno de ellos: los **botones**. 
+
+Con ellos el usuario introduce los **números** y **operaciones** en la calculadora de la práctica 2. 
+
+Pero existen otros elementos: entradas de texto, de color, de fichero, de números, deslizadores, selectores... 
+
+Sólo veremos ejemplos de algunos de ellos. 
+
+Se utilizan con las etiquetas `<input>` y `<select>`.  
+
+Puedes encontrar más información en [esta pagina de documentación de Mozilla](https://developer.mozilla.org/es/docs/Web/HTML/Element/input)
 
 Con la etiqueta `<input>` se utiliza el atributo `type` cuyo valor determina el **tipo de elemento de entrada** a utilizar
 
@@ -54,7 +65,9 @@ Estos son algunos de los botones que podemos usar en nuestras interfaces
 
 #### Botones normales
 
-Son los que hemos usado hasta ahora. La cadena asignada al atributo `value` es la que se muestra al renderizar el botón
+Son los que hemos usado hasta ahora. 
+
+La cadena asignada al atributo `value` es la que se muestra al renderizar el botón.
 
 * **Atributo type**: button
 * **Evento**: click
@@ -68,7 +81,15 @@ Son los que hemos usado hasta ahora. La cadena asignada al atributo `value` es l
 
 #### Botones de verificación ✅️
 
-Son elementos que pueden estar en **dos estados**: Verificado o no. Al pinchar con el ratón su estado cambia. En el estado verificado el botón queda marcado con tìpico símbolo: ✅️. No tiene cadena de texto asociada. La tenemos que colocar nosotros como un elemento separado
+Son elementos que pueden estar en **dos estados**: Verificado o no. 
+
+Al pinchar con el ratón su estado cambia. 
+
+En el estado verificado el botón queda marcado con tìpico símbolo: ✅️. 
+
+No tiene cadena de texto asociada. 
+
+La tenemos que colocar nosotros como un elemento separado.
 
 * **Atributo type**: checkbox
 * **Evento**: change. Se genera cada vez que el botón cambia de estado
@@ -84,12 +105,18 @@ Son elementos que pueden estar en **dos estados**: Verificado o no. Al pinchar c
 
 #### Botones de Radio
 
-Son botones que sólo pueden estar en **dos estados**, como los de verificación, pero **sólo uno de ellos puede estar activado**. Al pinchar sobre otro difente se activa el nuevo y se desactiva el anterior, estando siempre sólo uno activo. Para que varios botones pertenezcan al **mismo grupo** (y por tanto que sólo uno pueda estar activado a la vez) se les debe asignar el mismo nombre en el atributo `name`
+Son botones que sólo pueden estar en **dos estados**, como los de verificación, pero **sólo uno de ellos puede estar activado**. 
+
+Al pinchar sobre otro difente se activa el nuevo y se desactiva el anterior, estando siempre sólo uno activo. 
+
+Para que varios botones pertenezcan al **mismo grupo** (y por tanto que sólo uno pueda estar activado a la vez) se les debe asignar el mismo nombre en el atributo `name`.
 
 * **Atributo type**: radio
 * **Evento**: change. Se genera cada vez que se ha activado un botón diferente
 * **Documentación**: [MDN Web: radio](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/radio)
-* **Ejemplo**: Tres botones de radio que pertenecen al mismo grupo (grupo1). El primero está seleccionado inicialmente
+* **Ejemplo**: Tres botones de radio que pertenecen al mismo grupo (grupo1). 
+
+El primero está seleccionado inicialmente.
 
 ```html
     <input type="radio" name="grupo1" checked>
@@ -101,7 +128,9 @@ Son botones que sólo pueden estar en **dos estados**, como los de verificación
 
 #### Ejemplo 1: Probando los tipos de botones
 
-En este ejemplo se colocan **botones de los tres tipos**: normales, de verificación y radio, para compararlos. Este es el código HTML:
+En este ejemplo se colocan **botones de los tres tipos**: normales, de verificación y radio, para compararlos. 
+
+Este es el código HTML:
 
 ```html
 <!DOCTYPE html>
@@ -212,18 +241,28 @@ r4.onchange = () => {
 
 ### Entradas de texto
 
-Mediante estos elmementos el usario puede introducir **cadenas de texto** de diferentes maneras
+Mediante estos elmementos el usario puede introducir **cadenas de texto** de diferentes maneras.
 
 #### Texto normal
 
-El usuario puede introducir cualquier cadena de caracteres. Una vez que ha terminado debe pulsar la tecla ENTER. El atributo `placeholder` permite establecer el número de caracteres máximo que se pueden introducir. El atributo `placeholder` se usa para introducir un valor de ejemplo dentro de la caja del texto, o un comentario sobre algo. El atributo `size` establece la anchura visible de la entrada, en caracteres
+El usuario puede introducir cualquier cadena de caracteres. 
+
+Una vez que ha terminado debe pulsar la tecla ENTER. 
+
+El atributo `placeholder` permite establecer el número de caracteres máximo que se pueden introducir. 
+
+El atributo `placeholder` se usa para introducir un valor de ejemplo dentro de la caja del texto, o un comentario sobre algo. 
+
+El atributo `size` establece la anchura visible de la entrada, en caracteres.
 
 * **Atributo type**: text
 * **Eventos**: 
   * Change. Se genera cada vez que se pulsa *enter* para indicar que el texto se ha finalizado
   * Input. Se emite cada vez que el usuario inserta un carácter o lo borra
 * **Documentación**: [MDN Web: text](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/text)
-* **Ejemplo**: Dos entradas de texto. La segundo está limitada a 30 caracteres e incluye un comentario en su interior
+* **Ejemplo**: Dos entradas de texto. 
+
+La segundo está limitada a 30 caracteres e incluye un comentario en su interior.
 
 ```html
     <p> <input type="text"> </p>
@@ -232,11 +271,17 @@ El usuario puede introducir cualquier cadena de caracteres. Una vez que ha termi
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-04.png)  
 
-También se pueden añadir valores opcionales, que podrá seleccionar el usuario, en vez de escribirlos. Esto se hace con el atributo `list`. Hay que asignarle el identificador de la etiqueta `datalist` que contiene las opciones
+También se pueden añadir valores opcionales, que podrá seleccionar el usuario, en vez de escribirlos. 
+
+Esto se hace con el atributo `list`. 
+
+Hay que asignarle el identificador de la etiqueta `datalist` que contiene las opciones.
 
 #### Texto oculto (passwords)
 
-Cuando el usuario tiene que introducir una clave (password) o cierta información sensible que no queremos que se vea, utilizamos las entradas de texto de tipo `password`. Cada vez que se añade un carácter en la entrada se mostrará un `*` o un punto (●)
+Cuando el usuario tiene que introducir una clave (password) o cierta información sensible que no queremos que se vea, utilizamos las entradas de texto de tipo `password`. 
+
+Cada vez que se añade un carácter en la entrada se mostrará un `*` o un punto (●).
 
 * **Atributo type**: password
 * **Eventos**: 
@@ -253,13 +298,25 @@ Cuando el usuario tiene que introducir una clave (password) o cierta informació
 
 #### Ejemplo 2: Entradas de texto
 
-Se colocan 4 entradas de texto para comprobar su funcionamiento. La **primera** es una entrada normal, en la que no se usa ningún atributo adicional. Se asocia a sus dos eventos: **input** y **change**. Cuando se escribe o borra un carácteer aparece la cadena **Escribiendo...** a su derecha, y al apretar **ENTER** se escribe su valor final
+Se colocan 4 entradas de texto para comprobar su funcionamiento. 
 
-La **segunda entrada** está limitada a 10 caracteres. Se usa el evento **change** para escribir su valor en la derecha
+La **primera** es una entrada normal, en la que no se usa ningún atributo adicional. 
 
-La **tercera entrada** es también texto normal, pero se han definido 3 opciones que el usuario puede elegir, si quiere: Opción 1, Opción 2 y Opción 3. Con cada una de ella se introduce el texto "1", "2" ó "3"
+Se asocia a sus dos eventos: **input** y **change**. 
 
-Por último, la cuarta es una entrada de texto tipo `password` en la que no se ve lo que se introduce. Al apretar ENTER se muestra el valor en la derecha, para comprobar que se ha introducido correctamente
+Cuando se escribe o borra un carácteer aparece la cadena **Escribiendo...** a su derecha, y al apretar **ENTER** se escribe su valor final.
+
+La **segunda entrada** está limitada a 10 caracteres. 
+
+Se usa el evento **change** para escribir su valor en la derecha.
+
+La **tercera entrada** es también texto normal, pero se han definido 3 opciones que el usuario puede elegir, si quiere: Opción 1, Opción 2 y Opción 3. 
+
+Con cada una de ella se introduce el texto "1", "2" ó "3".
+
+Por último, la cuarta es una entrada de texto tipo `password` en la que no se ve lo que se introduce. 
+
+Al apretar ENTER se muestra el valor en la derecha, para comprobar que se ha introducido correctamente.
 
 ```html
 <!DOCTYPE html>
@@ -343,13 +400,25 @@ En esta **animación** se muestra el funcionamiento:
 
 ### Entradas de números
 
-Hay dos tipos de entradas `input` que nos permiten introducir números: `number`y `range`. En el primero el usuario escribe el número en la caja de texto. En el segundo se usa un deslizador
+Hay dos tipos de entradas `input` que nos permiten introducir números: `number`y `range`. 
+
+En el primero el usuario escribe el número en la caja de texto. En el segundo se usa un deslizador.
 
 #### Números en caja de texto
 
-Es una entrada de texto normal, pero que sólo genera el evento **change** si lo que se ha introducido es un **número válido**. El usuario puede introducir cualquier carácter, pero sólo se acepta si son números. Con los atributos `min` y `max` se establecen los valores mínimo y máximo válidos, respectivamente. Con el atributo `step` se indica la precisión. For defecto es 1, por lo que sólo se pueden introducir números enteros. Para introducir número decimales habría que ponerlo a 0.1 ó 0.01
+Es una entrada de texto normal, pero que sólo genera el evento **change** si lo que se ha introducido es un **número válido**. 
 
-En la parte derecha aparecen una fechas que nos permite incrementar o decrementar el número actual la cantidad `step`
+El usuario puede introducir cualquier carácter, pero sólo se acepta si son números. 
+
+Con los atributos `min` y `max` se establecen los valores mínimo y máximo válidos, respectivamente. 
+
+Con el atributo `step` se indica la precisión. 
+
+For defecto es 1, por lo que sólo se pueden introducir números enteros. 
+
+Para introducir número decimales habría que ponerlo a 0.1 ó 0.01.
+
+En la parte derecha aparecen una fechas que nos permite incrementar o decrementar el número actual la cantidad `step`.
 
 * **Atributo type**: number
 * **Eventos**: 
@@ -367,7 +436,9 @@ En la parte derecha aparecen una fechas que nos permite incrementar o decrementa
 
 #### Deslizadores
 
-Los deslizadores permiten introducir números de forma **aproximada** y muy rápida, dentro de un rango. Se usan por ejemplo para controlar el volumen, la luminosidad, el brillo, el contraste, etc... Visualmente son diferentes a las entradas de texto numéricas anteriores, pero el funcionamiento es similar: usa los mismos atributos `min`, `max` y `step`
+Los deslizadores permiten introducir números de forma **aproximada** y muy rápida, dentro de un rango. Se usan por ejemplo para controlar el volumen, la luminosidad, el brillo, el contraste, etc... 
+
+Visualmente son diferentes a las entradas de texto numéricas anteriores, pero el funcionamiento es similar: usa los mismos atributos `min`, `max` y `step`.
 
 * **Atributo type**: Range
 * **Eventos**: 
@@ -384,7 +455,15 @@ Los deslizadores permiten introducir números de forma **aproximada** y muy ráp
 
 #### Ejemplo 3: Introduciendo números
 
-Se coloca una **caja de texto numérica** y un **deslizador**. Cada vez que se introduce un número válido en la caja se muestra en la parte derecha. Al mover el deslizador se muestra el valor actual en la parte derecha. Al dejar de moverlo se visualiza también el valor final. Para ello se capturan los dos eventos: `input` y `change`
+Se coloca una **caja de texto numérica** y un **deslizador**. 
+
+Cada vez que se introduce un número válido en la caja se muestra en la parte derecha. 
+
+Al mover el deslizador se muestra el valor actual en la parte derecha. 
+
+Al dejar de moverlo se visualiza también el valor final. 
+
+Para ello se capturan los dos eventos: `input` y `change`.
 
 Código html:
 
@@ -443,13 +522,17 @@ En esta **animación** se muestra el funcionamiento:
 
 ## Manejando las teclas
 
-Todas las **teclas** que se aprietan en la ventana del navegador se pueden detectar desde nuestros programas en javascript a través del objeto **window**
+Todas las **teclas** que se aprietan en la ventana del navegador se pueden detectar desde nuestros programas en javascript a través del objeto **window**.
 
-Hay dos eventos relacionados con las teclas: **keydown**, cuando se aprieta la tecla y **keyup** cuando se suelta. Así, para que se ejecute un **función de retrollamada** al apretarse una tecla cambiamos el manejador **window.onkeydown**
+Hay dos eventos relacionados con las teclas: **keydown**, cuando se aprieta la tecla y **keyup** cuando se suelta. 
+
+Así, para que se ejecute un **función de retrollamada** al apretarse una tecla cambiamos el manejador **window.onkeydown**.
 
 ### Ejemplo 4: Detectando una tecla
 
-En este ejemplo se **cambia el color del fondo** de la página cada vez que se aprieta la **tecla ESPACIO**. El color se modifica al cambiar la activación de la **clase color** 
+En este ejemplo se **cambia el color del fondo** de la página cada vez que se aprieta la **tecla ESPACIO**. 
+
+El color se modifica al cambiar la activación de la **clase color**.
 
 * Fichero **Ej-04-teclas-1.html:**
 
@@ -501,21 +584,39 @@ window.onkeydown = (e) => {
 }
 ```
 
-Observa cómo para acceder al **cuerpo** estamos usando el método **getElementsByTagName()**. Devuelve un array con **todos los elementos del DOM** cuya etiqueta es el nombre pasado como argumento. También lo podríamos haber hecho como hasta ahora: identificando el cuerpo y llamando a getElementsById()
+Observa cómo para acceder al **cuerpo** estamos usando el método **getElementsByTagName()**. 
 
-La tecla pulsada se detecta comprobando el valor de la propiedad **e.key**. Si es igual a un espacio ' ' entonces cambiamos el color
+Devuelve un array con **todos los elementos del DOM** cuya etiqueta es el nombre pasado como argumento. 
 
-Fíjate en el método **classList.toggle("color")** aplicado sobre body. La primera vez que se llama, añade el **elemento body** a la **clase css "color"**, por lo que el navegador le aplica las propiedades de esa clase: pone el **fondo azul**. La siguiente vez que se llame hace lo contrario: saca a body de la clase color, y el navegador aplica el estilo por defecto, que es sin color de fondo
+También lo podríamos haber hecho como hasta ahora: identificando el cuerpo y llamando a getElementsById().
 
-En esta **animación** se muestra en funcionamiento. Al apretar la tecla ESPACIO cambia de color el fondo, entre blanco y azul claro
+La tecla pulsada se detecta comprobando el valor de la propiedad **e.key**. 
+
+Si es igual a un espacio ' ' entonces cambiamos el color.
+
+Fíjate en el método **classList.toggle("color")** aplicado sobre body. 
+
+La primera vez que se llama, añade el **elemento body** a la **clase css "color"**, por lo que el navegador le aplica las propiedades de esa clase: pone el **fondo azul**. 
+
+La siguiente vez que se llame hace lo contrario: saca a body de la clase color, y el navegador aplica el estilo por defecto, que es sin color de fondo.
+
+En esta **animación** se muestra en funcionamiento. 
+
+Al apretar la tecla ESPACIO cambia de color el fondo, entre blanco y azul claro.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/teclas-01.gif)
 
 ### Ejemplo 5: Detectando pulsaciones y liberaciones de teclas
 
-Las **teclas** tienen asignado un **nombre** y un **código**, accesibles a través de las propiedades **e.key** y **e.KeyCode**. Además de detectar cuándo se ha **pulsado una tecla**, también podemos detectar cuándo se **ha liberado**. Esto nos será muy útil para un mejor control de la raqueta del videojuego retro
+Las **teclas** tienen asignado un **nombre** y un **código**, accesibles a través de las propiedades **e.key** y **e.KeyCode**. 
 
-En este **ejemplo** se muestra en un párrafo la información de la tecla pulsada: su nombre y su código, y se elimina en cuanto se libera. Este es su **funcionamiento**:
+Además de detectar cuándo se ha **pulsado una tecla**, también podemos detectar cuándo se **ha liberado**. 
+
+Esto nos será muy útil para un mejor control de la raqueta del videojuego retro.
+
+En este **ejemplo** se muestra en un párrafo la información de la tecla pulsada: su nombre y su código, y se elimina en cuanto se libera. 
+
+Este es su **funcionamiento**:
 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/teclas-02.gif)
@@ -560,9 +661,13 @@ window.onkeyup = (e) => {
 
 ## Sonidos
 
-En HTML disponemos del elemento `Audio` que nos permite reproducir sonidos. Típicamente usamos ficheros en algún formato de audio (Ej. mp3) que luego reproducimos desde nuestros **programas en Javascript**
+En HTML disponemos del elemento `Audio` que nos permite reproducir sonidos. 
 
-Los sonidos de las animaciones, o los asociados a eventos, suelen ser **cortos**. Los pasos para reproducirlos cuando ocurre algún evento en javascript son los siguientes:
+Típicamente usamos ficheros en algún formato de audio (Ej. mp3) que luego reproducimos desde nuestros **programas en Javascript**.
+
+Los sonidos de las animaciones, o los asociados a eventos, suelen ser **cortos**. 
+
+Los pasos para reproducirlos cuando ocurre algún evento en javascript son los siguientes:
 
 1. Crear un **elemento nuevo** de **Audio**, inicializado con el **fichero a reproducir**
 2. Establecer la **función de retrollamada** del evento asociado a ese sonido (pulsacion de una tecla, un botón, rebota de la pelota...)
@@ -572,14 +677,18 @@ Los sonidos de las animaciones, o los asociados a eventos, suelen ser **cortos**
 
 ### Ejemplo 6: Botones sonoros
 
-Para probar haremos un programa con **dos botones**. Al pulsarlos, cada uno emitirá un **sonido** obtenido de un **fichero de audio** (mp3)
+Para probar haremos un programa con **dos botones**. 
 
-Los **ficheros de audio** son los siguientes. Descárgarlo y colócalos en el mismo directorio donde esté el fichero html y el javascript
+Al pulsarlos, cada uno emitirá un **sonido** obtenido de un **fichero de audio** (mp3).
+
+Los **ficheros de audio** son los siguientes. 
+
+Descárgarlo y colócalos en el mismo directorio donde esté el fichero html y el javascript.
 
 * [click.mp3](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Examples/click.mp3)  
 * [what.mp3](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Examples/what.mp3)
 
-En el **fichero HTML** simplemente se colocan los **botones** y se carga el javascript
+En el **fichero HTML** simplemente se colocan los **botones** y se carga el javascript.
 
 * **Fichero HTML**: Ej-06-sonido-1.html
 
@@ -601,7 +710,7 @@ En el **fichero HTML** simplemente se colocan los **botones** y se carga el java
 </html>
 ```
 
-Desde javascript obtenemos los botones y creamos dos objetos de audio a partir de los ficheros mp3
+Desde javascript obtenemos los botones y creamos dos objetos de audio a partir de los ficheros mp3.
 
 * **Fichero javascript**: Ej-06.js
 
@@ -627,7 +736,7 @@ what.onclick = () => {
 }
 ```
 
-Cada vez que se pulsa un botón se **inicializa el tiempo** a 0 (por si ya estuviese reproduciéndose el sonido) mediante el atributo **currentTime** y se llama al método **play()** para que suene
+Cada vez que se pulsa un botón se **inicializa el tiempo** a 0 (por si ya estuviese reproduciéndose el sonido) mediante el atributo **currentTime** y se llama al método **play()** para que suene.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/sonido-01.png)
 
@@ -637,7 +746,11 @@ TODO
 
 ## Elemento Vídeo
 
-Los **vídeos** se insertan en nuestras páginas web utilizando la etiqueta **\<Video\>**. Con los atributos width y height establecemos el tamaño del vídeo. Con la etiqueta \<source\> se indica el **fichero de vídeo**
+Los **vídeos** se insertan en nuestras páginas web utilizando la etiqueta **\<Video\>**. 
+
+Con los atributos width y height establecemos el tamaño del vídeo. 
+
+Con la etiqueta \<source\> se indica el **fichero de vídeo**.
 
 * Documentación: [WDN Vídeo](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video)
 
@@ -830,3 +943,17 @@ En el **navegador** se muestra de la siguiente manera:
 Y en esta **animación** se muestra en funcionamiento:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/youtube-02.gif)
+
+# Autor
+
+ [Jesús Parrado Alameda](https://github.com/jesusgpa) (jesusgpa)
+
+![](https://github.com/jesusgpa/2021-2022-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/logos-urjc-gsyc-peloto-jderobot.png)
+# Creditos
+* Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
+* Creado a partir del contenido generado por el profesor [Juan Gonzalez-Gomez](https://github.com/Obijuan)
+# Licencia
+![](https://github.com/jesusgpa/2021-2022-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/attribution-share-alike-creative-commons-license.png)
+# Enlaces
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
