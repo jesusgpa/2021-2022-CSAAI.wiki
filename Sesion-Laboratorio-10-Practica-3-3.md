@@ -27,7 +27,9 @@
 
 ## Introducción
 
-Es el momento de añadir los **ladrillos** y completar nuestro juego. En esta **animación** puedes ver una versión de este juego, con todos sus ladrillos y cómo se van destruyendo.
+Es el momento de añadir los **ladrillos** y completar nuestro juego. 
+
+En esta **animación** puedes ver una versión de este juego, con todos sus ladrillos y cómo se van destruyendo.
 
  ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L10/Images/breakout-01.gif)
 
@@ -49,7 +51,7 @@ Los **ladrillos** son **objetos** que tienen las siguientes propiedades:
 * **Relleno**: Los ladrillos no están pegados unos a otros, sino que tienen espacio vacío alrededor (como la propiedad padding de los elementos html)
 * **Visible**: Los ladrillos tiene **dos estados**: **Visible** y **no visible**. Así es como controlamos que se destruyan. Los ladrillos visibles están activos (comprobamos la física, se dibuja, etc). Los ladrillos NO visibles están inactivos
 
-Además, estos ladrillos los disponemos en una organización rectangular de **F filas** y **C columnas**
+Además, estos ladrillos los disponemos en una organización rectangular de **F filas** y **C columnas**.
 
 En el **objeto constante LADRILLO** colocamos todas estas **propiedades** y **constantes**. 
 
@@ -57,7 +59,7 @@ Se podrían definir como constantes separadas, pero es mucho mejor agruparlas pa
 
 Este es un ejemplo. 
 
-En tu juego tendrás que seleccionar los valores adecuados (esta estructura es de prueba para los ejemplos)
+En tu juego tendrás que seleccionar los valores adecuados (esta estructura es de prueba para los ejemplos).
 
 ```js
 const LADRILLO = {
@@ -72,7 +74,7 @@ const LADRILLO = {
 
 ### Construcción de la estructura inicial
 
-La **estructura** para almacenar ladrillos es un **Array bidimensional**, formado por las **F filas** y **C columnas**
+La **estructura** para almacenar ladrillos es un **Array bidimensional**, formado por las **F filas** y **C columnas**.
 
 La construimos mediante **bucles for** anidados, que recorran todas las columnas y para cada columna las F filas. 
 
@@ -149,7 +151,7 @@ El **esquema** de esta función es el siguiente:
 
 En este ejemplo se muestra cómo dibujar una formación de F filas de ladrillos situados en C columnas. 
 
-Inicialmente F=2 y C=3
+Inicialmente F=2 y C=3.
 
 Para comprobar que funciona la **propiedad de visibilidad**, una vez creada la estructura de ladrillos el ladrillo situado en la fila 0 y columna 1 se hace **invisible**:
 
@@ -157,7 +159,7 @@ Para comprobar que funciona la **propiedad de visibilidad**, una vez creada la e
 ladrillos[0][1].visible = false;
 ```
 
-Al dibujar a formación este ladrillo NO aparecerá
+Al dibujar a formación este ladrillo NO aparecerá.
 
 * Fichero **Ej-01.html**:
 
@@ -238,7 +240,7 @@ Esto es lo que obtenemos:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L10/Images/Ejemplo1-01.png)
 
-Vemos que el ladrillo (0,1) no aparece
+Vemos que el ladrillo (0,1) no aparece.
 
 
 ## ¡A practicar!
