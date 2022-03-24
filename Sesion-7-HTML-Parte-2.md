@@ -402,7 +402,9 @@ En esta **animación** se muestra el funcionamiento:
 
 Hay dos tipos de entradas `input` que nos permiten introducir números: `number`y `range`. 
 
-En el primero el usuario escribe el número en la caja de texto. En el segundo se usa un deslizador.
+En el primero el usuario escribe el número en la caja de texto. 
+
+En el segundo se usa un deslizador.
 
 #### Números en caja de texto
 
@@ -436,7 +438,9 @@ En la parte derecha aparecen una fechas que nos permite incrementar o decrementa
 
 #### Deslizadores
 
-Los deslizadores permiten introducir números de forma **aproximada** y muy rápida, dentro de un rango. Se usan por ejemplo para controlar el volumen, la luminosidad, el brillo, el contraste, etc... 
+Los deslizadores permiten introducir números de forma **aproximada** y muy rápida, dentro de un rango. 
+
+Se usan por ejemplo para controlar el volumen, la luminosidad, el brillo, el contraste, etc... 
 
 Visualmente son diferentes a las entradas de texto numéricas anteriores, pero el funcionamiento es similar: usa los mismos atributos `min`, `max` y `step`.
 
@@ -781,7 +785,9 @@ En el **navegador** vemos esto:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-01.png)
 
-Al cargar la página, o recargarla se **activa el vídeo**. En esta **animación** lo vemos en acción:
+Al cargar la página, o recargarla se **activa el vídeo**. 
+
+En esta **animación** lo vemos en acción:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-02.gif)
 
@@ -820,7 +826,13 @@ Y en esta **animación** se muestran en acción:
 
 ### Ejemplo 10: Control desde javascript
 
-Los elementos de tipo vídeo también incluyen una **api de javascript** para modificar sus propiedades e interaccionar con ellos. Esto nos permite definir **nuestros propios controles**. En este ejemplo definimos 4 botones: uno para reproducir/detener, dos para cambiar el tamaño del vídeo, y uno para ir al segundo 2. El **HTML** es el siguiente:
+Los elementos de tipo vídeo también incluyen una **api de javascript** para modificar sus propiedades e interaccionar con ellos. 
+
+Esto nos permite definir **nuestros propios controles**. 
+
+En este ejemplo definimos 4 botones: uno para reproducir/detener, dos para cambiar el tamaño del vídeo, y uno para ir al segundo 2. 
+
+El **HTML** es el siguiente:
 
 ```html
 <!DOCTYPE html>
@@ -847,7 +859,11 @@ Los elementos de tipo vídeo también incluyen una **api de javascript** para mo
 </html>
 ```
 
-En el **fichero javascript** leemos los **elementos de interfaz**. El vídeo lo situamos en el **objeto vídeo**, y sobre el que actuamos. Los **métodos** usados son:
+En el **fichero javascript** leemos los **elementos de interfaz**. 
+
+El vídeo lo situamos en el **objeto vídeo**, y sobre el que actuamos. 
+
+Los **métodos** usados son:
 
 * **play()**: Reproducir el vídeo
 * **pause()**: Detener el vídeo
@@ -904,13 +920,15 @@ Y en esta **animación** lo vemos en **funcionamiento**:
 
 ## Youtube
 
-Para incluir vídeo de youtube en nuestras páginas html, utilizamos la **etiqueta iframe**. Con el atributo src indicamos la URL del vídeo de youtube, pero con un **formato** diferente:
+Para incluir vídeo de youtube en nuestras páginas html, utilizamos la **etiqueta iframe**. 
+
+Con el atributo src indicamos la URL del vídeo de youtube, pero con un **formato** diferente:
 
 ```
 https://www.youtube.com/embed/identificador-youtube
 ```
 
-Hay que indicar **/embed** y a continuación el identificador del vídeo en youtube
+Hay que indicar **/embed** y a continuación el identificador del vídeo en youtube.
 
 ### Ejemplo 11: Reproduciendo un vídeo de youtube
 
