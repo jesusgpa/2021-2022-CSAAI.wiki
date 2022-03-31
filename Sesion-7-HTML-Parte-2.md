@@ -744,9 +744,118 @@ Cada vez que se pulsa un botón se **inicializa el tiempo** a 0 (por si ya estuv
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/sonido-01.png)
 
-### Ejemplo 7: Todo
+### Ejemplo 7: Rebotando con sonido
 
-TODO
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Ej-07.js" defer></script>
+    <link rel="stylesheet" href="Ej-07.css">
+    <title>Ejemplo 7: Rebote con Sonido</title>
+</head>
+<body>
+    <h2>Canvas</h2>
+    <canvas id="canvas"></canvas>
+</body>
+</html>
+```
+
+```css
+/* Estilo del canvas
+  Lo bordeamos con una línea negra y le damos fondo
+  azul para distinguirlo
+*/
+
+canvas {
+    background-color: lightblue;
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;
+    border-radius: 5px;
+  }
+```
+
+```js
+console.log("Ejecutando JS...");
+
+const canvas = document.getElementById("canvas");
+
+//-- Definir el tamaño del canvas
+canvas.width = 300;
+canvas.height = 100;
+
+//-- Obtener el contexto del canvas
+const ctx = canvas.getContext("2d");
+
+//-- Coordenadas del objeto
+let x = 0;
+let y = 10;
+
+//-- Velocidades del objeto
+let velx = 3;
+let vely = 1;
+
+//-- Crear los elementos de sonido
+const rebote_sound = new Audio('rebote.mp3');
+
+//-- Función principal de animación
+function update() 
+{
+  console.log("test");
+  //-- Algoritmo de animacion:
+  //-- 1) Actualizar posición del  elemento
+  //-- (física del movimiento rectilineo uniforme)
+
+   //-- Condición de rebote en extremos verticales del canvas
+   if (x < 0 || x >= (canvas.width - 20) ) {
+      rebote_sound.currentTime = 0;
+      rebote_sound.play();
+      velx = -velx;
+  }
+
+  //-- Condición de rebote en extremos horizontales del canvas
+  if (y <= 0 || y > 80) {
+    rebote_sound.currentTime = 0;
+    rebote_sound.play();
+    vely = -vely;
+  }
+
+  //-- Actualizar la posición
+  x = x + velx;
+  y = y + vely;
+
+  //-- 2) Borrar el canvas
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  //-- 3) Dibujar los elementos visibles
+  ctx.beginPath();
+    ctx.rect(x, y, 20, 20);
+
+    //-- Dibujar
+    ctx.fillStyle = 'red';
+
+    //-- Rellenar
+    ctx.fill();
+
+    //-- Dibujar el trazo
+    ctx.stroke()
+  ctx.closePath();
+
+  //-- 4) Volver a ejecutar update cuando toque
+  requestAnimationFrame(update);
+}
+
+//-- ¡Que empiece la función!
+update();
+```
+
+* [Pong-rebote.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/pong-rebote.mp3)
+
+
 
 ## Elemento Vídeo
 
