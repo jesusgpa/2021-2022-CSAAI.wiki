@@ -746,6 +746,17 @@ Cada vez que se pulsa un botón se **inicializa el tiempo** a 0 (por si ya estuv
 
 ### Ejemplo 7: Rebotando con sonido
 
+Vamos a hacer sonar los rebotes en las paredes.
+
+Utilizando el **[ejemplo 13 de la sesión 6 de Animaciones](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-6-Animaciones#ejemplo-13-rect%C3%A1ngulo-rebotando-dentro-del-canvas-en-2d)**, vamos a hacer que suene al rebotar en las paredes.
+
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-cube-06.gif)
+
+
+* **Fichero HTML**: Ej-07-rebote-sonido-1.html
+ 
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -764,6 +775,8 @@ Cada vez que se pulsa un botón se **inicializa el tiempo** a 0 (por si ya estuv
 </html>
 ```
 
+* **Fichero css**: Ej-07.css
+
 ```css
 /* Estilo del canvas
   Lo bordeamos con una línea negra y le damos fondo
@@ -778,6 +791,8 @@ canvas {
     border-radius: 5px;
   }
 ```
+
+* **Fichero javascript**: Ej-07.js
 
 ```js
 console.log("Ejecutando JS...");
@@ -852,6 +867,8 @@ function update()
 //-- ¡Que empiece la función!
 update();
 ```
+
+Para el sonido del rebote puedes utilizar el siguiente fichero:
 
 * [Pong-rebote.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/pong-rebote.mp3)
 
