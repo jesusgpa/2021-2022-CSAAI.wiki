@@ -753,6 +753,7 @@ Utilizando el **[ejemplo 13 de la sesión 6 de Animaciones](https://github.com/j
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-cube-06.gif)
 
+Con el html pintamos el canvas.
 
 * **Fichero HTML**: Ej-07-rebote-sonido-1.html
  
@@ -774,6 +775,7 @@ Utilizando el **[ejemplo 13 de la sesión 6 de Animaciones](https://github.com/j
 </body>
 </html>
 ```
+Utilizamos el css para dar estilos y visualizar el canvas.
 
 * **Fichero css**: Ej-07.css
 
@@ -791,6 +793,8 @@ canvas {
     border-radius: 5px;
   }
 ```
+
+Por último, en el fichero javascript añadimos la pista de audio, y el código necesario para hacer que suene al rebotar en las paredes.
 
 * **Fichero javascript**: Ej-07.js
 
