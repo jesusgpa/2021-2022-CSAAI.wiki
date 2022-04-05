@@ -31,37 +31,53 @@
 
 ## Introducción
 
-En esa sesión se muestra una **panorámica general** del mundo **multimedia**, usando el **audio** como ejemplo, pero que también es aplicable al **vídeo**: Desde el **fenómeno físico** hasta la **parte digital**, haciendo hincapié en los **fundamentos** y en las **tecnologías existentes**
+En esa sesión se muestra una **panorámica general** del mundo **multimedia**, usando el **audio** como ejemplo, pero que también es aplicable al **vídeo**: Desde el **fenómeno físico** hasta la **parte digital**, haciendo hincapié en los **fundamentos** y en las **tecnologías existentes**.
 
 ## Audio físico
 
-Las **señales acústicas** son **ondas de presión** que se propagan por el aire. Las moléculas del aire vibran perpendicularmente a la propagación de la onda
+Las **señales acústicas** son **ondas de presión** que se propagan por el aire. 
 
-Cuando hablamos, nuestras **cuerdas vocales** se ponen a **vibrar**. Golpean a las **moléculas de aire** y estas a su vez a otras, por lo que el sonido se va **propagando**
+Las moléculas del aire vibran perpendicularmente a la propagación de la onda.
+
+Cuando hablamos, nuestras **cuerdas vocales** se ponen a **vibrar**. 
+
+Golpean a las **moléculas de aire** y estas a su vez a otras, por lo que el sonido se va **propagando**.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-01.png)
 
-Si medimos lo que se mueve una **molécula** (su vibración) con respecto al **tiempo**, obtenemos una gráfica que tiene una determinada **forma**
+Si medimos lo que se mueve una **molécula** (su vibración) con respecto al **tiempo**, obtenemos una gráfica que tiene una determinada **forma**.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-02.png)
 
 ### Atenuación
 
-Una **propiedad** muy importante del sonido es que **la frecuencia sólo depende de la fuente**. Esto significa que si emitimos un **tono puro** de **frecuencia f**, esta frecuencia se propagará tal cual. No aparecerán nuevas componentes de frecuencia, ni esta frecuencia se verá alterada por **ningún fenómeno natural**
+Una **propiedad** muy importante del sonido es que **la frecuencia sólo depende de la fuente**. 
 
-Si **medimos el movimiento** de las moléculas a diferentes **distancias**, sí apreciaremos una **atenuación**: la **forma de la onda** se va haciendo cada vez **más pequeña**, pero la **frecuencia permanece inalterable**: NO CAMBIA
+Esto significa que si emitimos un **tono puro** de **frecuencia f**, esta frecuencia se propagará tal cual. 
+
+No aparecerán nuevas componentes de frecuencia, ni esta frecuencia se verá alterada por **ningún fenómeno natural**.
+
+Si **medimos el movimiento** de las moléculas a diferentes **distancias**, sí apreciaremos una **atenuación**: la **forma de la onda** se va haciendo cada vez **más pequeña**, pero la **frecuencia permanece inalterable**: NO CAMBIA.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-03.png)
 
-La **forma de onda** que veríamos sería exactamente la misma que la original, pero más pequeña. La frecuencia sería exactamente **f**, que es la de la fuente
+La **forma de onda** que veríamos sería exactamente la misma que la original, pero más pequeña. 
+
+La frecuencia sería exactamente **f**, que es la de la fuente.
 
 ### Cambio de medio
 
-¿Y qué ocurre cuando el **sonido** pasa de un **medio** a **otro**? ¿se modifica la frecuencia? 
+¿Y qué ocurre cuando el **sonido** pasa de un **medio** a **otro**? 
+
+¿Se modifica la frecuencia? 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-04.png)
 
-* La **frecuencia es un invariante**: el medio **NO** la cambia. Sólo depende de la **fuente**. Cualquier onda al pasar de un medio a otro **NO cambia** su frecuencia
+* La **frecuencia es un invariante**: el medio **NO** la cambia. 
+
+Sólo depende de la **fuente**. 
+
+Cualquier onda al pasar de un medio a otro **NO cambia** su frecuencia.
 
 Por tanto, al pasar por los diferentes medios, **cambiará su velocidad** de propagación, y su **atenuación**, pero al final, en el medio 3, mediremos exactamente **el mismo tono original**, con la **misma frecuencia f**, pero más atenuado
 
