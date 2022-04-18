@@ -79,7 +79,7 @@ Sólo depende de la **fuente**.
 
 Cualquier onda al pasar de un medio a otro **NO cambia** su frecuencia.
 
-Por tanto, al pasar por los diferentes medios, **cambiará su velocidad** de propagación, y su **atenuación**, pero al final, en el medio 3, mediremos exactamente **el mismo tono original**, con la **misma frecuencia f**, pero más atenuado
+Por tanto, al pasar por los diferentes medios, **cambiará su velocidad** de propagación, y su **atenuación**, pero al final, en el medio 3, mediremos exactamente **el mismo tono original**, con la **misma frecuencia f**, pero más atenuado.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-05.png)
 
@@ -87,55 +87,109 @@ Por ello, dado un tono puro de frecuencia f, su forma **no cambia nunca**, aunqu
 
 ### Distorsión
 
-Seguimos con el ejemplo de la **señal acústica** producida al **hablar**. Cuando lo hacemos, no emitimos tonos puros, sino señales con **formas más complejas**. ¿Y qué ocurre en estos casos? ¿La **forma de la onda** recibida en un punto más lejano es igual a la **forma original**, aunque atenuada?
+Seguimos con el ejemplo de la **señal acústica** producida al **hablar**. 
+
+Cuando lo hacemos, no emitimos tonos puros, sino señales con **formas más complejas**. 
+
+¿Y qué ocurre en estos casos? ¿La **forma de la onda** recibida en un punto más lejano es igual a la **forma original**, aunque atenuada?
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-06.png)
 
-Estas formas, en realidad, las podemos descomponer como **combinaciones lineales de tonos**. Sabemos que cada tono **mantiene su forma**, sólo sufre atenuación. Para calcular la forma final podeos basarnos en los **tonos indiviuales**, que conocemos sus propiedades y luego sumarlos para **recomponer la señal final**. La nueva forma obtenida, ¿es igual a la original pero atenuada?
+Estas formas, en realidad, las podemos descomponer como **combinaciones lineales de tonos**. 
+
+Sabemos que cada tono **mantiene su forma**, sólo sufre atenuación. 
+
+Para calcular la forma final podeos basarnos en los **tonos individuales**, de los que conocemos sus propiedades y luego sumarlos para **recomponer la señal final**. 
+
+La nueva forma obtenida, ¿es igual a la original pero atenuada?
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-07.png)
 
-Desafortunadamente la respuest es **NO**. Aunque existe un caso en el que sí que se cumple: **¿Cómo conseguimos que la forma de la onda original se mantenga?** Esto ocurre si los **tonos** que componen la onda sufren **la misma atenucación** al propargarse
+Desafortunadamente la respuest es **NO**. 
 
-Cuando la **forma de la onda cambia**, decimos que hay **distorsión**. Y se produce porque las **atenuaciones son diferentes** para las frecuencias que componen la forma original. Unas frecuencias **se atenúan más** que otras, para la misma distancia
+Aunque existe un caso en el que sí que se cumple: **¿Cómo conseguimos que la forma de la onda original se mantenga?** 
+
+Esto ocurre si los **tonos** que componen la onda sufren **la misma atenuación** al propagarse.
+
+Cuando la **forma de la onda cambia**, decimos que hay **distorsión**. 
+
+Y se produce porque las **atenuaciones son diferentes** para las frecuencias que componen la forma original. 
+
+Unas frecuencias **se atenúan más** que otras, para la misma distancia.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-08.png)
 
-Fijaros en un efecto muy importante de esto. Si la **forma de onda transporta información**, nos interesa que esta forma no cambie. O lo que es lo mismo, **si la forma cambia**, **perdemos información**
+Fijaros en un efecto muy importante de esto. 
+
+Si la **forma de onda transporta información**, nos interesa que esta forma no cambie. 
+
+O lo que es lo mismo, **si la forma cambia**, **perdemos información**
 
 ## Audio electrónico
 
-¿Cómo podemos llevar una señal de **audio físico** a un sitio lejano? ¿Cómo llevamos ese movimiento de las moléculas de aire a otro sitio? Una solución podría ser poner un **altavoz ENORME**, que transmita a las moléculas muchísima energía 😂😂😂 
+¿Cómo podemos llevar una señal de **audio físico** a un sitio lejano? 
+
+¿Cómo llevamos ese movimiento de las moléculas de aire a otro sitio? 
+
+Una solución podría ser poner un **altavoz ENORME**, que transmita a las moléculas muchísima energía 😂😂😂 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-09.png)
 
 No parece una opción muy seria
 
-La solución es crear una **señal análoga** a la físca, pero en otro medio. Una señal que tenga la **misma forma de onda**, pero que represente otra magnitud que no sea la presión. ¿Qué tal **voltaje**?
+La solución es crear una **señal análoga** a la física, pero en otro medio. 
 
-Eso es precisamente lo que hace un **micrófono**: Es un **transductor piezo-electrico**. Convierte la señal de presión a voltaje. Aparece un **voltaje** que tiene una **forma análoga** a la forma de onda de la señal de **presión** del sonido recibido
+Una señal que tenga la **misma forma de onda**, pero que represente otra magnitud que no sea la presión. 
+
+¿Qué tal **voltaje**?
+
+Eso es precisamente lo que hace un **micrófono**: Es un **transductor piezo-electrico**. Convierte la señal de presión a voltaje. 
+
+Aparece un **voltaje** que tiene una **forma análoga** a la forma de onda de la señal de **presión** del sonido recibido.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-10.png)
 
-Esta nueva señal que aparece en el cable, que es **análoga** a la señal de sonido, se denomina **señal analógica**. Y como es una señal que representa audio, se denomina **audio analógico**
+Esta nueva señal que aparece en el cable, que es **análoga** a la señal de sonido, se denomina **señal analógica**. 
+
+Y como es una señal que representa audio, se denomina **audio analógico**.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-11.png)
 
-La **señal acústica** se ha convertido en una **señal de voltaje**. Al colocar una **carga** y cerrar el circuito, se convierte la señal de voltaje en una **señal de corriente**. Lo que se consigue es que ... **¡¡Los electrones vibren de manera análoga a como lo hacen las moléculas del aire!!** ¡Hemos transmitido la vibración de las moléculas a los electrones! ¡¡Hemos copiado la señal acústica en señal eléctrica!!
+La **señal acústica** se ha convertido en una **señal de voltaje**. 
+
+Al colocar una **carga** y cerrar el circuito, se convierte la señal de voltaje en una **señal de corriente**. 
+
+Lo que se consigue es que ... **¡¡Los electrones vibren de manera análoga a como lo hacen las moléculas del aire!!** ¡Hemos transmitido la vibración de las moléculas a los electrones! ¡¡Hemos copiado la señal acústica en señal eléctrica!!
 
 ## Electrónica analógica
 
-¿Sabes en qué consiste la **electrónica**? En lograr que los **electrones** hagan lo que nosotros queremos. Un **ingeniero electrónico** es en realidad ... **¡Un domador de electrones!**
+¿Sabes en qué consiste la **electrónica**? 
 
-Los **científicos** (físicos) descubren las "reglas" de cómo se comportan los electrones, y el **ingeniero** las usa para **domar los electrones**, y lograr que se mueven de la forma que el ingeniero nececita
+En lograr que los **electrones** hagan lo que nosotros queremos. 
 
-Como ejemplo para ilustrar estas ideas vamos a usar un **circuito** muy sencillo: **encender** un **diodo LED**. Si conectamos un LED directamente a una fuente de alimentación (a una pila), se cierra el circuito y empieza a circular una **cantidad ENORME** de corriente. Tanta que al cabo de pocos segundos el LED se destruye
+Un **ingeniero electrónico** es en realidad ... **¡Un domador de electrones!**.
+
+Los **científicos** (físicos) descubren las "reglas" de cómo se comportan los electrones, y el **ingeniero** las usa para **domar los electrones**, y lograr que se mueven de la forma que el ingeniero necesita.
+
+Como ejemplo para ilustrar estas ideas vamos a usar un **circuito** muy sencillo: **encender** un **diodo LED**. 
+
+Si conectamos un LED directamente a una fuente de alimentación (a una pila), se cierra el circuito y empieza a circular una **cantidad ENORME** de corriente. 
+
+Tanta que al cabo de pocos segundos el LED se destruye.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-12.png)
 
-¿Cómo lograr que el LED se encienda sin que se rompa? Hay que **domar los electrones**, para hacer que circulen menos. Esto lo logramos colocando una **resistencia en serie**. Este proceso de regular la corriente se denomina **polarizar** un LED
+¿Cómo lograr que el LED se encienda sin que se rompa? Hay que **domar los electrones**, para hacer que circulen menos. 
 
-En este caso, la misión del **ingeniero domador** es encontrar el **valor óptimo** de la **resistencia** que optimiza la solución. Si colocamos una resistencia pequeña, el LED luce más, pero también consume más. Si colocamos una resistencia mayor, el LED luce menos, y además consume menos
+Esto lo logramos colocando una **resistencia en serie**. 
+
+Este proceso de regular la corriente se denomina **polarizar** un LED.
+
+En este caso, la misión del **ingeniero domador** es encontrar el **valor óptimo** de la **resistencia** que optimiza la solución. 
+
+Si colocamos una resistencia pequeña, el LED luce más, pero también consume más. 
+
+Si colocamos una resistencia mayor, el LED luce menos, y además consume menos.
 
 Gracias a la **electrónica analógica** tenemos una capacidad enorme para **captar**, **manipular**, **almacenar**, **transportar** y **reconstruir** la señal de **Audio**. Ahora sí que podemos llevar el audio a lugares lejanos sin tener que usar un altavoz enorme 😂
 
