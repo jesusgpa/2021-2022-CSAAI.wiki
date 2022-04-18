@@ -23,7 +23,7 @@
 * [Bits: Niveles](#bits-niveles)
 * [Mundo digital](#mundo-digital)
 * [Descargas](#descargas)
-* [El rincón friki](#el-rinc%C3%B3n-friki)
+* [Curioso](#curioso)
 * [Autor](#autor)
 * [Créditos](#creditos)
 * [Licencia](#licencia)
@@ -191,7 +191,9 @@ Si colocamos una resistencia pequeña, el LED luce más, pero también consume m
 
 Si colocamos una resistencia mayor, el LED luce menos, y además consume menos.
 
-Gracias a la **electrónica analógica** tenemos una capacidad enorme para **captar**, **manipular**, **almacenar**, **transportar** y **reconstruir** la señal de **Audio**. Ahora sí que podemos llevar el audio a lugares lejanos sin tener que usar un altavoz enorme 😂
+Gracias a la **electrónica analógica** tenemos una capacidad enorme para **captar**, **manipular**, **almacenar**, **transportar** y **reconstruir** la señal de **Audio**. 
+
+Ahora sí que podemos llevar el audio a lugares lejanos sin tener que usar un altavoz enorme 😂
 
 Esta figura resume el **proceso de transmisión**
 
@@ -199,38 +201,64 @@ Esta figura resume el **proceso de transmisión**
 
 * **Captura**:
 
-Al **hablar** se genera la **señal acústica** (física) que tiene una **forma de onda** determinada. El **micrófono** la convierte a una señal de **electrónica analógica**, de manera que aparece una **señal eléctrica** "análoga" a la acústica: tiene su misma forma, pero ahora son los electrones los que **vibran** en vez de las moléculas. O dicho de otra forma, los electrones vibran de **manera análoga** a las moléculas del aire
+Al **hablar** se genera la **señal acústica** (física) que tiene una **forma de onda** determinada. 
+
+El **micrófono** la convierte a una señal de **electrónica analógica**, de manera que aparece una **señal eléctrica** "análoga" a la acústica: tiene su misma forma, pero ahora son los electrones los que **vibran** en vez de las moléculas. 
+
+O dicho de otra forma, los electrones vibran de **manera análoga** a las moléculas del aire.
 
 * **Manipulación**:
 
-La señal analógica se puede **modificar**. Por ejemplo para **amplificarla**. La salidas de los micrófonos es una señal electrónica muy pequeña. Hay que amplificarla para poder tratarse en los sistemas siguientes
+La señal analógica se puede **modificar**. 
+
+Por ejemplo para **amplificarla**. 
+
+La salidas de los micrófonos es una señal electrónica muy pequeña. 
+
+Hay que amplificarla para poder tratarse en los sistemas siguientes.
 
 * **Almacenamiento**:
 
-La señal analógica se puede **almacenar** en sisteas de **almacenamiento magnéticos**: Se convierte a una **señal magnética**, que es análoga a la eléctrica. Y también se puede **leer**: es el paso inverso. Convertir la señal magnética otra vez en señal eléctrica
+La señal analógica se puede **almacenar** en sistemas de **almacenamiento magnéticos**: Se convierte a una **señal magnética**, que es análoga a la eléctrica. 
+
+Y también se puede **leer**: es el paso inverso. 
+
+Convertir la señal magnética otra vez en señal eléctrica.
 
 * **Transmisión**:
 
-La señal analógica se **transmite** hacia un **lugar lejano**, usando un **medio de transmisión**, que pueden ser **ondas electromagnéticas** que se propagan por el vacío o señales eléctricas por un cable. Para hacer esto la señal analógica hay que modificarla y transformarla
+La señal analógica se **transmite** hacia un **lugar lejano**, usando un **medio de transmisión**, que pueden ser **ondas electromagnéticas** que se propagan por el vacío o señales eléctricas por un cable. 
+
+Para hacer esto la señal analógica hay que modificarla y transformarla.
 
 * **Recepción**:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-14.png)
 
-La señal se **recibe** en la otra parte del mundo, a través de un **receptor**. Lo que se obtiene es una señal igual a la enviada, aunque puede estar más atenuada o amplificada
+La señal se **recibe** en la otra parte del mundo, a través de un **receptor**. 
+
+Lo que se obtiene es una señal igual a la enviada, aunque puede estar más atenuada o amplificada.
 
 * **Reconstrucción**:
 
-Finalmente, la señal se convierte nuevamente a una **señal acústica** a través de un **altavoz**. Los electrones que vibran de forma análoga a las moléculas de aire siguiendo la forma de la onda original, pasan por un **electroimán** que genera un campo magnético que hace a su vez **vibrar una membrana** que **golpea** las **moleculas de aire**, transmitiéndoles el **patrón original de movimiento**, y por tanto nuestro oído humano escucha el mismo sonido (o al menos, algo muy parecido)
+Finalmente, la señal se convierte nuevamente a una **señal acústica** a través de un **altavoz**. 
+
+Los electrones que vibran de forma análoga a las moléculas de aire siguiendo la forma de la onda original, pasan por un **electroimán** que genera un campo magnético que hace a su vez **vibrar una membrana** que **golpea** las **moléculas de aire transmitiendoles el **patrón original de movimiento**, y por tanto nuestro oído humano escucha el mismo sonido (o al menos, algo muy parecido).
 
 ### Señales analógicas e información
 
-La **información** que contienen estas señales analógicas es el **patrón de movimiento** de las moléculas de aire que representa un sonido que nosotros entendemos: una palabra, una frase, etc... Es decir, que **la información está ligada a la forma de la onda**
+La **información** que contienen estas señales analógicas es el **patrón de movimiento** de las moléculas de aire que representa un sonido que nosotros entendemos: una palabra, una frase, etc... 
 
-¿Y qué ocurre si esta forma de la onda cambia? Pues que perdemos información o perdemos calidad. Una palabra dejaremos de entenderla si su forma de onda cambia mucho
+Es decir, que **la información está ligada a la forma de la onda**.
 
-Y estos **cambios** en la forma de la onda **son inevitables**. Los dos más importantes son:
-* **La distorsión**: las diferentes frecuencias de la señal sufren diferentes atenuaciones. Este efecto se va acumulando
+¿Y qué ocurre si esta forma de la onda cambia? Pues que perdemos información o perdemos calidad. 
+
+Una palabra dejaremos de entenderla si su forma de onda cambia mucho.
+
+Y estos **cambios** en la forma de la onda **son inevitables**. 
+
+Los dos más importantes son:
+* **La distorsión**: las diferentes frecuencias de la señal sufren diferentes atenuaciones. Este efecto se va acumulando.
 * **El ruido**: Los electrones no son entes estáticos, sino que vibran. Y esta vibración cambia con la temperatura. Los electrones que transportan la señal analógica vibran por esta señal, pero le suman su **propia vibración**: La señal analógica ya no es exactamente igual, sino que incorpora este ruido
 * **Amplificación del ruido**: El ruido se combina con la señal analógica y forma parte de ella. Ya no los podemos separar. Por tanto, al amplificarla, también se amplifica este ruido
 
@@ -238,25 +266,46 @@ La pregunta entonces es... **¿Existe una forma mejor de transportar y almacenar
 
 ## Niveles
 
-Antes de abordar el Audio digital, vamos a hacer un viaje por los diferentes **niveles** de la tecnología actual: **Del átomo al software**
+Antes de abordar el Audio digital, vamos a hacer un viaje por los diferentes **niveles** de la tecnología actual: **Del átomo al software**.
 
-En **ciencia** y en **ingeniería** dividimos el conocimiento por **niveles**. El modelo es como el que ya conocéis de las **capas de red**. En cada capa se introduce una **abstracción**, y permite abordar nuevos problemas sin tener que conocer los detalles de los **niveles inferiores**
+En **ciencia** y en **ingeniería** dividimos el conocimiento por **niveles**. 
+
+El modelo es como el que ya conocéis de las **capas de red**. 
+
+En cada capa se introduce una **abstracción**, y permite abordar nuevos problemas sin tener que conocer los detalles de los **niveles inferiores**.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/niveles-01.png)
 
 ### Nivel 1: Átomo de silicio
 
-Empezaremos nuestra torre desde el **nivel del átomo**. Habría más niveles por debajo: partículas subatómicas, mecánica cuántica..., pero fijaremos el del átomo como punto de partida. La **física** y la **química** son las rama de la ciencia que se estudian este nivel. En el caso de la electrónica, el átomo que más nos interesa es el de [Silicio](https://es.wikipedia.org/wiki/Silicio) (Si) que es la base de todo
+Empezaremos nuestra torre desde el **nivel del átomo**. 
+
+Habría más niveles por debajo: partículas subatómicas, mecánica cuántica..., pero fijaremos el del átomo como punto de partida. 
+
+La **física** y la **química** son las rama de la ciencia que se estudian este nivel. 
+
+En el caso de la electrónica, el átomo que más nos interesa es el de [Silicio](https://es.wikipedia.org/wiki/Silicio) (Si) que es la base de todo.
 
 El **Átomo de silicio** está representado en esta figura:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S8/Images/Atomo-silicio.svg)
 
-**¡OJO! ¡Es una representación para entender sus propiedades, pero Físicamente el átomo no es exactamente así!** Las diferencias son: 1) El núcleo es muchísimo más pequeño en comparación con los orbitales. 2) Los orbilates no están tan bien definidos. En realidad los electrones están "por todos lados", pero con mayor probabilidad se encuentran en las zonas verdes. En la realidad todo es mucho más difuso
+**¡OJO! ¡Es una representación para entender sus propiedades, pero Físicamente el átomo no es exactamente así!** 
 
-El núcleo tiene 14 protones y 14 neutrones (lo que le da un peso atómico de 28). En el nivel exterior tiene 4 orbitales P, cada uno con 1 electrón, lo que le permite formar [enlaces covalentes](https://es.wikipedia.org/wiki/Enlace_covalente) con otros átomos. Los orbitales forman un **tetraedro**, en el que el núcleo está en el centro y cada orbital apuna hacia uno de los 4 vértices de este tetraedro
+Las diferencias son: 
 
-* **Aplicación práctica**: Esta representación del átomo de Silicio está modelada con el programa FreeCAD. Descarga su [modelo 3D](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S8/Images/si-atom.fcstd) y ábrelo con FreeCAD para entender mejor su estructura 
+1) El núcleo es muchísimo más pequeño en comparación con los orbitales. 
+2) Los orbitales no están tan bien definidos. En realidad los electrones están "por todos lados", pero con mayor probabilidad se encuentran en las zonas verdes. En la realidad todo es mucho más difuso
+
+El núcleo tiene 14 protones y 14 neutrones (lo que le da un peso atómico de 28). 
+
+En el nivel exterior tiene 4 orbitales P, cada uno con 1 electrón, lo que le permite formar [enlaces covalentes](https://es.wikipedia.org/wiki/Enlace_covalente) con otros átomos. 
+
+Los orbitales forman un **tetraedro**, en el que el núcleo está en el centro y cada orbital apunta hacia uno de los 4 vértices de este tetraedro.
+
+* **Aplicación práctica**: Esta representación del átomo de Silicio está modelada con el programa FreeCAD. 
+
+Descarga su [modelo 3D](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S8/Images/si-atom.fcstd) y ábrelo con FreeCAD para entender mejor su estructura.
 
 -------
 
@@ -286,7 +335,7 @@ El núcleo tiene 14 protones y 14 neutrones (lo que le da un peso atómico de 28
 
 ## Electrónica digital
 
-* Ctos electrónicos especializados en el tratamiento de números. Manipulación, almacenamiento y transporte de números
+* Circuitos electrónicos especializados en el tratamiento de números. Manipulación, almacenamiento y transporte de números.
 * Diseñador: Lograr que los números hagan lo que nosotros queremos
 * Actualmente: Números en binario
 * Tecnología actual: Bit 0: 0v, Bit 1: 5v, 3.3v, 1.8v
@@ -305,7 +354,7 @@ El núcleo tiene 14 protones y 14 neutrones (lo que le da un peso atómico de 28
 
 ### Mundo digital
 
-* Vivimos en una socidad digital. ¿Qué significa? ¡Que todo son números!
+* Vivimos en una sociedad digital. ¿Qué significa? ¡Que todo son números!
 * ¡Todo lo que nos llega son números!
 * Internet: Red digital. Especializada en el transporte de números. ¡Cualquier señal se puede convertir a número! 
 
@@ -317,10 +366,10 @@ El núcleo tiene 14 protones y 14 neutrones (lo que le da un peso atómico de 28
 
 
 
-# El rincón Friki
+# Curioso
 
 Nuevo componente para controlar circuitos digitales: un switch
 
-Este panel no necesita conexión harware, es para probar
+Este panel no necesita conexión hardware, es para probar
 
 * [Panel con LED y Switch](https://fpgawars.github.io/LOVE-FPGA/Web-components/Switch/switch.html)
