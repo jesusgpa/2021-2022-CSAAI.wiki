@@ -12,7 +12,7 @@
 * [S5: Javascript II](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-5-Javascript-II)
 * [S6: Animaciones 2D](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-6-Animaciones)
 * [S7: HTML (Parte-2)](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-7-HTML-Parte-2)
-* S8: Codif. Multimedia I
+* [S8: Codif. Multimedia I](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-8-Codificacion-Multimedia-I)
 * S9: Codif. Multimedia (II)
 * S10: Com. Multimedia I
 * S11: Comunicac. Multimedia (II)
