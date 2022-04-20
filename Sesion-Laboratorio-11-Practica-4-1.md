@@ -30,48 +30,86 @@
 
 ## Introducción
 
-En esta práctica aprenderemos los **fundamentos** para **manipular imágenes** en las **aplicaciones WEB**. Implementaremos **filtros** muy sencillos, como ejemplo de cómo se implementan las manipulaciones. Se da por supuesto que el estudiante ya conoce la teoría sobre los filtros digitales de imágenes, y no es el objetivo de esta asignatura explicarlos, pero sí enseñar cómo implementarlos
+En esta práctica aprenderemos los **fundamentos** para **manipular imágenes** en las **aplicaciones WEB**. 
 
-Ya sabemos cómo hacer dibujos en el **canvas**. Ahora practicaremos leyendo el canvas como una imagen y aplicando filtros
+Implementaremos **filtros** muy sencillos, como ejemplo de cómo se implementan las manipulaciones. 
+
+Se da por supuesto que el estudiante ya conoce la teoría sobre los filtros digitales de imágenes, y no es el objetivo de esta asignatura explicarlos, pero sí enseñar cómo implementarlos
+
+Ya sabemos cómo hacer dibujos en el **canvas**. 
+
+Ahora practicaremos leyendo el canvas como una imagen y aplicando filtros.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Images/intro-01.png)
 
-Esta es la práctica que realizó [Ana Poveda García](https://github.com/anapgh) en el curso 2019-2020. La puedes [probar desde este enlace](https://anapgh.github.io/2019-2020-CSAAI-Practicas/P5/filtro.html)
+Esta es la práctica que realizó [Ana Poveda García](https://github.com/anapgh) en el curso 2019-2020. 
+
+La puedes [probar desde este enlace](https://anapgh.github.io/2019-2020-CSAAI-Practicas/P5/filtro.html)
 
 ## Enunciado de la Práctica 4 (ESPECIFICACIONES)
 
-Diseñar una aplicación en javascript en el navegador que muestra **una imagen**, la original. A esta imagen se le aplicará un filtro, que se seleccionará entre **dos filtros** disponibles y se generará una **segunda imagen** con el resultado.  
+Diseñar una aplicación en javascript en el navegador que muestra **una imagen**, la original. 
+
+A esta imagen se le aplicará un filtro, que se seleccionará entre **dos filtros** disponibles y se generará una **segunda imagen** con el resultado.  
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/intro-01.png)
 
-Los filtros se seleccionarán mediante dos botones. Uno transformará la imagen a escala de grises. El otro es un **filtro de color**, por umbrales. Dispondrá de **3 barras deslizantes** para seleccionar los umbrales de cada color: rojo, verde, azul. Un umbral de 0 hace que ese color en concreto desaparezca. Si el filtro seleccionado actualmente es el de grises, los deslizadores no tendrán ningún efecto. Sólo funcionarán cuando esté activado el filtro de color
+Los filtros se seleccionarán mediante dos botones. 
 
-Tanto el filtro de grises como el de color se aplican a la imagen original (y no a la imagen resultado de otro filtro) 
+Uno transformará la imagen a escala de grises. 
 
-Deberás incluir en el fichero **README.md** de la práctica 4 un **manual de usuario básico** explicando el funcionamiento de tu aplicación. Deberás **indicar explícitamente** las **mejoras** que has introducido
+El otro es un **filtro de color**, por umbrales. 
 
-La aplicación deberá está accesible desde la URL: **https://TU-USUARIO-GITHUB.github.io/2020-2021-CSAAI-Practicas/P4/** 
+Dispondrá de **3 barras deslizantes** para seleccionar los umbrales de cada color: rojo, verde, azul. 
+
+Un umbral de 0 hace que ese color en concreto desaparezca. 
+
+Si el filtro seleccionado actualmente es el de grises, los deslizadores no tendrán ningún efecto. 
+
+Sólo funcionarán cuando esté activado el filtro de color.
+
+Tanto el filtro de grises como el de color se aplican a la imagen original (y no a la imagen resultado de otro filtro). 
+
+Deberás incluir en el fichero **README.md** de la práctica 4 un **manual de usuario básico** explicando el funcionamiento de tu aplicación. 
+
+Deberás **indicar explícitamente** las **mejoras** que has introducido.
+
+La aplicación deberá estar accesible desde la URL: **https://TU-USUARIO-GITHUB.github.io/2020-2021-CSAAI-Practicas/P4/** 
 
 ### Mejoras
 
-Una vez que cumplas las especificaciones, se deja a tu **creatividad** la inclusión de mejoras adicionales en la práctica. Da **rienda suelta a tu imaginación** e implementa las que quieras
+Una vez que cumplas las especificaciones, se deja a tu **creatividad** la inclusión de mejoras adicionales en la práctica. 
+
+Da **rienda suelta a tu imaginación** e implementa las que quieras.
 
 Estas son **algunas propuestas**:
 
 * Aplicación de los filtros a **diferentes imágenes**. Tener en una parte dos o más imágenes iniciales. El filtro se aplicará a la imagen que esté seleccionada (y sólo a ella)
-* Filtro adicional: **Imagen especular**. Dar la vuelta a la imagen, horizontalmente
-* Filtro adicional: **Imagen boca abajo**
-* Filtro adicional: Añadir **ruido**. Sumar o restar valores pequeños generados aleatoriamente para cada uno de los píxeles. De esta forma, cada pixel varía aleatoriamente (y ligeramente) sus valores
+* Filtro adicional: **Imagen especular**. Dar la vuelta a la imagen, horizontalmente.
+* Filtro adicional: **Imagen boca abajo**.
+* Filtro adicional: Añadir **ruido**. Sumar o restar valores pequeños generados aleatoriamente para cada uno de los píxeles. De esta forma, cada pixel varía aleatoriamente (y ligeramente) sus valores.
 
 ## Manipulación de imágenes y seguridad
 
-Para **manipular imágenes** desde nuestros programas javascript utilizaremos el **Canvas**. Mediante la función **getImageData()** obtendremos los datos en crudo de la imagen y podremos leerla y modificarla. Este método, sin embargo, puede ser usado para provocar ataques [XSS](https://es.wikipedia.org/wiki/Cross-site_scripting). Por ello, este método está **protegido** y genera **excepciones de seguridad** cuando se usa con imágenes no autorizadas. Este es el típico **mensaje de ERROR** que se obtieneen la **consola del navegador**:
+Para **manipular imágenes** desde nuestros programas javascript utilizaremos el **Canvas**. 
+
+Mediante la función **getImageData()** obtendremos los datos en crudo de la imagen y así podremos leer y modificar la imagen. 
+
+Este método, sin embargo, puede ser usado para provocar ataques [XSS](https://es.wikipedia.org/wiki/Cross-site_scripting). 
+
+Por ello, este método está **protegido** y genera **excepciones de seguridad** cuando se usa con imágenes no autorizadas. 
+
+Este es el típico **mensaje de ERROR** que se obtiene en la **consola del navegador**:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/intro-02.png)
 
-A efectos prácticas, esto significa que **No podemos** ejecutar el **código javascritpt** que use **getImageData()** directametne desde el navegador (bien directametne desde el Atom, con el previsualizador, o abriendo directamente el html con el protocolo file://), como hemos hecho hasta ahora, sino que las imágenes a usar **sólo pueden estar en el mismo servidor** en el que se encuentra la web
+A efectos prácticas, esto significa que **No podemos** ejecutar el **código javascritpt** que use **getImageData()** directamente desde el navegador (bien directamente desde el Atom, con el previsualizador, o abriendo directamente el html con el protocolo file://), como hemos hecho hasta ahora, sino que las imágenes a usar **sólo pueden estar en el mismo servidor** en el que se encuentra la web.
 
-La solución para **trabajar en local** es **lanzar nuestro propio servidor web** desde la carpeta donde tenemos nuestros **ficheros html**  y **js** de nuestra práctica. Esto lo podemos hacer fácilmente usando el **servidor** que viene integrado con en uno de los **módulos de python**. Así, hay que abrir un **terminal** y ejecutar:
+La solución para **trabajar en local** es **lanzar nuestro propio servidor web** desde la carpeta donde tenemos nuestros **ficheros html**  y **js** de nuestra práctica. 
+
+Esto lo podemos hacer fácilmente usando el **servidor** que viene integrado con en uno de los **módulos de python**. 
+
+Así, hay que abrir un **terminal** y ejecutar:
 
 ```
 python3 -m http.server
@@ -79,7 +117,11 @@ python3 -m http.server
 
 (o llamando `python` en vez de `python3`, según la versión que tengas instalada)
 
-Esto es válido para **cualquier sistema operativo** (Linux, Max, Windows), pero es necesario tener **python instalado**. Al ejecutar este comando se lanza el servidor. Para ver en el navegador nuestra práctica hay que acceder a esta URL: `http://0.0.0.0:8000/`
+Esto es válido para **cualquier sistema operativo** (Linux, Max, Windows), pero es necesario tener **python instalado**. 
+
+Al ejecutar este comando se lanza el servidor. 
+
+Para ver en el navegador nuestra práctica hay que acceder a esta URL: `http://0.0.0.0:8000/`
 
 ### Nota sobre Windows
 
@@ -93,7 +135,9 @@ y la URL será esta:  http://127.0.0.1:8000
 
 ## Ejemplo 1: Copiando una imagen al canvas
 
-Manipularemos la imagen que esté situada sobre el canvas. Por ello, el primer paso es colocar nuestra **imagen origen** en el **canvas**. Esto lo hacemos invocando al método `drawImage` del contexto 2D del canvas
+Manipularemos la imagen que esté situada sobre el canvas. 
+
+Por ello, el primer paso es colocar nuestra **imagen origen** en el **canvas**. Esto lo hacemos invocando al método `drawImage` del contexto 2D del canvas
 
 Utilizaremos como imagen el **logo de la URJC**, pero puedes usar la que tú quieras: [logoURJC.png](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Ejemplos/logoURJC.png)
 
