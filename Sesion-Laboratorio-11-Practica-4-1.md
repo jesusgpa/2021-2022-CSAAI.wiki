@@ -1,7 +1,7 @@
 # Sesión Laboratorio 11: Práctica 4-1
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves, 6 de Mayo de 2021
+* **Fecha**: Jueves, 21 de Abril de 2022
 * **Objetivos de la sesión**:
   * Presentar la práctica 4
   * Aprender a acceder a los píxeles de las imágenes
@@ -128,7 +128,7 @@ Para ver en el navegador nuestra práctica hay que acceder a esta URL: `http://0
 Si el puerto 8000 está en uso verás un error en la consola, prueba con el siguiente:
 
 ```
-python3 -m http.server 80001
+python3 -m http.server 8001
 ```
 
 Y accede al servidor con la URL: `http://0.0.0.0:8001/`
@@ -239,7 +239,9 @@ Abrimos **la consola del desarrollador** para ver lo que está ocurriendo.
 
 En la parte superiores está la **imagen original**. 
 
-Y en la parte inferior está la **imagen copiada** en el **canvas**. Esta será la que manipularemos.
+Y en la parte inferior está la **imagen copiada** en el **canvas**. 
+
+Esta será la que manipularemos.
 
 También nos fijaremos en el **orden** en el que aparecen las **trazas** en la **consola**. 
 
@@ -315,7 +317,7 @@ const img = document.getElementById('imagesrc')
 const ctx = canvas.getContext('2d');
 
 //-- Función de retrollamada de imagen cargada
-//-- La imagen no se carga instantaneamente, sino que
+//-- La imagen no se carga al instante, sino que
 //-- lleva un tiempo. Sólo podemos acceder a ella una vez
 //-- que esté totalmente cargada
 img.onload = function () {
@@ -361,9 +363,21 @@ Efectivamente, el tamaño del array data **coincide** con los cálculos hechos: 
 
 ## Ejemplo 3: Pintando un pixel rojo
 
-Llega el momento de manipular la imagen: cambiaremos un **pixel al color rojo**. Para ello tenemos que elegir un pixel de una posición, por ejemplo el **(200, 50)** y cambiar sus canales. Pondremos el **canal rojo a tope** (255) y los **canales verde** y **azul** a **0**. El de la transparencia lo dejaremos como esté
+Llega el momento de manipular la imagen: cambiaremos un **pixel al color rojo**. 
 
-Primero calculamos la posición del pixel en el array. Es el pixel de la posición (200, 50): Hay 50 líneas de una anchura igual a canvas.width. En total 50*canvas.width píxeles. A esto le sumamos los 200 pixeles de la posición horizontal:
+Para ello tenemos que elegir un pixel de una posición, por ejemplo el **(200, 50)** y cambiar sus canales. 
+
+Pondremos el **canal rojo a tope** (255) y los **canales verde** y **azul** a **0**. 
+
+El de la transparencia lo dejaremos como esté.
+
+Primero calculamos la posición del pixel en el array. 
+
+Es el pixel de la posición (200, 50): Hay 50 líneas de una anchura igual a canvas.width. 
+
+En total 50*canvas.width píxeles. 
+
+A esto le sumamos los 200 pixeles de la posición horizontal:
 
 ```js
 let i = 200 + 50*canvas.width;
@@ -377,7 +391,9 @@ data[i*4 + 1] = 0; //-- Canal verde
 data[i*4 + 2] = 0; //-- Canal azul
 ```
 
-Por último **actualizamos la imagen del canvas** con los nuevos datos. Esto lo hacemos ejecutando el método **putImageData()**
+Por último **actualizamos la imagen del canvas** con los nuevos datos. 
+
+Esto lo hacemos ejecutando el método **putImageData()**
 
 ```js
 ctx.putImageData(imgData, 0, 0);
@@ -407,7 +423,7 @@ img.onload = function () {
   canvas.height = img.height;
 
   //-- Situar la imagen original en el canvas
-  //-- No se han hecho manipulaciones todavia
+  //-- No se han hecho manipulaciones todavía
   ctx.drawImage(img, 0,0);
 
   //-- Obtener la imagen del canvas en pixeles
@@ -430,7 +446,7 @@ img.onload = function () {
 
   //-- Colocar un pixel rojo en (200,50)
 
-  //-- Obtener el numero de pixel a partir de su posicion
+  //-- Obtener el numero de pixel a partir de su posición
   let i = 200 + 50*canvas.width;
 
   //-- Pixel rojo: canal rojo a tope. Resto de colores a 0
@@ -445,7 +461,9 @@ img.onload = function () {
 
 console.log("Fin...");
 ```
-Al ejecutarlo en el navegador veremos un **pixel rojo** en la zona  blanca. Es **un pixel muy pequeño**, hay que fijarse bien para verlo:
+Al ejecutarlo en el navegador veremos un **pixel rojo** en la zona  blanca. 
+
+Es **un pixel muy pequeño**, hay que fijarse bien para verlo:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Images/filtro-04.png)
 
@@ -453,7 +471,13 @@ Al ejecutarlo en el navegador veremos un **pixel rojo** en la zona  blanca. Es *
 
 ### Ejemplo 4: Eliminar el canal rojo de toda la imagen
 
-Haremos nuestro **primer filtro**. Uno que **elimine toda la componente roja** de la imagen original. Para ello sólo hay que **recorrer** todos los píxeles del array poniendo a cero el rojo y dejando el resto igual. Sabemos que esta componente está en las posiciones 0, 4, 8... i * 4  así que sólo hay que usar un **bucle for** que recorra estos valores y lo tendremos listo
+Haremos nuestro **primer filtro**. 
+
+Uno que **elimine toda la componente roja** de la imagen original. 
+
+Para ello sólo hay que **recorrer** todos los píxeles del array poniendo a cero el rojo y dejando el resto igual. 
+
+Sabemos que esta componente está en las posiciones 0, 4, 8... i * 4  así que sólo hay que usar un **bucle for** que recorra estos valores y lo tendremos listo.
 
 ```js
 for (let i = 0; i < data.length; i+=4) {
@@ -474,7 +498,7 @@ const img = document.getElementById('imagesrc')
 const ctx = canvas.getContext('2d');
 
 //-- Función de retrollamada de imagen cargada
-//-- La imagen no se carga instantaneamente, sino que
+//-- La imagen no se carga al instante, sino que
 //-- lleva un tiempo. Sólo podemos acceder a ella una vez
 //-- que esté totalmente cargada
 img.onload = function () {
@@ -485,7 +509,7 @@ img.onload = function () {
   canvas.height = img.height;
 
   //-- Situar la imagen original en el canvas
-  //-- No se han hecho manipulaciones todavia
+  //-- No se han hecho manipulaciones todavía
   ctx.drawImage(img, 0,0);
 
   //-- Obtener la imagen del canvas en pixeles
@@ -513,15 +537,29 @@ Al ejecutarlo en el **navegador** obtenemos esto:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Images/filtro-05.png)
 
-Observamos que la **corona** encima de la U se ha transformado en **negro**. El **fondo**, que era blanco, ahora es **azul claro**: sólo tiene componentes verde y azul. Lo que era negro lo sigue siendo (el negro no tiene componente roja)
+Observamos que la **corona** encima de la U se ha transformado en **negro**. 
+
+El **fondo**, que era blanco, ahora es **azul claro**: sólo tiene componentes verde y azul. 
+
+Lo que era negro lo sigue siendo (el negro no tiene componente roja).
 
 ### Ejemplo 5: Umbral de color rojo
 
-Haremos un **filtro** usando el **deslizador** para variar el **umbral de color rojo**. Los deslizadores los vimos en [la Sesión 7 de Teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S7:-HTML-(parte-2)#deslizadores)
+Haremos un **filtro** usando el **deslizador** para variar el **umbral de color rojo**. 
 
-Todos aquellos píxeles cuyo nivel de rojo esté por **encima del umbral**, se limitarán al valor de este umbral. O dicho de otra manera, el umbral determina el **nivel máximo de rojo** permitido 
+Los deslizadores los vimos en [la Sesión 7 de Teoría](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-7-HTML-Parte-2#deslizadores)
 
-Este es el nuevo **fichero HTML**. Estamos utilizando [esta imagen](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/FPGA.jpg) y debajo de ella se sitúa el deslizador. La **imagen original** está **oculta**. Sólo se muestra la final
+Todos aquellos píxeles cuyo nivel de rojo esté por **encima del umbral**, se limitarán al valor de este umbral. 
+
+O dicho de otra manera, el umbral determina el **nivel máximo de rojo** permitido.
+
+Este es el nuevo **fichero HTML**. 
+
+Estamos utilizando [esta imagen](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/FPGA.jpg) y debajo de ella se sitúa el deslizador. 
+
+La **imagen original** está **oculta**. 
+
+Sólo se muestra la final.
 
 * **Fichero**: Ej-05.html
 
@@ -596,20 +634,20 @@ img.onload = function () {
   canvas.height = img.height;
 
   //-- Situar la imagen original en el canvas
-  //-- No se han hecho manipulaciones todavia
+  //-- No se han hecho manipulaciones todavía
   ctx.drawImage(img, 0,0);
 
   console.log("Imagen lista...");
 };
 
 
-//-- Funcion de retrollamada del deslizador
+//-- Función de retrollamada del deslizador
 deslizador.oninput = () => {
   //-- Mostrar el nuevo valor del deslizador
   range_value.innerHTML = deslizador.value;
 
   //-- Situar la imagen original en el canvas
-  //-- No se han hecho manipulaciones todavia
+  //-- No se han hecho manipulaciones todavía
   ctx.drawImage(img, 0,0);
 
   //-- Obtener la imagen del canvas en pixeles
@@ -618,7 +656,7 @@ deslizador.oninput = () => {
   //-- Obtener el array con todos los píxeles
   let data = imgData.data
 
-  //-- Obtener el umbral de rojo del desliador
+  //-- Obtener el umbral de rojo del deslizador
   umbral = deslizador.value
 
   //-- Filtrar la imagen según el nuevo umbral
@@ -674,16 +712,18 @@ Implementa ahora el filtro de grises
 
 ### Ejercicio 5
 
-Con esto ya tendrás una versión mínima de la aplicación de filtrado. Da los últimos retoqueñas añadiendo estilo y dejando la interfaz un poco más bonita, y añadiendo mejoras opcionalmente
+Con esto ya tendrás una versión mínima de la aplicación de filtrado. Da los últimos retoques añadiendo estilo y dejando la interfaz un poco más bonita, y añadiendo mejoras opcionalmente
 
 ## Resumen de tareas a realizar
 
 - [ ] Implementa los ejemplos 1 - 5 de esta sesión y guárdalos en la carpeta P4/L11
 - [ ] Haz el ejercicio 2: Filtro de umbral de colores
 - [ ] Haz el ejercicio 3: Selección del filtro activo
-- [ ] Haz el ejericico 4: Implementación del filtro de grises
+- [ ] Haz el ejercicio 4: Implementación del filtro de grises
 - [ ] Haz el ejercicio 5: Termina la práctica e implementa mejoras opcionalmente
 
 ## Conclusiones
 
-Al terminar esta práctica ya sabrás cómo **procesar imágenes desde Javascrip**. Y ya podrás poner en práctica los conocimientos adquiridos en otras asignaturas sobre filtrado de imágenes
+Al terminar esta práctica ya sabrás cómo **procesar imágenes desde Javascrip**. 
+
+Y ya podrás poner en práctica los conocimientos adquiridos en otras asignaturas sobre filtrado de imágenes.
