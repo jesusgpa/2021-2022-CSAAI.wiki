@@ -34,7 +34,7 @@ En esta práctica aprenderemos los **fundamentos** para **manipular imágenes** 
 
 Implementaremos **filtros** muy sencillos, como ejemplo de cómo se implementan las manipulaciones. 
 
-Se da por supuesto que el estudiante ya conoce la teoría sobre los filtros digitales de imágenes, y no es el objetivo de esta asignatura explicarlos, pero sí enseñar cómo implementarlos
+Se da por supuesto que el estudiante ya conoce la teoría sobre los filtros digitales de imágenes, y no es el objetivo de esta asignatura explicarlos, pero sí enseñar cómo implementarlos.
 
 Ya sabemos cómo hacer dibujos en el **canvas**. 
 
@@ -74,7 +74,7 @@ Deberás incluir en el fichero **README.md** de la práctica 4 un **manual de us
 
 Deberás **indicar explícitamente** las **mejoras** que has introducido.
 
-La aplicación deberá estar accesible desde la URL: **https://TU-USUARIO-GITHUB.github.io/2020-2021-CSAAI-Practicas/P4/** 
+La aplicación deberá estar accesible desde la URL: **https://TU-USUARIO-GITHUB.github.io/2020-2021-CSAAI-Practicas/P4/**.
 
 ### Mejoras
 
@@ -123,6 +123,17 @@ Al ejecutar este comando se lanza el servidor.
 
 Para ver en el navegador nuestra práctica hay que acceder a esta URL: `http://0.0.0.0:8000/`
 
+### Puerto ocupado por otro servidor
+
+Si el puerto 8000 está en uso verás un error en la consola, prueba con el siguiente:
+
+```
+python3 -m http.server 80001
+```
+
+Y accede al servidor con la URL: `http://0.0.0.0:8001/`
+
+
 ### Nota sobre Windows
 
 Si lo estás probando en una **máquina windows**, usa este comando para **lanzar el servidor**:
@@ -137,7 +148,9 @@ y la URL será esta:  http://127.0.0.1:8000
 
 Manipularemos la imagen que esté situada sobre el canvas. 
 
-Por ello, el primer paso es colocar nuestra **imagen origen** en el **canvas**. Esto lo hacemos invocando al método `drawImage` del contexto 2D del canvas
+Por ello, el primer paso es colocar nuestra **imagen origen** en el **canvas**. 
+
+Esto lo hacemos invocando al método `drawImage` del contexto 2D del canvas.
 
 Utilizaremos como imagen el **logo de la URJC**, pero puedes usar la que tú quieras: [logoURJC.png](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Ejemplos/logoURJC.png)
 
@@ -169,7 +182,7 @@ Utilizaremos como imagen el **logo de la URJC**, pero puedes usar la que tú qui
 </html>
 ```
 
-En la **hoja de estilo** simplemente se cambia el **fondo a gris** para que las imágenes, que tienen fondo blanco, resalten más
+En la **hoja de estilo** simplemente se cambia el **fondo a gris** para que las imágenes, que tienen fondo blanco, resalten más.
 
 * **Fichero CSS**: style.css
 
@@ -179,7 +192,7 @@ body {
 }
 ```
 
-El código **javascript** establece el **tamaño** del canvas para que sea igual al de la imagen original e inserta la imagen en él
+El código **javascript** establece el **tamaño** del canvas para que sea igual al de la imagen original e inserta la imagen en él.
 
 * **Fichero**: Ej-01.js
 
@@ -192,7 +205,7 @@ const img = document.getElementById('imagesrc')
 const ctx = canvas.getContext('2d');
 
 //-- Función de retrollamada de imagen cargada
-//-- La imagen no se carga instantaneamente, sino que
+//-- La imagen no se carga al instante, sino que
 //-- lleva un tiempo. Sólo podemos acceder a ella una vez
 //-- que esté totalmente cargada
 img.onload = function () {
@@ -212,50 +225,84 @@ img.onload = function () {
 console.log("Fin...");
 ```
 
-Ahora, para probarlo, **lanzamos primero el servidor** para evitar los problemas de seguridad (No hace falta lanzarlo cada vez, se ejecuta una vez y permanecerá ahí hasta que salgamos pulsando **Ctrl-C**)
+Ahora, para probarlo, **lanzamos primero el servidor** para evitar los problemas de seguridad (No hace falta lanzarlo cada vez, se ejecuta una vez y permanecerá ahí hasta que salgamos pulsando **Ctrl-C**).
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Images/filtro-01.png)
 
-Desde el **navegador** nos conectamos esta URL: `http://0.0.0.0:8000/` (También valdrían estas: `http://localhost:8000`, `http://127.0.0.1`). Abrimos **la consola del desarrollador** para ver lo que está ocurriendo
+Desde el **navegador** nos conectamos esta URL: `http://0.0.0.0:8000/` 
+
+(También valdrían estas: `http://localhost:8000`, `http://127.0.0.1`). 
+
+Abrimos **la consola del desarrollador** para ver lo que está ocurriendo.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Images/filtro-02.png)
 
-En la parte superiore está la **imagen original**. Y en la parte inferior está la **imagen copiada** en el **canvas**. Esta será la que manipularemos
+En la parte superiores está la **imagen original**. 
 
-También nos fijaremos en el **orden** en el que aparecen las **trazas** en la **consola**. Vemos que el mensaje "Fin" que se ha situado en el código en la parte final, **NO** es lo último que aparece. Lo último es el mensaje que hemos situado en la **función de retrollamada** de la **carga de la imagen**. Esto es debido a que la imagen tarda un tiempo en cargarse. Sólo cuando se ha **terminado de cargar**, se ejecuta su función de retrollamada (callback), que es justo  lo que queríamos
+Y en la parte inferior está la **imagen copiada** en el **canvas**. Esta será la que manipularemos.
+
+También nos fijaremos en el **orden** en el que aparecen las **trazas** en la **consola**. 
+
+Vemos que el mensaje "Fin" que se ha situado en el código en la parte final, **NO** es lo último que aparece. 
+
+Lo último es el mensaje que hemos situado en la **función de retrollamada** de la **carga de la imagen**. 
+
+Esto es debido a que la imagen tarda un tiempo en cargarse. 
+
+Sólo cuando se ha **terminado de cargar**, se ejecuta su función de retrollamada (callback), que es justo lo que queríamos.
 
 ¡Ya lo tenemos todo listo para empezar a manipularla! 
 
 ## Ejemplo 2: Accediendo a los píxeles de la imagen
 
-Las **imágenes** está formadas por unos puntitos muy pequeños, llamados [píxeles](https://es.wikipedia.org/wiki/P%C3%ADxel). Cada píxel está formado a su vez por tres **componentes**, una roja, una azul y una verde. La mezcla de esos colores primarios genera el resto de colores
+Las **imágenes** están formadas por unos puntitos muy pequeños, llamados [píxeles](https://es.wikipedia.org/wiki/P%C3%ADxel). 
+
+Cada píxel está formado a su vez por tres **componentes**, una roja, una azul y una verde. 
+
+La mezcla de esos colores primarios genera el resto de colores.
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2018-19-CSAAI/master/wiki/L011-Practica-5-1/filtro-02.png)
 
-Cada componente se indica mediante un **byte**, por lo que tiene valores entre **0 y 255**. Además se añade una cuarta componente, el **grado de transparencia**, también de un byte. Por ello, cada **píxel** de la imagen se representa **4 bytes**: 3 para las componentes roja, verde y azul y uno adicional para el grado de transparencia
+Cada componente se indica mediante un **byte**, por lo que tiene valores entre **0 y 255**. 
 
-Para acceder a la información de los **píxeles** usamos el método **getImageData()** del contexto del **canvas**. Se le pasan como parámetros la esquina superior izquierda y la inferior derecha de la región que queremos **leer**. Para leer la **imagen completa** del canvas usaremos esta instrucción
+Además se añade una cuarta componente, el **grado de transparencia**, también de un byte. 
+
+Por ello, cada **píxel** de la imagen se representa **4 bytes**: 3 para las componentes roja, verde y azul y uno adicional para el grado de transparencia.
+
+Para acceder a la información de los **píxeles** usamos el método **getImageData()** del contexto del **canvas**. 
+
+Se le pasan como parámetros la esquina superior izquierda y la inferior derecha de la región que queremos **leer**. 
+
+Para leer la **imagen completa** del canvas usaremos esta instrucción.
 
 ```js
 let imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
 ```
 
-El objeto creado, **imgData**, es el que contiene el array **data** con la información de todos los píxeles. Para acceder más fácilmente lo situamos en una variable nueva, que llamaremos también **data**:
+El objeto creado, **imgData**, es el que contiene el array **data** con la información de todos los píxeles. 
+
+Para acceder más fácilmente lo situamos en una variable nueva, que llamaremos también **data**:
 
 ```js
 let data = imgData.data
 ```
-Las primeras cuatro posiciones del array (0,1,2 y 3) se corresponden con el **pixel (0,0)**, situado en la esquina superior izquierda, las siguientes cuatro con el situado a su derecha, en (1,0) y así sucesivamente hasta llegar al último elemento, que es el pixel de la esquina inferior derecha
+Las primeras cuatro posiciones del array (0,1,2 y 3) se corresponden con el **pixel (0,0)**, situado en la esquina superior izquierda, las siguientes cuatro con el situado a su derecha, en (1,0) y así sucesivamente hasta llegar al último elemento, que es el pixel de la esquina inferior derecha.
 
-En esta figura se muestran las **posiciones del array** correspondientes a la **imagen de prueba**, que tiene 400x179 píxeles
+En esta figura se muestran las **posiciones del array** correspondientes a la **imagen de prueba**, que tiene 400x179 píxeles.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/filtro-03.png)
 
-Puesto que cada pixel tiene **4 bytes**, en las posiciones ***múltiplo de 4** se encuentran los canales rojos (data[i*4)), en las siguientes (data[i*4 + 1]) los verdes, luego los azules (data[i*4 + 2) y finalmete la transparencia (data[i*4 +3)
+Puesto que cada pixel tiene **4 bytes**, en las posiciones ***múltiplo de 4** se encuentran los canales rojos (data[i*4)), en las siguientes (data[i*4 + 1]) los verdes, luego los azules (data[i*4 + 2) y finalmente la transparencia (data[i*4 +3).
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/src/filtros-03.svg)
 
-En este **código de ejemplo** se accede al **array data** de la imagen y se muestran en la consola su **tamaño**. Además, se muestran la **altura** y la **anchura** de la imagen, el **total de píxeles** y se calcula el tamaño que debería tener data para comprobar, que es correcto. Así, el **número total de píxeles** se obtiene multiplicando la altura por la anchura. Como cada pixel ocupa 4 bytes, en total el **tamaño del array de datos** debería ser de 4 por el número total de píxeles
+En este **código de ejemplo** se accede al **array data** de la imagen y se muestran en la consola su **tamaño**. 
+
+Además, se muestran la **altura** y la **anchura** de la imagen, el **total de píxeles** y se calcula el tamaño que debería tener data para comprobar, que es correcto. 
+
+Así, el **número total de píxeles** se obtiene multiplicando la altura por la anchura. 
+
+Como cada pixel ocupa 4 bytes, en total el **tamaño del array de datos** debería ser de 4 por el número total de píxeles.
 
 * **Fichero**: Ej-02.js
 
