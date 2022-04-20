@@ -41,7 +41,7 @@
 
 ## Práctica 4: Procesado de imagen
 
-* L11: Manipulación de imágenes  
+* [L11: Manipulación de imágenes](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-11-Practica-4-1)  
 
 ## Práctica 5: Vídeo
 
