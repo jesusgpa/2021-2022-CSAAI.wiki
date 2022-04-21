@@ -1,7 +1,7 @@
 # Sesión 9: Codificación Multimedia (II)
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Jueves, 21-Abril-2022 
+* **Fecha**: Martes, 26-Abril-2022 
 * **Objetivos de la sesión**:
   * Entender el proceso de codificación del Audio
   * Entender el proceso de codificación del Vídeo
@@ -35,61 +35,98 @@
 
 ## Introducción
 
-En esta sesión veremos de manera general el proceso de **codificación** del audio y el vídeo a **números**. El paso del mundo analógico al digital. Esos números hay tratarlos antes de inyectarlos en una **red digital** para su **transmisión**. Veremos qué es lo que ocurre desde la **señal física** hasta su **entrada en Internet**
+En esta sesión veremos de manera general el proceso de **codificación** del audio y el vídeo a **números**.
+
+El paso del mundo analógico al digital. 
+
+Esos números hay tratarlos antes de inyectarlos en una **red digital** para su **transmisión**. 
+
+Veremos qué es lo que ocurre desde la **señal física** hasta su **entrada en Internet**.
+
 
 ## Audio
 
-Partimos del **esquema general** que vimos en la clase pasada. Este es nuestro escenario. Si pulsáis en el botón derecho del ratón y le dais a **Ver imagen** la podréis ver con **mayor resolución**
+Partimos del **esquema general** que vimos en la clase pasada. 
+
+Este es nuestro escenario. 
+
+Si pulsáis en el botón derecho del ratón y le dais a **Ver imagen** la podréis ver con **mayor resolución**.
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S09-codif-mult-II/audio-01.png)
 
-En esta sesión nos vamos a centrar en lo que ocurre desde que se **recibe la señal analógica** de audio hasta que **inyectamos** la señal digital en **Internet**, para transmitirla a otra parte del mundo
+En esta sesión nos vamos a centrar en lo que ocurre desde que se **recibe la señal analógica** de audio hasta que **inyectamos** la señal digital en **Internet**, para transmitirla a otra parte del mundo.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-01.png)
 
 Hay tres **etapas**:
 
 * **Conversión A/D**: Esta es la fase de la captura. La señal analógica se transforma a números, que se llaman **muestras**. Hay degradación de la señal. 
-* **Codificación**: Se reduce la cantidad de muestras, para que haya menor cantidad de datos que transmitir. Puede haber también degradación o pérdida de calidad
-* **Encapsulado**: Las muestras se paquetizan para poderse enviar por Internet
+* **Codificación**: Se reduce la cantidad de muestras, para que haya menor cantidad de datos que transmitir. Puede haber también degradación o pérdida de calidad.
+* **Encapsulado**: Las muestras se paquetizan para poderse enviar por Internet.
 
 ### Conversión Analógico-Digital
 
-El **audio digital** se obtiene a partir de la **digitalización** de la señal analógica eléctrica, usando un **conversor analógico/digital**. El proceso tiene dos fases: **Muestreo** y **cuantificación**
+El **audio digital** se obtiene a partir de la **digitalización** de la señal analógica eléctrica, usando un **conversor analógico/digital**.
+
+El proceso tiene dos fases: **Muestreo** y **cuantificación**.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-02.png)
 
 #### Muestreo
 
-Durante el **muestreo** se dejan pasar solo el **voltaje** de la señal durante ciertos instantes de tiempo, permaneciendo el resto a **0v**. Lo que se obtiene es una **señal eléctrica** con picos muy estrellos, que se representa mediante puntos sobre líneas verticales. Se trata de una **señal discreta**. Cada punto es una **muestra**. La frecuencia a la que se obtienen las muestras se denomina **frecuencia de muestreo** (o periodo de muestreo) y se mide en **muestras/segundos** 
+Durante el **muestreo** se dejan pasar solo el **voltaje** de la señal durante ciertos instantes de tiempo, permaneciendo el resto a **0v**.
+
+Lo que se obtiene es una **señal eléctrica** con picos muy estrechos, que se representa mediante puntos sobre líneas verticales. 
+
+Se trata de una **señal discreta**. 
+
+Cada punto es una **muestra**. 
+
+La frecuencia a la que se obtienen las muestras se denomina **frecuencia de muestreo** (o periodo de muestreo) y se mide en **muestras/segundos**. 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-03.png)
 
-En este proceso de discretización, **NO SE PIERDE CALIDAD**. El [segundo teorema de Nyquist](https://es.wikipedia.org/wiki/Teorema_de_muestreo_de_Nyquist-Shannon) nos **garantiza** que la señal se podrá **reconstruir TOTALMENTE** siempre y cuando la **frecuencia de muestreo** sea al menos del **doble** de su ancho de banda
+En este proceso de discretización, **NO SE PIERDE CALIDAD**. 
 
-Así, una señal de audio de **1Khz**, hay que muestrearla al menos a la frecuencia de **2Khz**, para garantizar su reconstrucción total
+El [segundo teorema de Nyquist](https://es.wikipedia.org/wiki/Teorema_de_muestreo_de_Nyquist-Shannon) nos **garantiza** que la señal se podrá **reconstruir TOTALMENTE** siempre y cuando la **frecuencia de muestreo** sea al menos del **doble** de su ancho de banda.
 
-¿Qué significa reconstrucción total? Que la señal analógica reconstruida a partir de las muestras es **INDISTINGUIBLE** de la original
+Así, una señal de audio de **1Khz**, hay que muestrearla al menos a la frecuencia de **2Khz**, para garantizar su reconstrucción total.
+
+¿Qué significa reconstrucción total? Que la señal analógica reconstruida a partir de las muestras es **INDISTINGUIBLE** de la original.
 
 #### Ejercicio
 
-Se tiene una **señal de audio** de ancho de banda de **8Khz** que se **muestrea** a las frecuencias de 20Khz y a 40Khz. ¿Cual de las dos señales digitales tendrá más calidad? ¿La de 20Khz o la de 40Khz? (suponiendo que no hay cuantificación)
+Se tiene una **señal de audio** de ancho de banda de **8Khz** que se **muestrea** a las frecuencias de 20Khz y a 40Khz. 
+
+¿Cuál de las dos señales digitales tendrá más calidad? 
+
+¿La de 20Khz o la de 40Khz? 
+
+(suponiendo que no hay cuantificación)
 
 ### Cuantificación 
 
-A la **salida** del conversor analógico digital se obtienen **números en binarios**, con un **número fijo de bits**. Esto hace que la **precisión** para medir el voltaje de cada muestra sea **finita** y que sólo se dispongan de **N niveles** para representar ese voltaje. Así, si representamos cada muestra con 8 bits, tendremos 256 niveles diferentes de voltaje
+A la **salida** del conversor analógico digital se obtienen **números en binarios**, con un **número fijo de bits**.
 
-Si el **voltaje** de una muestra recae entre **dos niveles**, se aproxima al más cercano
+Esto hace que la **precisión** para medir el voltaje de cada muestra sea **finita** y que sólo se dispongan de **N niveles** para representar ese voltaje.
+
+Así, si representamos cada muestra con 8 bits, tendremos 256 niveles diferentes de voltaje.
+
+Si el **voltaje** de una muestra recae entre **dos niveles**, se aproxima al más cercano.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-04.png)
 
-Debido a ello, al realizar la conversión a digital se está introduciendo un **error**. Y por ello, la señal analógica reconstruida, **NO** será exactamente igual a la original
+Debido a ello, al realizar la conversión a digital se está introduciendo un **error**. 
+
+Y por ello, la señal analógica reconstruida, **NO** será exactamente igual a la original.
 
 A la salida del **conversor A/D** tenemos un **chorro de bits**, el **bitrate**, que se mide en **bits por segundo**(bits/s ó bps)
 
 #### Ejemplo
 
-Una señal de audio se muestrea a una **frecuencia** de **1Khz** y se usa un conversor A/D de **8 bits**. ¿Cual es el bitrate del audio digital? 
+Una señal de audio se muestrea a una **frecuencia** de **1Khz** y se usa un conversor A/D de **8 bits**. 
+
+¿Cual es el bitrate del audio digital? 
 
 Se están tomando 1000 muestras por segundo, y como cada muestra es de 8 bits, se tendrá un **bitrate de 8000 bits por segundo** (8Kbps)
 
@@ -114,21 +151,39 @@ El **primer formato** elegido por la **industria multimedia** fue una variante d
 
 ### CODECS
 
-Del **conversor A/D** salen las **muestras en bruto**, con una cierta velocidad (bps). La misión de los **codecs** es reducir la cantidad de bits. Producen un **chorro de bits** a su salida que es menor que el de la entrada, de forma que la **calidad de la señal** no se degrade o lo haga lo menos posible
+Del **conversor A/D** salen las **muestras en bruto**, con una cierta velocidad (bps). 
+
+La misión de los **codecs** es reducir la cantidad de bits. 
+
+Producen un **chorro de bits** a su salida que es menor que el de la entrada, de forma que la **calidad de la señal** no se degrade o lo haga lo menos posible.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-05.png)
 
-Se basan en las **propiedades de los números** y en la **redundancia** que existe en la propia señal. Para entender conceptualmente sus **prinicipios de funcionamiento** haremos el siguiente **ejemplo**:
+Se basan en las **propiedades de los números** y en la **redundancia** que existe en la propia señal. 
+
+Para entender conceptualmente sus **prinicipios de funcionamiento** haremos el siguiente **ejemplo**:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-06.png)
 
-Imaginemos una **señal digital** que sale de un conversor A/D. Se utilizan 6 bits para las muestras, por lo que se pueden representar números entre 0 - 63.  En un momento determinado llega un grupo de **4 muestras** que son **múltiplos de 5**. Como cada muestra son 6 bits, tenemos un grupo de 6x4 = 24 bits
+Imaginemos una **señal digital** que sale de un conversor A/D. 
 
-El códec detecta que son múltiplos de 5 y los divide entre 5, obteniendo los números 10, 2, 3 y 4, que ahora al ser más pequeños, se pueden representar mediante 4 bits (0 - 15). Además hay que añadir el número 5 para que el receptor realice la operación versa: multiplicar por 5 para obtener la señal digital original.
+Se utilizan 6 bits para las muestras, por lo que se pueden representar números entre 0 - 63.
 
-Así que el códec saca por su salda **5 números de 4 bits**: En total **20 bits**. Ha **comprimido** 24 bits en 20 bits, **sin pérdida de calidad** de la señal digital
+En un momento determinado llega un grupo de **4 muestras** que son **múltiplos de 5**.
 
-Por contra, el **precio a pagar** es un **aumento de la complejidad**. Ahora, tanto el **codificador** del emisor, como el **decodifcador** del receptor tiene que realizar las **operacione** de **dividir** entre 5 y **multiplicar** entre 5 respectivamente
+Como cada muestra son 6 bits, tenemos un grupo de 6x4 = 24 bits.
+
+El códec detecta que son múltiplos de 5 y los divide entre 5, obteniendo los números 10, 2, 3 y 4, que ahora al ser más pequeños, se pueden representar mediante 4 bits (0 - 15). 
+
+Además hay que añadir el número 5 para que el receptor realice la operación versa: multiplicar por 5 para obtener la señal digital original.
+
+Así que el códec saca por su salda **5 números de 4 bits**: En total **20 bits**. 
+
+Ha **comprimido** 24 bits en 20 bits, **sin pérdida de calidad** de la señal digital.
+
+Por contra, el **precio a pagar** es un **aumento de la complejidad**. 
+
+Ahora, tanto el **codificador** del emisor, como el **decodifcador** del receptor tiene que realizar las **operacione** de **dividir** entre 5 y **multiplicar** entre 5 respectivamente.
 
 Conseguimos **redudir** el tamaño a costa de necesitar **más recursos** de procesamiento
 
@@ -162,57 +217,107 @@ Estudiaremos los **procesos involucrados** en la **captura** y **tratamiento bá
 
 ### Luz
 
-La luz son **ondas electromagnéticas**. Como tales, tienen una **intesidad** (su amplitud) y una **frecuencia**, que al igual que con el sonido, sólo depende de la fuente y **NO** cambia al pasar de un medio a otro
+La luz son **ondas electromagnéticas**. 
 
-Esta frecuencia es una magnitud objetiva, que se puede **medir**. A bajas frecuencias tenemos las **ondas de radio** que al incidir sobre materiales metálicos, hacen que los electrones se muevan. A frecuencias más altas, tenemos las **microondas**, que hacen vibrar las moléculas (y por eso lo podemos usar para calentar). Si seguimos subiendo tenemos la **luz visible**, que la captan los **fotoreceptores** de los ojos de los animales
+Como tales, tienen una **intesidad** (su amplitud) y una **frecuencia**, que al igual que con el sonido, sólo depende de la fuente y **NO** cambia al pasar de un medio a otro.
+
+Esta frecuencia es una magnitud objetiva, que se puede **medir**. 
+
+A bajas frecuencias tenemos las **ondas de radio** que al incidir sobre materiales metálicos, hacen que los electrones se muevan.
+
+A frecuencias más altas, tenemos las **microondas**, que hacen vibrar las moléculas (y por eso lo podemos usar para calentar). 
+
+Si seguimos subiendo tenemos la **luz visible**, que la captan los **fotoreceptores** de los ojos de los animales.
 
 #### Propiedades: reflexión y refracción
 
-Cuando una onda electromagnética pasa de un medio a otro, la onda se divide en dos: una parte se refleja y otra parte entra en el medio. En ambos casos, **la frecuencia NO varía**. Sin embargo, el **ángulo de la onda refractada** depende de la longitud de onda, que sí que **cambia con el medio**
+Cuando una onda electromagnética pasa de un medio a otro, la onda se divide en dos: una parte se refleja y otra parte entra en el medio.
+
+En ambos casos, **la frecuencia NO varía**.
+
+Sin embargo, el **ángulo de la onda refractada** depende de la longitud de onda, que sí que **cambia con el medio**.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-02.png)
 
-Esta propiedad es la que le sirvió a **Newton** para demostrar que **la luz blanca** está formada por componentes más fundamentales, que percibimos como **colores**. Es el famoso experimento del [prisma](https://es.wikipedia.org/wiki/Prisma_(%C3%B3ptica))
+Esta propiedad es la que le sirvió a **Newton** para demostrar que **la luz blanca** está formada por componentes más fundamentales, que percibimos como **colores**.
+
+Es el famoso experimento del [prisma](https://es.wikipedia.org/wiki/Prisma_(%C3%B3ptica))
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-03.png)
 
-y logró **reconstruir luz blanca** a partir de estas **componentes fundamentales**. Otro experimento que nos permite reconstruir el color blanco, es el [Disco de Newton](https://es.wikipedia.org/wiki/Disco_de_Newton). Si hacemos girar un disco con los colores del arco iris, veremos cómo aparece el **color blanco**.
+y logró **reconstruir luz blanca** a partir de estas **componentes fundamentales**.
+
+Otro experimento que nos permite reconstruir el color blanco, es el [Disco de Newton](https://es.wikipedia.org/wiki/Disco_de_Newton). 
+
+Si hacemos girar un disco con los colores del arco iris, veremos cómo aparece el **color blanco**.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-04.png)
 
 #### Colores primarios: Rojo-Verde-Azul
 
-El ojo humano tiene **fotoreceptores** que son sensibles a ondas electromagnégicas de tres frecuencias: las correspondientes a rojo, verde y azul (En inglés [RBG](https://es.wikipedia.org/wiki/RGB)). A partir de la información recibida por estos receptores, nuestro cerebro crea los colores. Por tanto, los colores que "vemos" en realidad son interpretaciones de estos **tres colores primerios**
+El ojo humano tiene **fotoreceptores** que son sensibles a ondas electromagnégicas de tres frecuencias: las correspondientes a rojo, verde y azul (En inglés [RBG](https://es.wikipedia.org/wiki/RGB)). 
 
-Esta característica hace que usando **combinaciones** de estos **tres colores** podamos **representar** todos los demás colores, donde el **negro** es la ausencia de color y el **blanco** los tres con la misma intensidad. Es lo que se denomina la [Síntesis aditiva](https://es.wikipedia.org/wiki/S%C3%ADntesis_aditiva_de_color)
+A partir de la información recibida por estos receptores, nuestro cerebro crea los colores. 
+
+Por tanto, los colores que "vemos" en realidad son interpretaciones de estos **tres colores primerios**.
+
+Esta característica hace que usando **combinaciones** de estos **tres colores** podamos **representar** todos los demás colores, donde el **negro** es la ausencia de color y el **blanco** los tres con la misma intensidad. 
+
+Es lo que se denomina la [Síntesis aditiva](https://es.wikipedia.org/wiki/S%C3%ADntesis_aditiva_de_color)
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-05.png)
 
-Por tanto, para **obtener imágenes de vídeo**, sólo hay que capturar estos **tres colores primerios**
+Por tanto, para **obtener imágenes de vídeo**, sólo hay que capturar estos **tres colores primarios**
 
 ### Vídeo analógico
 
-La **intensidad de luz** de las componentes primarias, tendrán una **forma de onda**. Estas ondas inciden sobre la cámara y se convierten en **señales eléctricas análogas** a las físicas. Ahora los electrones se moverán siguiendo la intensidad de luz recibida
+La **intensidad de luz** de las componentes primarias, tendrán una **forma de onda**. 
 
-Para poder transmitir las imágnes, hay que hacer ese proceso con las **3 intesidades** de los **colores primarios**: Rojo, verde y Azúl. Esto será necesario realizarlo para **cada Pixel**. En el dibujo se muestra el esquema para un único pixel
+Estas ondas inciden sobre la cámara y se convierten en **señales eléctricas análogas** a las físicas. 
+
+Ahora los electrones se moverán siguiendo la intensidad de luz recibida.
+
+Para poder transmitir las imágnes, hay que hacer ese proceso con las **3 intesidades** de los **colores primarios**: Rojo, verde y Azúl. 
+
+Esto será necesario realizarlo para **cada Pixel**. 
+
+En el dibujo se muestra el esquema para un único pixel.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-06.png)
 
-Son señales analógicas **independientes**, cada una irá por su propio canal: el **canal de rojo**, del **verde** y del **azul**. En el dibujo sólo se muestra para la componente verde. Estas señales eléctricas se pueden **manipular**, **almacenar**, **transportar** y volver a convertir en **ondas electromagnéticas** para que las podamos ver
+Son señales analógicas **independientes**, cada una irá por su propio canal: el **canal de rojo**, del **verde** y del **azul**. 
 
-Igual que pasaba con el audio, la **información de la intensidad de luz** del pixel está asociada a la **forma de la onda**. La degradación de estas señales implica pérdida de información. Por ello pasamos al **mundo digital**
+En el dibujo sólo se muestra para la componente verde. 
+
+Estas señales eléctricas se pueden **manipular**, **almacenar**, **transportar** y volver a convertir en **ondas electromagnéticas** para que las podamos ver.
+
+Igual que pasaba con el audio, la **información de la intensidad de luz** del pixel está asociada a la **forma de la onda**. 
+
+La degradación de estas señales implica pérdida de información. 
+
+Por ello pasamos al **mundo digital**.
 
 ### Vídeo digital
 
-Al igual que sucedía con el audio digital, el **vídeo digital** son **NÚMEROS**. Y por tanto se usan los mismos **circuitos digitales** para su manipulación, transporte, almacenamiento y transmisión por internet. Los **circuitos digitales** manejan números, y da igual de dónde procecen esos números, si representan señales de audio, de vídeo o datos
+Al igual que sucedía con el audio digital, el **vídeo digital** son **NÚMEROS**. 
+
+Y por tanto se usan los mismos **circuitos digitales** para su manipulación, transporte, almacenamiento y transmisión por internet. 
+
+Los **circuitos digitales** manejan números, y da igual de dónde procecen esos números, si representan señales de audio, de vídeo o datos.
 
 El **esquema** de un **sistema digital de vídeo** aplicado a un **único pixel**, es el siguiente:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-07.png)
 
-Para cada pixel tenemos **tres señales analógicas** que se corresponden con las intensidades de los tres colores primerios. Esta señales se **convierten a números** usando los conversores A/D y los tres canales se combinan en uno único mediante un **multiplexor**. Es esta la señal digital que se manipula, almacena y transporta
+Para cada pixel tenemos **tres señales analógicas** que se corresponden con las intensidades de los tres colores primerios. 
 
-En la **recepción** el **canal de datos** se **demultiplexa** obteniéndose de nuevo los canales correspondientes a cada uno de los **colores primerios**. Se convierte a una señal analógica y se muestra en la **pantalla**
+Esta señales se **convierten a números** usando los conversores A/D y los tres canales se combinan en uno único mediante un **multiplexor**. 
+
+Es esta la señal digital que se manipula, almacena y transporta.
+
+En la **recepción** el **canal de datos** se **demultiplexa** obteniéndose de nuevo los canales correspondientes a cada uno de los **colores primerios**. 
+
+Se convierte a una señal analógica y se muestra en la **pantalla**.
 
 ## Transmisión de vídeo digital
 
@@ -220,7 +325,13 @@ El esquema de **transmisión del vídeo digital** es similar al del audio:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-08.png)
 
-Primero se **captura el vídeo**, y se pasa a **digital**. Es decir, se convierte a **números**. La información de **vídeo cruda** es enorme, por lo que los **CODECs** son indispensables para reducir su tamaño. Finalmente se encapsula en **frames** que van en los **paquetes** que se envían por Internet (PDUs)
+Primero se **captura el vídeo**, y se pasa a **digital**. 
+
+Es decir, se convierte a **números**. 
+
+La información de **vídeo cruda** es enorme, por lo que los **CODECs** son indispensables para reducir su tamaño. 
+
+Finalmente se encapsula en **frames** que van en los **paquetes** que se envían por Internet (PDUs).
 
 ### Captura de vídeo
 
