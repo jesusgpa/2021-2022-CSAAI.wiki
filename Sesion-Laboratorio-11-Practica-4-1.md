@@ -103,7 +103,7 @@ Este es el típico **mensaje de ERROR** que se obtiene en la **consola del naveg
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/intro-02.png)
 
-A efectos prácticas, esto significa que **No podemos** ejecutar el **código javascritpt** que use **getImageData()** directamente desde el navegador (bien directamente desde el Atom, con el previsualizador, o abriendo directamente el html con el protocolo file://), como hemos hecho hasta ahora, sino que las imágenes a usar **sólo pueden estar en el mismo servidor** en el que se encuentra la web.
+A efectos prácticos, esto significa que **No podemos** ejecutar el **código javascritpt** que use **getImageData()** directamente desde el navegador (bien directamente desde el Atom, con el previsualizador, o abriendo directamente el html con el protocolo file://), como hemos hecho hasta ahora, sino que las imágenes a usar **sólo pueden estar en el mismo servidor** en el que se encuentra la web.
 
 La solución para **trabajar en local** es **lanzar nuestro propio servidor web** desde la carpeta donde tenemos nuestros **ficheros html**  y **js** de nuestra práctica. 
 
