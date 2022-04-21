@@ -680,11 +680,14 @@ En esta **animación** lo vemos en acción:
 
 ## Filtro de grises
 
-Un filtro para eliminar los colores y quedarse sólo con el **nivel de grises** se hace de una forma parecida. Hay que obtener los **niveles de color** y calcular el **brillo** usando esta **ecuación**:
+Un filtro para eliminar los colores y quedarse sólo con el **nivel de grises** se hace de una forma parecida. 
+
+Hay que obtener los **niveles de color** y calcular el **brillo** usando esta **ecuación**:
 
 ```
 brillo = (3 * r + 4 * g + b)/8
 ```
+
 Luego hay que asignar este valor a los tres canales (para que todos tengan el mismo)
 
 
