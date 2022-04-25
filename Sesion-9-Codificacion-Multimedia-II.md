@@ -94,7 +94,7 @@ Así, una señal de audio de **1Khz**, hay que muestrearla al menos a la frecuen
 
 ¿Qué significa reconstrucción total? Que la señal analógica reconstruida a partir de las muestras es **INDISTINGUIBLE** de la original.
 
-#### Ejercicio
+### Ejercicio
 
 Se tiene una **señal de audio** de ancho de banda de **8Khz** que se **muestrea** a las frecuencias de 20Khz y a 40Khz. 
 
@@ -138,7 +138,7 @@ El primer formato de **audio digital** fue el [PCM](https://es.wikipedia.org/wik
 * Frecuencia de muestreo: 8000 muestras por segundo
 * 8 bits por muestra (256 niveles)
 * Bitrate de 64Kbps
-* Paso de cuantización variable. En la **voz humana** hay más cantidad de amplitues pequeñas que grandes. Se usan más bits para las amplitudes pequeñas
+* Paso de cuantización variable. En la **voz humana** hay más cantidad de amplitudes pequeñas que grandes. Se usan más bits para las amplitudes pequeñas
   * [Ley A](https://es.wikipedia.org/wiki/Ley_A) (Europa)
   * [Ley Mu](https://es.wikipedia.org/wiki/Ley_Mu) (USA)
 
@@ -146,8 +146,8 @@ El **primer formato** elegido por la **industria multimedia** fue una variante d
 
 * Cuantificación Lineal
 * Primer formato elegido para la distribución multimedia
-  * **CDs**: Muestreo a 44.1K con 16 bits por muestra
-  * **DVDs**: Muestreo a 192K con 24 bits por muestra  
+  * **CDs**: Muestreo a 44.1KHz con 16 bits por muestra
+  * **DVDs**: Muestreo a 192KHz con 24 bits por muestra  
 
 ### CODECS
 
@@ -161,7 +161,7 @@ Producen un **chorro de bits** a su salida que es menor que el de la entrada, de
 
 Se basan en las **propiedades de los números** y en la **redundancia** que existe en la propia señal. 
 
-Para entender conceptualmente sus **prinicipios de funcionamiento** haremos el siguiente **ejemplo**:
+Para entender conceptualmente sus **principios de funcionamiento** haremos el siguiente **ejemplo**:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-06.png)
 
@@ -177,15 +177,15 @@ El códec detecta que son múltiplos de 5 y los divide entre 5, obteniendo los n
 
 Además hay que añadir el número 5 para que el receptor realice la operación versa: multiplicar por 5 para obtener la señal digital original.
 
-Así que el códec saca por su salda **5 números de 4 bits**: En total **20 bits**. 
+Así que el códec saca por su salida **5 números de 4 bits**: En total **20 bits**. 
 
 Ha **comprimido** 24 bits en 20 bits, **sin pérdida de calidad** de la señal digital.
 
 Por contra, el **precio a pagar** es un **aumento de la complejidad**. 
 
-Ahora, tanto el **codificador** del emisor, como el **decodifcador** del receptor tiene que realizar las **operacione** de **dividir** entre 5 y **multiplicar** entre 5 respectivamente.
+Ahora, tanto el **codificador** del emisor, como el **decodificador** del receptor tiene que realizar las **operacione** de **dividir** entre 5 y **multiplicar** entre 5 respectivamente.
 
-Conseguimos **redudir** el tamaño a costa de necesitar **más recursos** de procesamiento
+Conseguimos **reducir** el tamaño a costa de necesitar **más recursos** de procesamiento
 
 #### Códecs de audio más comunes
 
