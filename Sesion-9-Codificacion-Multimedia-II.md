@@ -39,7 +39,7 @@ En esta sesión veremos de manera general el proceso de **codificación** del au
 
 El paso del mundo analógico al digital. 
 
-Esos números hay tratarlos antes de inyectarlos en una **red digital** para su **transmisión**. 
+Esos números hay que tratarlos antes de inyectarlos en una **red digital** para su **transmisión**. 
 
 Veremos qué es lo que ocurre desde la **señal física** hasta su **entrada en Internet**.
 
@@ -60,9 +60,9 @@ En esta sesión nos vamos a centrar en lo que ocurre desde que se **recibe la se
 
 Hay tres **etapas**:
 
-* **Conversión A/D**: Esta es la fase de la captura. La señal analógica se transforma a números, que se llaman **muestras**. Hay degradación de la señal. 
+* **Conversión A/D**: Esta es la fase de la captura. La señal analógica se transforma a números, que se llaman **muestras**. En este proceso hay degradación de la señal. 
 * **Codificación**: Se reduce la cantidad de muestras, para que haya menor cantidad de datos que transmitir. Puede haber también degradación o pérdida de calidad.
-* **Encapsulado**: Las muestras se paquetizan para poderse enviar por Internet.
+* **Encapsulado**: Las muestras se divide en paquetes que se pueden enviar por Internet.
 
 ### Conversión Analógico-Digital
 
@@ -88,7 +88,7 @@ La frecuencia a la que se obtienen las muestras se denomina **frecuencia de mues
 
 En este proceso de discretización, **NO SE PIERDE CALIDAD**. 
 
-El [segundo teorema de Nyquist](https://es.wikipedia.org/wiki/Teorema_de_muestreo_de_Nyquist-Shannon) nos **garantiza** que la señal se podrá **reconstruir TOTALMENTE** siempre y cuando la **frecuencia de muestreo** sea al menos del **doble** de su ancho de banda.
+El [segundo teorema de Nyquist](https://es.wikipedia.org/wiki/Teorema_de_muestreo_de_Nyquist-Shannon) nos **garantiza** que la señal se podrá **reconstruir TOTALMENTE** siempre y cuando la [**frecuencia de muestreo**](https://es.wikipedia.org/wiki/Frecuencia_de_muestreo) sea al menos del **doble** de su [**ancho de banda**](https://es.wikipedia.org/wiki/Ancho_de_banda).
 
 Así, una señal de audio de **1Khz**, hay que muestrearla al menos a la frecuencia de **2Khz**, para garantizar su reconstrucción total.
 
