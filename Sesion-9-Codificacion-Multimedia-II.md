@@ -311,11 +311,11 @@ El **esquema** de un **sistema digital de vídeo** aplicado a un **único pixel*
 
 Para cada pixel tenemos **tres señales analógicas** que se corresponden con las intensidades de los tres colores primerios. 
 
-Esta señales se **convierten a números** usando los conversores A/D y los tres canales se combinan en uno único mediante un **multiplexor**. 
+Estas señales se **convierten a números** usando los conversores A/D y los tres canales se combinan en uno único mediante un **multiplexor**. 
 
 Es esta la señal digital que se manipula, almacena y transporta.
 
-En la **recepción** el **canal de datos** se **demultiplexa** obteniéndose de nuevo los canales correspondientes a cada uno de los **colores primerios**. 
+En la **recepción** el **canal de datos** se **demultiplexa** obteniéndose de nuevo los canales correspondientes a cada uno de los **colores primarios**. 
 
 Se convierte a una señal analógica y se muestra en la **pantalla**.
 
@@ -331,7 +331,7 @@ Es decir, se convierte a **números**.
 
 La información de **vídeo cruda** es enorme, por lo que los **CODECs** son indispensables para reducir su tamaño. 
 
-Finalmente se encapsula en **frames** que van en los **paquetes** que se envían por Internet (PDUs).
+Finalmente se encapsula en **frames** que van en los **paquetes** que se envían por Internet ([PDUs](https://es.wikipedia.org/wiki/Unidad_de_datos_de_protocolo)).
 
 ### Captura de vídeo
 
@@ -345,11 +345,11 @@ Finalmente se encapsula en **frames** que van en los **paquetes** que se envían
 * Hay muchísima información:
   * Una señal PAL de televisión requeriría un bitrate de 216Mbps
   * Un DVD sólo podría almacenar 21 segundos de señal PAL
-* Usamos Códecs: Codifcador + decodificador
+* Usamos Códecs: Codificador + decodificador
 * Hay mucha redundancia, tanto temporal como espacial. El objetivo de los codecs es eliminar esta redundancia (sacar factor común)
 * Tipos de compresión:
-  * Compresión sin pérdidas: Compresión reversible con el que se obtiene la imagen original. Factores de compresión de un orden de maginitud: 1M --> 100K
-  * Compresión con pérdidas: La señal codificada NO es identica a la original. Mayor ratio de compresión a coste de pérdida en la calidad de la imagen
+  * Compresión sin pérdidas: Compresión reversible con el que se obtiene la imagen original. Factores de compresión de un orden de magnitud: 1M --> 100K
+  * Compresión con pérdidas: La señal codificada NO es idéntica a la original. Mayor ratio de compresión a coste de pérdida en la calidad de la imagen
 
 ### Encapsulado de vídeo
 
@@ -380,7 +380,7 @@ Finalmente se encapsula en **frames** que van en los **paquetes** que se envían
 ### Contenedores Multimedia
 
 * Permiten encapsular y organizar flujos de media
-* Multiplexación: vídeo, audio, subtitulos
+* Multiplexación: vídeo, audio, subtítulos
 * Organización: Divisiones o capítulos. Menús
 * Identificación: Información precisa sobre los CODECs y parámetros
 * Indexación. Permite hacer saltos (SEEK)
