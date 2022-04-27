@@ -1,4 +1,4 @@
-# Sesión 10: Comunicación Multimedia (I)
+# Sesión 10: Comunicación Multimedia I
 
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Martes, 3-Mayo-2021 
