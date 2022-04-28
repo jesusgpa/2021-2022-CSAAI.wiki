@@ -45,7 +45,7 @@
 
 ## Práctica 5: Vídeo
 
-* L12: Realizador de TV
+* [L12: Realizador de TV](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-12-Practica-5-1)
 * L13: Laboratorio / Tutorías
 
 ## Examenes
