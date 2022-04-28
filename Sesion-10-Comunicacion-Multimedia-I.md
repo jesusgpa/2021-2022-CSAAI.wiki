@@ -83,7 +83,9 @@ Se trabaja a **nivel de aplicación** porque no podemos cambiar la arquitectura 
 
 Las **aplicaciones multimedia** las dividimos en dos grandes grupos:
 
-* **Aplicaciones interactivas**: (Video conferencias, voz sobre IP, etc...) 
+**Aplicaciones interactivas**: 
+
+(Video conferencias, voz sobre IP, etc...) 
 Son bidireccionales. 
 Los retardos tiene que ser muy pequeños. 
 Son las más restricticas. 
@@ -93,7 +95,7 @@ NO puede haber interrupciones.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-04.png)
 
-* **Streamig**: Reproducción en el receptor los contenidos multimedia emitidos desde el emisor. Los requisitos no son tan estrictos.  **Requisito de diseño**: **1s < Retardo < 10s**. No puede haber interrupciones
+**Streamig**: Reproducción en el receptor los contenidos multimedia emitidos desde el emisor. Los requisitos no son tan estrictos.  **Requisito de diseño**: **1s < Retardo < 10s**. No puede haber interrupciones
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-05.png)
 
