@@ -1,7 +1,7 @@
 # Sesión 10: Comunicación Multimedia I
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Martes, 3-Mayo-2021 
+* **Fecha**: Martes, 3-Mayo-2022 
 * **Objetivos de la sesión**:
   * Aprender los principios básicos para poder transmitir información multimedia por Internet
   * Playout time
@@ -31,15 +31,25 @@
 
 ## Introducción
 
-En las próximas sesiones vamos a trabajar con este **escenario**: Un **emisor** emite **paquetes multimedia** a través de internet hacia un **receptor**. Los datos multimedia pueden ser cualquiera, aunque en los ejemplos utilizaremos normalmente audio
+En las próximas sesiones vamos a trabajar con este **escenario**: Un **emisor** emite **paquetes multimedia** a través de internet hacia un **receptor**. 
+
+Los datos multimedia pueden ser cualquiera, aunque en los ejemplos utilizaremos normalmente audio.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-01.png)
 
-Sin embargo, **internet** es una red especializada en el **tráfico de datos**. Entonces, el **problema a resolver** es el siguiente: ¿Cómo enviar **tráfico multimedia** en redes concebidas para datos? ¿Qué alternativas tenemos?
+Sin embargo, **internet** es una red especializada en el **tráfico de datos**. 
+
+Entonces, el **problema a resolver** es el siguiente: 
+
+¿Cómo enviar **tráfico multimedia** en redes concebidas para datos? 
+
+¿Qué alternativas tenemos?
 
 ## Aplicaciones multimedia
 
-Las **aplicaciones multimedia** son **especiales**. Tienen unos requerimentos muy distintos al del **tráfico de datos**
+Las **aplicaciones multimedia** son **especiales**.
+
+Tienen unos requerimentos muy distintos al del **tráfico de datos**.
 
 ### Tráfico multimedia vs tráfico de datos
 
@@ -49,11 +59,13 @@ El **tráfico multimedia** está pensado para enviarse por **redes multimedia**,
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-02.png)
 
-**Internet** es una red especializada en el **tráfico de datos**, y como tal, **NO** tiene los mecanismos que requieren las **aplicaciones multimedia**. En internet ocurre que: 
+**Internet** es una red especializada en el **tráfico de datos**, y como tal, **NO** tiene los mecanismos que requieren las **aplicaciones multimedia**. 
 
-* **Se puede congestionar**. Implica que los datos llegarán, pero les llevará más tiempo
-* **No se garantiza la calidad**. El ancho de banda utilizable depende de cuánto tráfico haya. No está garantizado un mínimo de ancho de banda
-* **No tiene control de la admisión**. Cualquier aplicación puede enviar paquetes
+En internet ocurre que: 
+
+* **Se puede congestionar**. Implica que los datos llegarán, pero les llevará más tiempo.
+* **No se garantiza la calidad**. El ancho de banda utilizable depende de cuánto tráfico haya. No está garantizado un mínimo de ancho de banda.
+* **No tiene control de la admisión**. Cualquier aplicación puede enviar paquetes.
 
 ¿Cómo hacemos entonces para enviar **tráfico multimedia** por **Internet**? El **enfoque** que se sigue es trabajar a **nivel de aplicación**. Se **adaptan las aplicaciones** para incorporar los mecanismos posibles para minimizar el impacto de que internet sea una red de datos
 
