@@ -93,7 +93,7 @@ Los retardos tiene que ser muy pequeños.
 
 Son las más restricticas. 
 
-**Requesito de diseño**: El **retardo** debe cumplir la siguiente condición: 
+**Requesito de diseño**, el **retardo** debe cumplir la siguiente condición: 
 
 **150ms < Retardo < 450ms**. 
 
@@ -106,11 +106,9 @@ Reproducción en el receptor los contenidos multimedia emitidos desde el emisor.
 
 Los requisitos no son tan estrictos.  
 
-**Requisito de diseño**: 
+**Requisito de diseño**, **1s < Retardo < 10s**. 
 
-**1s < Retardo < 10s**. 
-
-No puede haber interrupciones
+No puede haber interrupciones.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-05.png)
 
@@ -119,7 +117,11 @@ No puede haber interrupciones
 | **Requisito diseño**: | 150ms < Retardo < 450ms | 1s < Retardo < 10s |
 | **Interrupciones**  |  NO  | NO |
 
-**Retardo**: Tiempo desde que se emite hasta que se recibe. Está compuesto por el **retardo de propagación** (fijo) más el **retardo de encolamiento** (variable)
+**Retardo** 
+
+Tiempo desde que se emite hasta que se recibe. 
+
+Está compuesto por el **retardo de propagación** (fijo) más el **retardo de encolamiento** (variable).
 
 ## Internet
 
