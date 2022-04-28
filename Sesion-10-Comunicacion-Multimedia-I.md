@@ -236,13 +236,15 @@ Y esta es la causa de los problemas de transmisión multimedia en Internet.
 
 El modelo es similar al del **tráfico de coches** en una ciudad. 
 
-Si vas de tu casa al trabajo en coche, todas las mañanas, y yendo siempre a la misma velocidad máxima, ¿Tardarías todos los días exactamente lo mismo en ellegar?. 
+Si vas de tu casa al trabajo en coche, todas las mañanas, y yendo siempre a la misma velocidad máxima. 
 
-No. 
+¿Tardarías todos los días exactamente lo mismo en llegar?. 
+
+La respuesta es que no. 
 
 Unas veces te tocará un semáforo en rojo, otras no. 
 
-Algunas veces habrá más coches. 
+Algunas veces habrá más coches, otras menos. 
 
 En algunos cruces o rotandas a veces irás muy rápido pero otras tendrás muchos coches delante y tardarás en cruzarlas. 
 
