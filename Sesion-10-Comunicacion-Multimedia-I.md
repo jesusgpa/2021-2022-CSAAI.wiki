@@ -125,21 +125,39 @@ Está compuesto por el **retardo de propagación** (fijo) más el **retardo de e
 
 ## Internet
 
-**Internet** es una **red** diseñada para **datos**, que se modela como un **modelo de colas**
+**Internet** es una **red** diseñada para **datos**, que se modela como un **modelo de colas**.
 
 ### Modelo Best Effort
 
-Internet es una red de datos, que sigue el model "Best effort". Esto significa que se hace **el mejor esfuerzo posible** para entregar los paquetes, pero **NO** se garantiza la **calidad del servicio**. Es decir, que el **ancho de banda varía**. Por ejemplo,  la velocidad de descarga de un fichero es relativa. A veces irá rápido, otras más lenta, aunque tengamos una conexión muy rápida con nuestro proveedor
+Internet es una red de datos, que sigue el model "Best effort". 
+
+Esto significa que se hace **el mejor esfuerzo posible** para entregar los paquetes, pero **NO** se garantiza la **calidad del servicio**. 
+
+Es decir, que el **ancho de banda varía**. 
+
+Por ejemplo, la velocidad de descarga de un fichero es relativa. 
+
+A veces irá rápido, otras más lenta, aunque tengamos una conexión muy rápida con nuestro proveedor.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-06.png)
 
-Si hay **mucho tráfico**, hay **congestión** y la **calidad baja**. No hay mecanismos de limitación del número de usuarios
+Si hay **mucho tráfico**, hay **congestión** y la **calidad baja**. 
 
-Internet se modela como una **red de colas**. Es importante entender esto para compronder la naturaleza del los problemas con el tráfico multimedia
+No hay mecanismos de limitación del número de usuarios.
+
+Internet se modela como una **red de colas**.
+
+Es importante entender esto para compronder la naturaleza del los problemas con el tráfico multimedia.
 
 ### Modelo de colas
 
-Internet se modela como una **red de colas**. Una cola es una **zona de almacenamiento temporal** donde se van **guardando** los **paquetes** que llegan, hasta que se puedan enviar al siguiente nodo. Cada nodo intermdio tiene una **cola** asociada a cada una de sus **interfaces de salida**. En un momento determinado, en un nodo intermdeio habrá **paquetes en espera** y **espacios libres** para recibir más paquetes
+Internet se modela como una **red de colas**. 
+
+Una cola es una **zona de almacenamiento temporal** donde se van **guardando** los **paquetes** que llegan, hasta que se puedan enviar al siguiente nodo. 
+
+Cada nodo intermdio tiene una **cola** asociada a cada una de sus **interfaces de salida**.
+
+En un momento determinado, en un nodo intermdeio habrá **paquetes en espera** y **espacios libres** para recibir más paquetes.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-08.png)
 
