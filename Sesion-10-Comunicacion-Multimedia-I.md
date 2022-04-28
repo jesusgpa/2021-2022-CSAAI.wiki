@@ -226,7 +226,9 @@ Así el retardo de este paquete será de **1 unidad**.
 
 Por tanto, esta es la situación.
 
-El emisor ha enviado el mismo paquete al receptor, en la misma red. Pero una vez ha tardado 4 unidades y otra vez 1. 
+El emisor ha enviado el mismo paquete al receptor, en la misma red.
+
+Pero una vez ha tardado 4 unidades y otra vez 1. 
 
 **¡¡El retardo es variable!!**
 
