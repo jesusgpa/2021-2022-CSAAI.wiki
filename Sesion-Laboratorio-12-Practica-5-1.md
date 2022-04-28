@@ -1,7 +1,7 @@
 # Sesión Laboratorio 12: Práctica 5-1
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves, 13 de Mayo de 2021
+* **Fecha**: Jueves, 10 de Mayo de 2022
 * **Objetivos de la sesión**:
   * Presentar la práctica 5
   * Experimentar con el vídeo remoto
