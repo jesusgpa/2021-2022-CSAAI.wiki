@@ -31,7 +31,9 @@
 
 ## Introducción
 
-En las próximas sesiones vamos a trabajar con este **escenario**: Un **emisor** emite **paquetes multimedia** a través de internet hacia un **receptor**. 
+En las próximas sesiones vamos a trabajar con este **escenario**: 
+
+Un **emisor** emite **paquetes multimedia** a través de internet hacia un **receptor**. 
 
 Los datos multimedia pueden ser cualquiera, aunque en los ejemplos utilizaremos normalmente audio.
 
@@ -55,7 +57,7 @@ Tienen unos requerimentos muy distintos al del **tráfico de datos**.
 
 El **tráfico multimedia** está pensado para enviarse por **redes multimedia**, que tienen las siguientes características:
 * **No se pueden congestionar**. Típicamente realizan un **control de la admisión**. Si todos los recursos están ocupados NO permiten acceder a más usuarios.
-* **Garantizan la calidad**. Una vez que estás dentro, tienen garantizada una **calidad mínima**
+* **Garantizan la calidad**. Una vez que estás dentro, tienen garantizada una **calidad mínima**.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-02.png)
 
@@ -67,9 +69,13 @@ En internet ocurre que:
 * **No se garantiza la calidad**. El ancho de banda utilizable depende de cuánto tráfico haya. No está garantizado un mínimo de ancho de banda.
 * **No tiene control de la admisión**. Cualquier aplicación puede enviar paquetes.
 
-¿Cómo hacemos entonces para enviar **tráfico multimedia** por **Internet**? El **enfoque** que se sigue es trabajar a **nivel de aplicación**. Se **adaptan las aplicaciones** para incorporar los mecanismos posibles para minimizar el impacto de que internet sea una red de datos
+¿Cómo hacemos entonces para enviar **tráfico multimedia** por **Internet**? 
 
-Se trabaja a **nivel de aplicación** porque no podemos cambiar la arquitectura de internet (aunque gradualmente se está haciendo)
+El **enfoque** que se sigue es trabajar a **nivel de aplicación**. 
+
+Se **adaptan las aplicaciones** para incorporar los mecanismos posibles para minimizar el impacto de que internet sea una red de datos.
+
+Se trabaja a **nivel de aplicación** porque no podemos cambiar la arquitectura de internet (aunque gradualmente se está haciendo).
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-03.png)
 
@@ -77,7 +83,13 @@ Se trabaja a **nivel de aplicación** porque no podemos cambiar la arquitectura 
 
 Las **aplicaciones multimedia** las dividimos en dos grandes grupos:
 
-* **Aplicaciones interactivas**: (Video conferencias, voz sobre IP, etc...) Son bidireccionales. Los retardos tiene que ser muy pequeños. Son las más restricticas. **Requesito de diseño**: El **retardo** debe cumplir la siguiente condición: **150ms < Retardo < 450ms**. NO puede haber interrupciones
+* **Aplicaciones interactivas**: (Video conferencias, voz sobre IP, etc...) 
+Son bidireccionales. 
+Los retardos tiene que ser muy pequeños. 
+Son las más restricticas. 
+**Requesito de diseño**: El **retardo** debe cumplir la siguiente condición: 
+**150ms < Retardo < 450ms**. 
+NO puede haber interrupciones.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-04.png)
 
