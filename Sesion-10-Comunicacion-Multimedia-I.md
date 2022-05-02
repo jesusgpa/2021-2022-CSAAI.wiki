@@ -285,7 +285,7 @@ Hacer el **diagrama de tiempos** de la comunicación y calcular el **retardo**.
 
 ### Ejercicio 1
 
-Suponer que el paquete ahora va por la ruta 1 -> 2 -> 3, que los tiempos de encolamiento en 1 y 3 son iguales que en el ejemplo y el **tiempo de encolamiento** en 2 es de **1 ms**. 
+Suponer que el paquete ahora va por la ruta 1 -> 2 -> 3, que los tiempos de encolamiento en 1 y 3 son iguales que en el ejemplo 1 y el **tiempo de encolamiento** en 2 es de **1 ms**. 
 
 Hacer el **diagrama de tiempos** y calcular el nuevo **retardo**.
 
