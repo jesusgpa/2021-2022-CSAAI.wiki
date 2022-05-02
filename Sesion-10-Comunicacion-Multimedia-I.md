@@ -220,7 +220,7 @@ Ahora suponemos que se envía un **paquete exactamente igual**, del mismo tamañ
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-10.png)
 
-La cola del nodo 1 está vacía. 
+La cola del nodo 1 está vacía, mientras que la cola del nodo 2 tiene un paquete en espera. 
 
 Así el retardo de este paquete será de **1 unidad**. 
 
