@@ -91,7 +91,7 @@ Son bidireccionales.
 
 Los retardos tiene que ser muy pequeños. 
 
-Son las más restricticas. 
+Son las más restrictivas. 
 
 **Requesito de diseño**, el **retardo** debe cumplir la siguiente condición: 
 
