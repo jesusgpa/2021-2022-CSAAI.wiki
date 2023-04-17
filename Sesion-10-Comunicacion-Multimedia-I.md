@@ -147,7 +147,7 @@ No hay mecanismos de limitación del número de usuarios.
 
 Internet se modela como una **red de colas**.
 
-Es importante entender esto para compronder la naturaleza del los problemas con el tráfico multimedia.
+Es importante entender esto para comprender la naturaleza del los problemas con el tráfico multimedia.
 
 ### Modelo de colas
 
@@ -155,7 +155,7 @@ Internet se modela como una **red de colas**.
 
 Una cola es una **zona de almacenamiento temporal** donde se van **guardando** los **paquetes** que llegan, hasta que se puedan enviar al siguiente nodo. 
 
-Cada nodo intermdio tiene una **cola** asociada a cada una de sus **interfaces de salida**.
+Cada nodo intermedio tiene una **cola** asociada a cada una de sus **interfaces de salida**.
 
 En un momento determinado, en un nodo intermedio habrá **paquetes en espera** y **espacios libres** para recibir más paquetes.
 
